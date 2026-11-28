@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-17T17:16:46.189241",
+  "updated": "2026-11-28T16:31:59.649366",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "89.35.14.34",
+      "address": "193.84.71.77",
       "port": "443",
-      "id": "2f35965a-9a9b-45fd-ba32-987296dfb6be",
-      "name": "3|@ConfingV2RaayNG",
-      "network": "grpc",
-      "sni": "md5.univesalsrv.com",
+      "id": "81f705b5-9039-4adf-8671-783095bba0e8",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "md4.sky-vault.top",
       "host": "",
       "security": "reality",
-      "flow": "",
+      "flow": "xtls-rprx-vision",
       "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@89.35.14.34:443?mode=gun&security=reality&encryption=none&pbk=99MRki6b93wC-hhDHe9yq3IXE3KtPGw4RkFAnpI-8gg&fp=chrome&type=grpc&serviceName=app.v1.PushService&sni=md5.univesalsrv.com&sid=aa9884f2982b7d3c#vless-grpc-reality-chrome-MD%F0%9F%87%B2%F0%9F%87%A9-1",
-      "ip": "89.35.14.34",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://81f705b5-9039-4adf-8671-783095bba0e8@193.84.71.77:443?security=reality&encryption=none&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=md4.sky-vault.top&sid=ae64c9b46bff174a#vless-xtls-rprx-vision-tcp-reality-firefox-MD%F0%9F%87%B2%F0%9F%87%A9-1",
+      "ip": "193.84.71.77",
       "country": "MD",
       "cdn": null,
-      "rebuilt": "vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@89.35.14.34:443?mode=gun&security=reality&encryption=none&pbk=99MRki6b93wC-hhDHe9yq3IXE3KtPGw4RkFAnpI-8gg&fp=chrome&type=grpc&serviceName=app.v1.PushService&sni=md5.univesalsrv.com&sid=aa9884f2982b7d3c#vless-grpc-reality-chrome-MD%F0%9F%87%B2%F0%9F%87%A9-1"
+      "rebuilt": "vless://81f705b5-9039-4adf-8671-783095bba0e8@193.84.71.77:443?security=reality&encryption=none&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=md4.sky-vault.top&sid=ae64c9b46bff174a#vless-xtls-rprx-vision-tcp-reality-firefox-MD%F0%9F%87%B2%F0%9F%87%A9-1"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T05:49:49.928879",
+  "updated": "2026-11-28T16:31:59.666608",
   "count": 4,
   "configs": [
     {
@@ -8,12 +8,12 @@
       "port": "443",
       "method": "aes-128-gcm",
       "password": "shadowsocks",
-      "name": "@meliproxyy",
-      "original": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@meliproxyy",
+      "name": "@i10VPN¹",
+      "original": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#%40i10VPN%C2%B9",
       "ip": "141.98.101.178",
       "country": "GB",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#@meliproxyy"
+      "rebuilt": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#%40i10VPN%C2%B9"
     },
     {
       "type": "ss",
@@ -21,12 +21,25 @@
       "port": "443",
       "method": "aes-128-gcm",
       "password": "shadowsocks",
-      "name": "@meliproxyy",
-      "original": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#@meliproxyy",
+      "name": "@filembad",
+      "original": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#%40filembad",
       "ip": "141.98.101.179",
       "country": "GB",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#@meliproxyy"
+      "rebuilt": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#%40filembad"
+    },
+    {
+      "type": "ss",
+      "address": "141.98.101.179",
+      "port": "443?type=tcp",
+      "method": "aes-128-gcm",
+      "password": "shadowsocks",
+      "name": "@filembad",
+      "original": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443?type=tcp#%40filembad",
+      "ip": "141.98.101.179",
+      "country": "GB",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443?type=tcp#%40filembad"
     },
     {
       "type": "ss",
@@ -40,19 +53,6 @@
       "country": "GB",
       "cdn": null,
       "rebuilt": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.10.139.35:443#@meliproxyy"
-    },
-    {
-      "type": "ss",
-      "address": "141.98.101.182",
-      "port": "443",
-      "method": "aes-128-gcm",
-      "password": "shadowsocks",
-      "name": "United Kingdom M247",
-      "original": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@141.98.101.182:443#United%20Kingdom%20M247",
-      "ip": "141.98.101.182",
-      "country": "GB",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@141.98.101.182:443#United%20Kingdom%20M247"
     }
   ]
 }

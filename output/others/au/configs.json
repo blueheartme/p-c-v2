@@ -1,20 +1,30 @@
 {
-  "updated": "2026-11-20T05:13:03.812125",
-  "count": 1,
+  "updated": "2026-11-28T16:31:59.646813",
+  "count": 2,
   "configs": [
     {
-      "type": "trojan",
-      "address": "45.63.30.142",
-      "port": "443",
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "name": "🇦🇺 AU 1",
-      "sni": "connectwithemployerstohireyouridealteam.com",
-      "host": "",
-      "original": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&sni=connectwithemployerstohireyouridealteam.com&type=tcp&headerType=none&path=%2f#trojan-tcp-tls-AU%F0%9F%87%A6%F0%9F%87%BA-1",
-      "ip": "45.63.30.142",
+      "type": "tg",
+      "address": "for-you.ir.afusbansdkfi.info.",
+      "port": "8443",
+      "secret": "DDBighLLvXrFGRMCBVJdFQRueWVrdGFuZXQuY29tZmFyYTrhdi5jb212YZ6ubmFqXeEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "",
+      "original": "https://t.me/proxy?server=for-you.ir.afusbansdkfi.info.&port=8443&secret=DDBighLLvXrFGRMCBVJdFQRueWVrdGFuZXQuY29tZmFyYTrhdi5jb212YZ6ubmFqXeEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&@MPT_Proxy",
+      "ip": "1.1.1.1",
       "country": "AU",
       "cdn": null,
-      "rebuilt": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&sni=connectwithemployerstohireyouridealteam.com&type=tcp&headerType=none&path=%2f#trojan-tcp-tls-AU%F0%9F%87%A6%F0%9F%87%BA-1"
+      "rebuilt": "https://t.me/proxy?server=for-you.ir.afusbansdkfi.info.&port=8443&secret=DDBighLLvXrFGRMCBVJdFQRueWVrdGFuZXQuY29tZmFyYTrhdi5jb212YZ6ubmFqXeEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&@MPT_Proxy"
+    },
+    {
+      "type": "tg",
+      "address": "low-ping.ir.afusbansdkfi.info",
+      "port": "88",
+      "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+      "name": "",
+      "original": "https://t.me/proxy?server=low-ping.ir.afusbansdkfi.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+      "ip": "1.1.1.1",
+      "country": "AU",
+      "cdn": null,
+      "rebuilt": "https://t.me/proxy?server=low-ping.ir.afusbansdkfi.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d"
     }
   ]
 }
