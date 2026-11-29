@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-29T04:58:08.497606",
-  "count": 3,
+  "updated": "2026-11-29T16:39:51.188066",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
-      "address": "lodizu.hagrid-connected.com",
-      "port": "443",
-      "id": "beda6bd0-7ce4-477a-91f1-860d018dbfcb",
-      "name": "YFZ 408 @Outline_Vpn",
+      "address": "46.29.255.123",
+      "port": "59539",
+      "id": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
+      "name": "@meliproxyy",
       "network": "tcp",
-      "sni": "lodizu.hagrid-connected.com",
+      "sni": "cloudflare-dns.com",
       "host": "",
-      "security": "tls",
+      "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://beda6bd0-7ce4-477a-91f1-860d018dbfcb@lodizu.hagrid-connected.com:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=lodizu.hagrid-connected.com#vless-xtls-rprx-vision-tcp-tls-firefox-SE%F0%9F%87%B8%F0%9F%87%AA-3",
-      "ip": "206.168.213.117",
+      "fingerprint": "chrome",
+      "original": "vless://30572b57-f5ab-4eb8-82d4-a24d399b99f6@46.29.255.123:59539?security=reality&encryption=none&pbk=R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare-dns.com#vless-xtls-rprx-vision-tcp-reality-chrome-SE%F0%9F%87%B8%F0%9F%87%AA-1",
+      "ip": "46.29.255.123",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vless://beda6bd0-7ce4-477a-91f1-860d018dbfcb@lodizu.hagrid-connected.com:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=lodizu.hagrid-connected.com#vless-xtls-rprx-vision-tcp-tls-firefox-SE%F0%9F%87%B8%F0%9F%87%AA-3"
+      "rebuilt": "vless://30572b57-f5ab-4eb8-82d4-a24d399b99f6@46.29.255.123:59539?security=reality&encryption=none&pbk=R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare-dns.com#vless-xtls-rprx-vision-tcp-reality-chrome-SE%F0%9F%87%B8%F0%9F%87%AA-1"
     },
     {
       "type": "vless",
@@ -36,31 +36,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@leviko-se4581.shopingggg.ir:48115?security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#vless-grpc-tls-SE%F0%9F%87%B8%F0%9F%87%AA-6",
+      "original": "vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@leviko-se4581.shopingggg.ir:48115?security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#vless-grpc-tls-SE%F0%9F%87%B8%F0%9F%87%AA-3",
       "ip": "138.124.86.230",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@leviko-se4581.shopingggg.ir:48115?security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#vless-grpc-tls-SE%F0%9F%87%B8%F0%9F%87%AA-6"
-    },
-    {
-      "type": "vless",
-      "address": "46.29.255.123",
-      "port": "59539",
-      "id": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
-      "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "cloudflare-dns.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://30572b57-f5ab-4eb8-82d4-a24d399b99f6@46.29.255.123:59539?security=reality&encryption=none&pbk=R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare-dns.com#vless-xtls-rprx-vision-tcp-reality-chrome-SE%F0%9F%87%B8%F0%9F%87%AA-7",
-      "ip": "46.29.255.123",
-      "country": "SE",
-      "cdn": null,
-      "rebuilt": "vless://30572b57-f5ab-4eb8-82d4-a24d399b99f6@46.29.255.123:59539?security=reality&encryption=none&pbk=R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare-dns.com#vless-xtls-rprx-vision-tcp-reality-chrome-SE%F0%9F%87%B8%F0%9F%87%AA-7"
+      "rebuilt": "vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@leviko-se4581.shopingggg.ir:48115?security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#vless-grpc-tls-SE%F0%9F%87%B8%F0%9F%87%AA-3"
     }
   ]
 }
