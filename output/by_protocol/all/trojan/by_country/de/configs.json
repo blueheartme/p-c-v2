@@ -1,23 +1,7 @@
 {
-  "updated": "2026-11-30T05:36:16.137394",
+  "updated": "2026-11-30T20:42:29.636783",
   "count": 2,
   "configs": [
-    {
-      "type": "trojan",
-      "address": "94.130.237.57",
-      "port": "27154",
-      "password": "d9d02f3e-c877-4a1f-990e-f2418777f745",
-      "name": "🇩🇪 DE 3",
-      "sni": "",
-      "host": "94.130.237.57",
-      "original": "trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=%2fTelegram%3d%40AmyraxVPN#trojan-ws-DE%F0%9F%87%A9%F0%9F%87%AA-24",
-      "ip": "94.130.237.57",
-      "country": "DE",
-      "cdn": null,
-      "tested": true,
-      "working": true,
-      "rebuilt": "trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=%2fTelegram%3d%40AmyraxVPN#trojan-ws-DE%F0%9F%87%A9%F0%9F%87%AA-24"
-    },
     {
       "type": "trojan",
       "address": "144.31.252.100",
@@ -26,11 +10,27 @@
       "name": "🔰 @prrofile_purple (تلگرام)",
       "sni": "api.85s.me",
       "host": "api.85s.me",
-      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-61",
+      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-80",
       "ip": "144.31.252.100",
       "country": "DE",
       "cdn": null,
-      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-61"
+      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-80"
+    },
+    {
+      "type": "trojan",
+      "address": "gta.xelviro.ir",
+      "port": "2087",
+      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "sni": "gtavi.xelviro.ir",
+      "host": "gtavi.xelviro.ir",
+      "original": "trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?path=%2Fwss&security=tls&alpn=http%2F1.1&insecure=0&host=gtavi.xelviro.ir&fp=firefox&type=ws&allowInsecure=0&sni=gtavi.xelviro.ir#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-79",
+      "ip": "195.137.226.81",
+      "country": "DE",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?path=%2Fwss&security=tls&alpn=http%2F1.1&insecure=0&host=gtavi.xelviro.ir&fp=firefox&type=ws&allowInsecure=0&sni=gtavi.xelviro.ir#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-79"
     }
   ]
 }
