@@ -1,7 +1,47 @@
 {
-  "updated": "2026-11-29T16:39:51.354729",
-  "count": 1,
+  "updated": "2026-11-30T05:36:16.131643",
+  "count": 3,
   "configs": [
+    {
+      "type": "vless",
+      "address": "86.38.214.7",
+      "port": "8443",
+      "id": "7967bf59-57e3-4cde-9898-527b0fe60022",
+      "name": "@meliproxyy",
+      "network": "ws",
+      "sni": "speed.dulacloud.store",
+      "host": "speed.dulacloud.store",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://7967bf59-57e3-4cde-9898-527b0fe60022@86.38.214.7:8443?path=%2Fdula%3FTelegram-WangCai2&security=tls&encryption=none&insecure=0&host=speed.dulacloud.store&fp=chrome&type=ws&allowInsecure=0&sni=speed.dulacloud.store#vless-ws-tls-chrome-LT%F0%9F%87%B1%F0%9F%87%B9-1",
+      "ip": "86.38.214.7",
+      "country": "LT",
+      "cdn": null,
+      "rebuilt": "vless://7967bf59-57e3-4cde-9898-527b0fe60022@86.38.214.7:8443?path=%2Fdula%3FTelegram-WangCai2&security=tls&encryption=none&insecure=0&host=speed.dulacloud.store&fp=chrome&type=ws&allowInsecure=0&sni=speed.dulacloud.store#vless-ws-tls-chrome-LT%F0%9F%87%B1%F0%9F%87%B9-1"
+    },
+    {
+      "type": "vless",
+      "address": "84.32.209.118",
+      "port": "443",
+      "id": "a30903dc-1bf0-4be5-8b1b-603a3a56211c",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "network": "tcp",
+      "sni": "api-dns-gw.galioncc.com",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-2",
+      "ip": "84.32.209.118",
+      "country": "LT",
+      "cdn": null,
+      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-2"
+    },
     {
       "type": "vless",
       "address": "84.32.51.135",
@@ -16,11 +56,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "firefox",
-      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.51.135:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&sni=svc-io-mgr.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-firefox-LT%F0%9F%87%B1%F0%9F%87%B9-2",
+      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.51.135:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&sni=svc-io-mgr.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-firefox-LT%F0%9F%87%B1%F0%9F%87%B9-4",
       "ip": "84.32.51.135",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.51.135:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&sni=svc-io-mgr.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-firefox-LT%F0%9F%87%B1%F0%9F%87%B9-2"
+      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.51.135:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&sni=svc-io-mgr.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-firefox-LT%F0%9F%87%B1%F0%9F%87%B9-4"
     }
   ]
 }

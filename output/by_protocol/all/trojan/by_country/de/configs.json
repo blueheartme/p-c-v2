@@ -1,7 +1,23 @@
 {
-  "updated": "2026-11-29T04:58:08.470401",
+  "updated": "2026-11-30T05:36:16.137394",
   "count": 2,
   "configs": [
+    {
+      "type": "trojan",
+      "address": "94.130.237.57",
+      "port": "27154",
+      "password": "d9d02f3e-c877-4a1f-990e-f2418777f745",
+      "name": "🇩🇪 DE 3",
+      "sni": "",
+      "host": "94.130.237.57",
+      "original": "trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=%2fTelegram%3d%40AmyraxVPN#trojan-ws-DE%F0%9F%87%A9%F0%9F%87%AA-24",
+      "ip": "94.130.237.57",
+      "country": "DE",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=%2fTelegram%3d%40AmyraxVPN#trojan-ws-DE%F0%9F%87%A9%F0%9F%87%AA-24"
+    },
     {
       "type": "trojan",
       "address": "144.31.252.100",
@@ -10,27 +26,11 @@
       "name": "🔰 @prrofile_purple (تلگرام)",
       "sni": "api.85s.me",
       "host": "api.85s.me",
-      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-9",
+      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-61",
       "ip": "144.31.252.100",
       "country": "DE",
       "cdn": null,
-      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-9"
-    },
-    {
-      "type": "trojan",
-      "address": "leviko-de5094.shopingggg.ir",
-      "port": "443",
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "name": "@meliproxyy",
-      "sni": "courses.iloverussia2026.com",
-      "host": "",
-      "original": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-de5094.shopingggg.ir:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.iloverussia2026.com#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-121",
-      "ip": "193.108.119.15",
-      "country": "DE",
-      "cdn": null,
-      "tested": true,
-      "working": true,
-      "rebuilt": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-de5094.shopingggg.ir:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.iloverussia2026.com#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-121"
+      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-61"
     }
   ]
 }
