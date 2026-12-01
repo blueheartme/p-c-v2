@@ -1,20 +1,21 @@
 {
-  "updated": "2026-11-25T06:27:11.988451",
+  "updated": "2026-12-01T13:32:55.427081",
   "count": 1,
   "configs": [
     {
-      "type": "trojan",
-      "address": "64.176.7.205",
-      "port": "443",
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "name": "@meliproxyy",
-      "sni": "advanceyouremploymentskillsandcareerdevelopmenthub.com",
+      "type": "vmess",
+      "address": "170.239.86.176",
+      "port": "40708",
+      "id": "53005ac8-eed1-4e32-8183-7152e099877a",
+      "name": "@meliproxy",
+      "network": "ws",
       "host": "",
-      "original": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=advanceyouremploymentskillsandcareerdevelopmenthub.com#trojan-tcp-tls-CL%F0%9F%87%A8%F0%9F%87%B1-1",
-      "ip": "64.176.7.205",
+      "sni": "",
+      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1DTPCfh6jwn4exLTEiLCJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsInBvcnQiOiI0MDcwOCIsImlkIjoiNTMwMDVhYzgtZWVkMS00ZTMyLTgxODMtNzE1MmUwOTk4NzdhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwidGxzIjoibm9uZSIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9",
+      "ip": "170.239.86.176",
       "country": "CL",
       "cdn": null,
-      "rebuilt": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=advanceyouremploymentskillsandcareerdevelopmenthub.com#trojan-tcp-tls-CL%F0%9F%87%A8%F0%9F%87%B1-1"
+      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1DTPCfh6jwn4exLTEiLCJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsInBvcnQiOiI0MDcwOCIsImlkIjoiNTMwMDVhYzgtZWVkMS00ZTMyLTgxODMtNzE1MmUwOTk4NzdhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwidGxzIjoibm9uZSIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9"
     }
   ]
 }

@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-22T15:50:44.320082",
+  "updated": "2026-12-01T13:32:55.474092",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "179.255.190.21",
+      "address": "82.118.16.187",
       "port": "443",
-      "id": "99c5b713-dedf-4a10-8070-916ff3f49b0e",
-      "name": "YFZ 343 @Outline_Vpn",
-      "network": "ws",
-      "sni": "fs.qicai99.com",
-      "host": "fs.qicai99.com",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
+      "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
+      "name": "🇮🇹 IT 1",
+      "network": "tcp",
+      "sni": "www.cloudflare.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "",
       "headerType": "",
-      "fingerprint": "",
-      "original": "vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@179.255.190.21:443?path=%2Ffp%3Dchrome&security=tls&encryption=none&insecure=0&host=fs.qicai99.com&type=ws&allowInsecure=0&sni=fs.qicai99.com#vless-ws-tls-IT%F0%9F%87%AE%F0%9F%87%B9-9",
-      "ip": "179.255.190.21",
+      "fingerprint": "chrome",
+      "original": "vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU&sid=cd6065902eea7a02&type=tcp&path=%2f#vless-xtls-rprx-vision-tcp-reality-chrome-IT%F0%9F%87%AE%F0%9F%87%B9-1",
+      "ip": "82.118.16.187",
       "country": "IT",
       "cdn": null,
-      "rebuilt": "vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@179.255.190.21:443?path=%2Ffp%3Dchrome&security=tls&encryption=none&insecure=0&host=fs.qicai99.com&type=ws&allowInsecure=0&sni=fs.qicai99.com#vless-ws-tls-IT%F0%9F%87%AE%F0%9F%87%B9-9"
+      "rebuilt": "vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU&sid=cd6065902eea7a02&type=tcp&path=%2f#vless-xtls-rprx-vision-tcp-reality-chrome-IT%F0%9F%87%AE%F0%9F%87%B9-1"
     }
   ]
 }
