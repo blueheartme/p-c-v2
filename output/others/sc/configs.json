@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01T13:32:55.423547",
-  "count": 2,
+  "updated": "2026-12-02T13:26:52.873202",
+  "count": 1,
   "configs": [
     {
       "type": "vless",
       "address": "196.240.4.19",
       "port": "443",
       "id": "ef99acd0-1bef-4d4a-a79d-d0431a3e32f6",
-      "name": "🇦🇲@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "name": "@meliproxyy",
       "network": "xhttp",
       "sni": "ef99acd0.ferrin.uk",
       "host": "",
@@ -16,31 +16,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://ef99acd0-1bef-4d4a-a79d-d0431a3e32f6@196.240.4.19:443?mode=auto&security=tls&encryption=none&fp=firefox&type=xhttp&sni=ef99acd0.ferrin.uk#vless-xhttp-tls-firefox-SC%F0%9F%87%B8%F0%9F%87%A8-1",
+      "original": "vless://ef99acd0-1bef-4d4a-a79d-d0431a3e32f6@196.240.4.19:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=ef99acd0.ferrin.uk#vless-xhttp-tls-firefox-SC%F0%9F%87%B8%F0%9F%87%A8-1",
       "ip": "196.240.4.19",
       "country": "SC",
       "cdn": null,
-      "rebuilt": "vless://ef99acd0-1bef-4d4a-a79d-d0431a3e32f6@196.240.4.19:443?mode=auto&security=tls&encryption=none&fp=firefox&type=xhttp&sni=ef99acd0.ferrin.uk#vless-xhttp-tls-firefox-SC%F0%9F%87%B8%F0%9F%87%A8-1"
-    },
-    {
-      "type": "vless",
-      "address": "api.ferrin.uk",
-      "port": "443",
-      "id": "7d1a74fd-8a38-4a29-863f-5da53a9e557e",
-      "name": "برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩",
-      "network": "xhttp",
-      "sni": "7d1a74fd.ferrin.uk",
-      "host": "",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=stream-one&path=%2Fes&security=tls&alpn=h2&encryption=none&extra=%7B%22xmux%22%3A%7B%22hMaxReusableSecs%22%3A%221140-1260%22%2C%22maxConnections%22%3A%223%22%7D%7D&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=7d1a74fd.ferrin.uk#vless-xhttp-tls-chrome-SC%F0%9F%87%B8%F0%9F%87%A8-2",
-      "ip": "196.240.5.21",
-      "country": "SC",
-      "cdn": null,
-      "rebuilt": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=stream-one&path=%2Fes&security=tls&alpn=h2&encryption=none&extra=%7B%22xmux%22%3A%7B%22hMaxReusableSecs%22%3A%221140-1260%22%2C%22maxConnections%22%3A%223%22%7D%7D&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=7d1a74fd.ferrin.uk#vless-xhttp-tls-chrome-SC%F0%9F%87%B8%F0%9F%87%A8-2"
+      "rebuilt": "vless://ef99acd0-1bef-4d4a-a79d-d0431a3e32f6@196.240.4.19:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=ef99acd0.ferrin.uk#vless-xhttp-tls-firefox-SC%F0%9F%87%B8%F0%9F%87%A8-1"
     }
   ]
 }

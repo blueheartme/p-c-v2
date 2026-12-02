@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T20:42:29.682801",
-  "count": 1,
+  "updated": "2026-12-02T13:26:52.948649",
+  "count": 2,
   "configs": [
     {
       "type": "vmess",
@@ -11,13 +11,30 @@
       "network": "tcp",
       "host": "",
       "sni": "",
-      "original": "vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJob3N0IjoiIiwiaWQiOiJiOTllMjFlYS1kZWY2LTQ2NDUtYWU1Yi1hMzA0ZjkwNmYzMmIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjQ0NDMiLCJwcyI6InZtZXNzLWF1dG8tdGNwLURF8J+HqfCfh6otMTA1Iiwic2N5IjoiYXV0byIsInR5cGUiOiJub25lIn0=",
+      "original": "vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJob3N0IjoiIiwiaWQiOiJiOTllMjFlYS1kZWY2LTQ2NDUtYWU1Yi1hMzA0ZjkwNmYzMmIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjQ0NDMiLCJwcyI6InZtZXNzLWF1dG8tdGNwLURF8J+HqfCfh6otMjMiLCJzY3kiOiJhdXRvIiwidHlwZSI6Im5vbmUifQ==",
       "ip": "178.105.180.142",
       "country": "DE",
       "cdn": null,
       "tested": true,
       "working": true,
-      "rebuilt": "vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJob3N0IjoiIiwiaWQiOiJiOTllMjFlYS1kZWY2LTQ2NDUtYWU1Yi1hMzA0ZjkwNmYzMmIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjQ0NDMiLCJwcyI6InZtZXNzLWF1dG8tdGNwLURF8J+HqfCfh6otMTA1Iiwic2N5IjoiYXV0byIsInR5cGUiOiJub25lIn0="
+      "rebuilt": "vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJob3N0IjoiIiwiaWQiOiJiOTllMjFlYS1kZWY2LTQ2NDUtYWU1Yi1hMzA0ZjkwNmYzMmIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjQ0NDMiLCJwcyI6InZtZXNzLWF1dG8tdGNwLURF8J+HqfCfh6otMjMiLCJzY3kiOiJhdXRvIiwidHlwZSI6Im5vbmUifQ=="
+    },
+    {
+      "type": "vmess",
+      "address": "avgobeat.org",
+      "port": "443",
+      "id": "ee716238-0808-4db5-a6be-145dab475114",
+      "name": "@meliproxy",
+      "network": "ws",
+      "host": "avgobeat.org",
+      "sni": "avgobeat.org",
+      "original": "vmess://eyJhZGQiOiJhdmdvYmVhdC5vcmciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJ2bWVzcy1hdXRvLXdzLS0tLS10bHMtREXwn4ep8J+Hqi03MSIsInNjeSI6ImF1dG8iLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "ip": "216.106.187.137",
+      "country": "DE",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "vmess://eyJhZGQiOiJhdmdvYmVhdC5vcmciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJ2bWVzcy1hdXRvLXdzLS0tLS10bHMtREXwn4ep8J+Hqi03MSIsInNjeSI6ImF1dG8iLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
     }
   ]
 }
