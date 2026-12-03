@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-01T13:32:55.415562",
-  "count": 2,
+  "updated": "2026-12-03T17:43:30.547584",
+  "count": 3,
   "configs": [
-    {
-      "type": "vless",
-      "address": "195.123.213.28",
-      "port": "443",
-      "id": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
-      "name": "🇱🇻 LV 1",
-      "network": "tcp",
-      "sni": "www.cloudflare.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&type=tcp&path=%2f#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%87%B1%F0%9F%87%BB-1",
-      "ip": "195.123.213.28",
-      "country": "LV",
-      "cdn": null,
-      "rebuilt": "vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&type=tcp&path=%2f#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%87%B1%F0%9F%87%BB-1"
-    },
     {
       "type": "ss",
       "address": "109.248.148.141",
@@ -34,6 +14,38 @@
       "country": "LV",
       "cdn": null,
       "rebuilt": "ss://YWVzLTEyOC1nY206RUUyVldlS29oSXdUeDZIR09vMVgycDFqak5BVWZSV1M@109.248.148.141:11471#YFZ%20566%20%40Outline_Vpn"
+    },
+    {
+      "type": "vless",
+      "address": "188.130.154.155",
+      "port": "443",
+      "id": "23ebaa5f-fa9c-4fd5-917d-047f7f453002",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "www.digitalocean.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://23ebaa5f-fa9c-4fd5-917d-047f7f453002@188.130.154.155:443?security=reality&encryption=none&pbk=JfOTod7n8zwpBfKByocU2R5EFA2RdhyEHCEOPSFpjAI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.digitalocean.com&sid=9a19a5af8fe76529#vless-xtls-rprx-vision-tcp-reality-LV%F0%9F%87%B1%F0%9F%87%BB-2",
+      "ip": "188.130.154.155",
+      "country": "LV",
+      "cdn": null,
+      "rebuilt": "vless://23ebaa5f-fa9c-4fd5-917d-047f7f453002@188.130.154.155:443?security=reality&encryption=none&pbk=JfOTod7n8zwpBfKByocU2R5EFA2RdhyEHCEOPSFpjAI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.digitalocean.com&sid=9a19a5af8fe76529#vless-xtls-rprx-vision-tcp-reality-LV%F0%9F%87%B1%F0%9F%87%BB-2"
+    },
+    {
+      "type": "tg",
+      "address": "po.lock1.app",
+      "port": "443",
+      "secret": "ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275",
+      "name": "",
+      "original": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275",
+      "ip": "31.187.73.240",
+      "country": "LV",
+      "cdn": null,
+      "rebuilt": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
     }
   ]
 }
