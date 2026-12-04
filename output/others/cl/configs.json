@@ -1,21 +1,26 @@
 {
-  "updated": "2026-12-01T13:32:55.427081",
+  "updated": "2026-12-04T22:57:07.472312",
   "count": 1,
   "configs": [
     {
-      "type": "vmess",
-      "address": "170.239.86.176",
-      "port": "40708",
-      "id": "53005ac8-eed1-4e32-8183-7152e099877a",
-      "name": "@meliproxy",
-      "network": "ws",
+      "type": "vless",
+      "address": "155.181.43.62",
+      "port": "60702",
+      "id": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "www.cloudflare.com",
       "host": "",
-      "sni": "",
-      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1DTPCfh6jwn4exLTEiLCJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsInBvcnQiOiI0MDcwOCIsImlkIjoiNTMwMDVhYzgtZWVkMS00ZTMyLTgxODMtNzE1MmUwOTk4NzdhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwidGxzIjoibm9uZSIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9",
-      "ip": "170.239.86.176",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://4193ba00-4edd-4d44-a36d-def1ef0b5b47@155.181.43.62:60702?security=reality&encryption=none&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1f2519bb96e5589c#vless-xtls-rprx-vision-tcp-reality-firefox-CL%F0%9F%87%A8%F0%9F%87%B1-1",
+      "ip": "155.181.43.62",
       "country": "CL",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by13cy1DTPCfh6jwn4exLTEiLCJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsInBvcnQiOiI0MDcwOCIsImlkIjoiNTMwMDVhYzgtZWVkMS00ZTMyLTgxODMtNzE1MmUwOTk4NzdhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwidGxzIjoibm9uZSIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9"
+      "rebuilt": "vless://4193ba00-4edd-4d44-a36d-def1ef0b5b47@155.181.43.62:60702?security=reality&encryption=none&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1f2519bb96e5589c#vless-xtls-rprx-vision-tcp-reality-firefox-CL%F0%9F%87%A8%F0%9F%87%B1-1"
     }
   ]
 }
