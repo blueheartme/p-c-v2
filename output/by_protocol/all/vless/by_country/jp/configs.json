@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-04T22:57:07.539309",
-  "count": 2,
+  "updated": "2026-12-05T05:34:40.423408",
+  "count": 3,
   "configs": [
+    {
+      "type": "vless",
+      "address": "139.162.91.247",
+      "port": "443",
+      "id": "8cfdacf8-e781-42f0-9872-8d1d22469de5",
+      "name": "🇯🇵 JP 1",
+      "network": "ws",
+      "sni": "itunes.apple.com",
+      "host": "itunes.apple.com",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?security=reality&encryption=none&sni=itunes.apple.com&fp=chrome&pbk=_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8&sid=536d7739&type=ws&host=itunes.apple.com&path=%2fws#vless-ws-reality-chrome-JP%F0%9F%87%AF%F0%9F%87%B5-1",
+      "ip": "139.162.91.247",
+      "country": "JP",
+      "cdn": null,
+      "rebuilt": "vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?security=reality&encryption=none&sni=itunes.apple.com&fp=chrome&pbk=_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8&sid=536d7739&type=ws&host=itunes.apple.com&path=%2fws#vless-ws-reality-chrome-JP%F0%9F%87%AF%F0%9F%87%B5-1"
+    },
     {
       "type": "vless",
       "address": "139.162.91.182",
@@ -36,11 +56,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "ios",
-      "original": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-4",
+      "original": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-3",
       "ip": "15.168.173.144",
       "country": "JP",
       "cdn": null,
-      "rebuilt": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-4"
+      "rebuilt": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-3"
     }
   ]
 }
