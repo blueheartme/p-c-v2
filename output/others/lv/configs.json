@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T16:44:35.652241",
-  "count": 3,
+  "updated": "2026-12-06T05:14:00.767737",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
@@ -23,24 +23,11 @@
       "rebuilt": "vless://099dbf2d-a8e0-406e-a85f-eba0ac9a68aa@195.135.252.28:443?security=reality&encryption=none&pbk=hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=4360e536#vless-xtls-rprx-vision-tcp-reality-chrome-LV%F0%9F%87%B1%F0%9F%87%BB-1"
     },
     {
-      "type": "ss",
-      "address": "109.248.148.141",
-      "port": "11471",
-      "method": "aes-128-gcm",
-      "password": "EE2VWeKohIwTx6HGOo1X2p1jjNAUfRWS",
-      "name": "YFZ 566 @Outline_Vpn",
-      "original": "ss://YWVzLTEyOC1nY206RUUyVldlS29oSXdUeDZIR09vMVgycDFqak5BVWZSV1M@109.248.148.141:11471#YFZ%20566%20%40Outline_Vpn",
-      "ip": "109.248.148.141",
-      "country": "LV",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTEyOC1nY206RUUyVldlS29oSXdUeDZIR09vMVgycDFqak5BVWZSV1M@109.248.148.141:11471#YFZ%20566%20%40Outline_Vpn"
-    },
-    {
       "type": "vless",
       "address": "185.230.136.79",
       "port": "49895",
       "id": "b2770e22-06dd-49e0-bc94-b993de8673cf",
-      "name": "@filembad",
+      "name": "@meliproxyy",
       "network": "tcp",
       "sni": "nvplm.stg.nvidia.com",
       "host": "",
@@ -49,11 +36,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&encryption=none&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&headerType=none&fp=chrome&spx=%2Fb3f2fa7448676a1&type=tcp&sni=nvplm.stg.nvidia.com&sid=3b#vless-tcp-reality-chrome-LV%F0%9F%87%B1%F0%9F%87%BB-3",
+      "original": "vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?encryption=none&type=tcp&security=reality&headerType=none&sni=nvplm.stg.nvidia.com&fp=chrome&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&sid=3b&spx=%2Fb3f2fa7448676a1#vless-tcp-reality-chrome-LV%F0%9F%87%B1%F0%9F%87%BB-2",
       "ip": "185.230.136.79",
       "country": "LV",
       "cdn": null,
-      "rebuilt": "vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&encryption=none&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&headerType=none&fp=chrome&spx=%2Fb3f2fa7448676a1&type=tcp&sni=nvplm.stg.nvidia.com&sid=3b#vless-tcp-reality-chrome-LV%F0%9F%87%B1%F0%9F%87%BB-3"
+      "rebuilt": "vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?encryption=none&type=tcp&security=reality&headerType=none&sni=nvplm.stg.nvidia.com&fp=chrome&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&sid=3b&spx=%2Fb3f2fa7448676a1#vless-tcp-reality-chrome-LV%F0%9F%87%B1%F0%9F%87%BB-2"
     }
   ]
 }

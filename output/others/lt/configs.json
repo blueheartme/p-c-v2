@@ -1,18 +1,26 @@
 {
-  "updated": "2026-12-05T16:44:35.637605",
-  "count": 2,
+  "updated": "2026-12-06T05:14:00.766286",
+  "count": 3,
   "configs": [
     {
-      "type": "tg",
-      "address": "football.world-pro.co.uk",
-      "port": "25565",
-      "secret": "7hYDAQIAAQAB_AMDhuJMOt1iaXNjb3R0aS55ZWt0YW5ldC5jb20",
-      "name": "",
-      "original": "https://t.me/proxy?server=football.world-pro.co.uk&port=25565&secret=7hYDAQIAAQAB_AMDhuJMOt1iaXNjb3R0aS55ZWt0YW5ldC5jb20",
-      "ip": "89.117.222.34",
+      "type": "vless",
+      "address": "89.40.0.183",
+      "port": "443",
+      "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "bdc5a0t.lt3.h1clayd.click",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.40.0.183:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt3.h1clayd.click&sid=0b7a02ad3ef5b4e3#vless-tcp-reality-chrome-LT%F0%9F%87%B1%F0%9F%87%B9-1",
+      "ip": "89.40.0.183",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=football.world-pro.co.uk&port=25565&secret=7hYDAQIAAQAB_AMDhuJMOt1iaXNjb3R0aS55ZWt0YW5ldC5jb20"
+      "rebuilt": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.40.0.183:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt3.h1clayd.click&sid=0b7a02ad3ef5b4e3#vless-tcp-reality-chrome-LT%F0%9F%87%B1%F0%9F%87%B9-1"
     },
     {
       "type": "vless",
@@ -33,6 +41,26 @@
       "country": "LT",
       "cdn": null,
       "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-2"
+    },
+    {
+      "type": "vless",
+      "address": "lt.glassgrove.cloud",
+      "port": "443",
+      "id": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "lt.glassgrove.cloud",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?security=reality&encryption=none&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&sid=a1ab5a56bcca15#vless-xtls-rprx-vision-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-3",
+      "ip": "5.199.171.198",
+      "country": "LT",
+      "cdn": null,
+      "rebuilt": "vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?security=reality&encryption=none&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&sid=a1ab5a56bcca15#vless-xtls-rprx-vision-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-3"
     }
   ]
 }
