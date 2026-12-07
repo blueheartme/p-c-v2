@@ -1,21 +1,18 @@
 {
-  "updated": "2026-12-06T16:45:16.961925",
-  "count": 6,
+  "updated": "2026-12-07T05:39:02.330310",
+  "count": 4,
   "configs": [
     {
-      "type": "vmess",
-      "address": "47.244.120.197",
-      "port": "44867",
-      "id": "845e6b08-2919-4290-ade0-5dc7dcea59ca",
-      "name": "@filembad",
-      "network": "ws",
-      "host": null,
-      "sni": null,
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtSEvwn4et8J+HsC0xIiwiYWRkIjoiNDcuMjQ0LjEyMC4xOTciLCJwb3J0Ijo0NDg2NywiaWQiOiI4NDVlNmIwOC0yOTE5LTQyOTAtYWRlMC01ZGM3ZGNlYTU5Y2EiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii9hcmtpIiwidGxzIjoiIiwic25pIjpudWxsLCJmcCI6bnVsbH0=",
-      "ip": "47.244.120.197",
+      "type": "tg",
+      "address": "82.27.116.163",
+      "port": "7777",
+      "secret": "ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
+      "name": "",
+      "original": "https://t.me/proxy?server=82.27.116.163&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
+      "ip": "82.27.116.163",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtSEvwn4et8J+HsC0xIiwiYWRkIjoiNDcuMjQ0LjEyMC4xOTciLCJwb3J0Ijo0NDg2NywiaWQiOiI4NDVlNmIwOC0yOTE5LTQyOTAtYWRlMC01ZGM3ZGNlYTU5Y2EiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii9hcmtpIiwidGxzIjoiIiwic25pIjpudWxsLCJmcCI6bnVsbH0="
+      "rebuilt": "https://t.me/proxy?server=82.27.116.163&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d"
     },
     {
       "type": "tg",
@@ -31,38 +28,6 @@
     },
     {
       "type": "vless",
-      "address": "210.0.244.253",
-      "port": "443",
-      "id": "4f802645-ef89-4ad4-8bb9-92304a7dafe5",
-      "name": "🇧🇷@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
-      "network": "tcp",
-      "sni": "cloudflare.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://4f802645-ef89-4ad4-8bb9-92304a7dafe5@210.0.244.253:443?security=reality&encryption=none&pbk=LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4&headerType=none&fp=chrome&spx=%2Fv%2F7zoz57sty3rne&type=tcp&sni=cloudflare.com&sid=ccbf79e34616#vless-tcp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-3",
-      "ip": "210.0.244.253",
-      "country": "HK",
-      "cdn": null,
-      "rebuilt": "vless://4f802645-ef89-4ad4-8bb9-92304a7dafe5@210.0.244.253:443?security=reality&encryption=none&pbk=LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4&headerType=none&fp=chrome&spx=%2Fv%2F7zoz57sty3rne&type=tcp&sni=cloudflare.com&sid=ccbf79e34616#vless-tcp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-3"
-    },
-    {
-      "type": "tg",
-      "address": "po.lock1.app",
-      "port": "443",
-      "secret": "ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275",
-      "name": "",
-      "original": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275",
-      "ip": "95.182.95.247",
-      "country": "HK",
-      "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
-    },
-    {
-      "type": "vless",
       "address": "2.26.204.46",
       "port": "31001",
       "id": "12a4f736-2238-49ee-831f-5516f15cc951",
@@ -75,26 +40,23 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://12a4f736-2238-49ee-831f-5516f15cc951@2.26.204.46:31001?security=reality&encryption=none&pbk=lzpIiMqHXas_qayw-HvrySb78FNkVroBOqniwqPXPzY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mensura.cdn-apple.com&sid=39793bc4708abbbb#vless-xtls-rprx-vision-tcp-reality-HK%F0%9F%87%AD%F0%9F%87%B0-5",
+      "original": "vless://12a4f736-2238-49ee-831f-5516f15cc951@2.26.204.46:31001?security=reality&encryption=none&pbk=lzpIiMqHXas_qayw-HvrySb78FNkVroBOqniwqPXPzY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mensura.cdn-apple.com&sid=39793bc4708abbbb#vless-xtls-rprx-vision-tcp-reality-HK%F0%9F%87%AD%F0%9F%87%B0-3",
       "ip": "2.26.204.46",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "vless://12a4f736-2238-49ee-831f-5516f15cc951@2.26.204.46:31001?security=reality&encryption=none&pbk=lzpIiMqHXas_qayw-HvrySb78FNkVroBOqniwqPXPzY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mensura.cdn-apple.com&sid=39793bc4708abbbb#vless-xtls-rprx-vision-tcp-reality-HK%F0%9F%87%AD%F0%9F%87%B0-5"
+      "rebuilt": "vless://12a4f736-2238-49ee-831f-5516f15cc951@2.26.204.46:31001?security=reality&encryption=none&pbk=lzpIiMqHXas_qayw-HvrySb78FNkVroBOqniwqPXPzY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mensura.cdn-apple.com&sid=39793bc4708abbbb#vless-xtls-rprx-vision-tcp-reality-HK%F0%9F%87%AD%F0%9F%87%B0-3"
     },
     {
-      "type": "vmess",
-      "address": "bYWXdhIRqKJj8XAZ.v.3dns.vip",
-      "port": "443",
-      "id": "234a80412b4d44a3a8d8523cbfd58dc4",
-      "name": "🇭🇰 HK 1",
-      "network": "ws",
-      "host": "bYWXdhIRqKJj8XAZ.v.3dns.vip",
-      "sni": "bYWXdhIRqKJj8XAZ.v.3dns.vip",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtdGxzLUhL8J+HrfCfh7AtNiIsImFkZCI6ImJZV1hkaElScUtKajhYQVoudi4zZG5zLnZpcCIsInBvcnQiOjQ0MywiaWQiOiIyMzRhODA0MTJiNGQ0NGEzYThkODUyM2NiZmQ1OGRjNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiYllXWGRoSVJxS0pqOFhBWi52LjNkbnMudmlwIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii93cy12bWVzcyIsInRscyI6InRscyIsInNuaSI6ImJZV1hkaElScUtKajhYQVoudi4zZG5zLnZpcCIsImZwIjpudWxsfQ==",
-      "ip": "47.86.90.31",
+      "type": "tg",
+      "address": "82.27.116.170",
+      "port": "7777",
+      "secret": "ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
+      "name": "",
+      "original": "https://t.me/proxy?server=82.27.116.170&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d&@MPT_Proxy",
+      "ip": "82.27.116.170",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtdGxzLUhL8J+HrfCfh7AtNiIsImFkZCI6ImJZV1hkaElScUtKajhYQVoudi4zZG5zLnZpcCIsInBvcnQiOjQ0MywiaWQiOiIyMzRhODA0MTJiNGQ0NGEzYThkODUyM2NiZmQ1OGRjNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiYllXWGRoSVJxS0pqOFhBWi52LjNkbnMudmlwIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii93cy12bWVzcyIsInRscyI6InRscyIsInNuaSI6ImJZV1hkaElScUtKajhYQVoudi4zZG5zLnZpcCIsImZwIjpudWxsfQ=="
+      "rebuilt": "https://t.me/proxy?server=82.27.116.170&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d&@MPT_Proxy"
     }
   ]
 }

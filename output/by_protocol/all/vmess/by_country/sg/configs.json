@@ -1,21 +1,36 @@
 {
-  "updated": "2026-12-04T12:24:15.461264",
-  "count": 1,
+  "updated": "2026-12-07T05:39:02.406747",
+  "count": 2,
   "configs": [
     {
       "type": "vmess",
-      "address": "8.222.172.146",
-      "port": "54327",
-      "id": "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d",
-      "name": "🇸🇬 SG 52",
-      "network": "ws",
+      "address": "195.133.135.238",
+      "port": "10086",
+      "id": "b831381d-6324-4d53-ad4f-8cda48b30811",
+      "name": "@filembad",
+      "network": "tcp",
       "host": "",
-      "sni": null,
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLXdzLVNH8J+HuPCfh6wtNyIsImFkZCI6IjguMjIyLjE3Mi4xNDYiLCJwb3J0Ijo1NDMyNywiaWQiOiI4YTNkMDNiYy05YjM1LTQzYjQtZDkwMS1jODUzMWYyYmJjNmQiLCJhaWQiOiIwIiwic2N5IjpudWxsLCJuZXQiOiJ3cyIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiL3BhZ2VzIiwidGxzIjoiIiwic25pIjpudWxsLCJmcCI6bnVsbH0=",
-      "ip": "8.222.172.146",
+      "sni": "",
+      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtU0fwn4e48J+HrC0xIiwiYWRkIjoiMTk1LjEzMy4xMzUuMjM4IiwicG9ydCI6IjEwMDg2IiwiaWQiOiJiODMxMzgxZC02MzI0LTRkNTMtYWQ0Zi04Y2RhNDhiMzA4MTEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==",
+      "ip": "195.133.135.238",
       "country": "SG",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLXdzLVNH8J+HuPCfh6wtNyIsImFkZCI6IjguMjIyLjE3Mi4xNDYiLCJwb3J0Ijo1NDMyNywiaWQiOiI4YTNkMDNiYy05YjM1LTQzYjQtZDkwMS1jODUzMWYyYmJjNmQiLCJhaWQiOiIwIiwic2N5IjpudWxsLCJuZXQiOiJ3cyIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiL3BhZ2VzIiwidGxzIjoiIiwic25pIjpudWxsLCJmcCI6bnVsbH0="
+      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtU0fwn4e48J+HrC0xIiwiYWRkIjoiMTk1LjEzMy4xMzUuMjM4IiwicG9ydCI6IjEwMDg2IiwiaWQiOiJiODMxMzgxZC02MzI0LTRkNTMtYWQ0Zi04Y2RhNDhiMzA4MTEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ=="
+    },
+    {
+      "type": "vmess",
+      "address": "129.150.44.64",
+      "port": "46075",
+      "id": "da257e73-f02b-45ab-9916-7baf154c47a3",
+      "name": "@filembad",
+      "network": "ws",
+      "host": "",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiIxMjkuMTUwLjQ0LjY0IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJkYTI1N2U3My1mMDJiLTQ1YWItOTkxNi03YmFmMTU0YzQ3YTMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvamhuZHNtbGFuajExMjIzIiwicG9ydCI6NDYwNzUsInBzIjoidm1lc3Mtd3MtYXV0by1TR/Cfh7jwn4esLTUiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9",
+      "ip": "129.150.44.64",
+      "country": "SG",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiIxMjkuMTUwLjQ0LjY0IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJkYTI1N2U3My1mMDJiLTQ1YWItOTkxNi03YmFmMTU0YzQ3YTMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvamhuZHNtbGFuajExMjIzIiwicG9ydCI6NDYwNzUsInBzIjoidm1lc3Mtd3MtYXV0by1TR/Cfh7jwn4esLTUiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9"
     }
   ]
 }

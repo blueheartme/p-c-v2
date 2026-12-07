@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-27T17:46:39.195951",
+  "updated": "2026-12-07T05:39:02.337246",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "195.58.46.231",
+      "address": "91.199.147.41",
       "port": "443",
-      "id": "bbb945a6-7d16-4099-b802-d3a7ccebd3ca",
-      "name": "@filembad",
-      "network": "grpc",
-      "sni": "node43.lmdscdn.ru",
-      "host": "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-      "security": "reality",
+      "id": "4d945644-69ab-47e0-98b3-d43a6313135d",
+      "name": "05 | VLESS | 594ms | J66ms | Q84.8 | Xray",
+      "network": "ws",
+      "sni": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV",
+      "host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV",
+      "security": "tls",
       "flow": "",
       "encryption": "none",
       "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://bbb945a6-7d16-4099-b802-d3a7ccebd3ca@195.58.46.231:443?security=reality&encryption=none&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&fp=firefox&type=grpc&serviceName=livestreamcontent&sni=node43.lmdscdn.ru&sid=b8abb26d3cfadcfb&authority=Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#vless-grpc-reality-firefox-CZ%F0%9F%87%A8%F0%9F%87%BF-1",
-      "ip": "195.58.46.231",
+      "fingerprint": "chrome",
+      "original": "vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?encryption=none&security=tls&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome&type=ws&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchrome#vless-ws-tls-chrome-CZ%F0%9F%87%A8%F0%9F%87%BF-1",
+      "ip": "91.199.147.41",
       "country": "CZ",
       "cdn": null,
-      "rebuilt": "vless://bbb945a6-7d16-4099-b802-d3a7ccebd3ca@195.58.46.231:443?security=reality&encryption=none&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&fp=firefox&type=grpc&serviceName=livestreamcontent&sni=node43.lmdscdn.ru&sid=b8abb26d3cfadcfb&authority=Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#vless-grpc-reality-firefox-CZ%F0%9F%87%A8%F0%9F%87%BF-1"
+      "rebuilt": "vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?encryption=none&security=tls&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome&type=ws&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchrome#vless-ws-tls-chrome-CZ%F0%9F%87%A8%F0%9F%87%BF-1"
     }
   ]
 }
