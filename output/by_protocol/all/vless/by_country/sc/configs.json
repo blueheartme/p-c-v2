@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-07T05:39:02.368129",
-  "count": 1,
+  "updated": "2026-12-07T21:16:42.635794",
+  "count": 3,
   "configs": [
+    {
+      "type": "vless",
+      "address": "196.240.4.23",
+      "port": "443",
+      "id": "0a6d793d-c0a7-4085-ab1e-7a8273c6516e",
+      "name": "@filembad",
+      "network": "xhttp",
+      "sni": "0a6d793d.ferrin.uk",
+      "host": "",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk#vless-xhttp-tls-chrome-SC%F0%9F%87%B8%F0%9F%87%A8-1",
+      "ip": "196.240.4.23",
+      "country": "SC",
+      "cdn": null,
+      "rebuilt": "vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk#vless-xhttp-tls-chrome-SC%F0%9F%87%B8%F0%9F%87%A8-1"
+    },
+    {
+      "type": "vless",
+      "address": "196.240.4.22",
+      "port": "443",
+      "id": "4c922a45-0f84-449e-8bc9-99d9e2b7cf06",
+      "name": "@filembad",
+      "network": "xhttp",
+      "sni": "4c922a45.ferrin.uk",
+      "host": "",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443/?type=xhttp&encryption=none&flow=&security=tls&sni=4c922a45.ferrin.uk&alpn=h2&fp=firefox#vless-xhttp-tls-firefox-SC%F0%9F%87%B8%F0%9F%87%A8-2",
+      "ip": "196.240.4.22",
+      "country": "SC",
+      "cdn": null,
+      "rebuilt": "vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443/?type=xhttp&encryption=none&flow=&security=tls&sni=4c922a45.ferrin.uk&alpn=h2&fp=firefox#vless-xhttp-tls-firefox-SC%F0%9F%87%B8%F0%9F%87%A8-2"
+    },
     {
       "type": "vless",
       "address": "api.ferrin.uk",
@@ -16,11 +56,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=auto&path=%2Fes%2F%3F%40MARAMBASHI&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0#vless-xhttp-tls-SC%F0%9F%87%B8%F0%9F%87%A8-1",
-      "ip": "196.240.4.24",
+      "original": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=auto&path=%2Fes%2F%3F%40MARAMBASHI&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0#vless-xhttp-tls-SC%F0%9F%87%B8%F0%9F%87%A8-3",
+      "ip": "196.240.6.120",
       "country": "SC",
       "cdn": null,
-      "rebuilt": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=auto&path=%2Fes%2F%3F%40MARAMBASHI&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0#vless-xhttp-tls-SC%F0%9F%87%B8%F0%9F%87%A8-1"
+      "rebuilt": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=auto&path=%2Fes%2F%3F%40MARAMBASHI&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0#vless-xhttp-tls-SC%F0%9F%87%B8%F0%9F%87%A8-3"
     }
   ]
 }
