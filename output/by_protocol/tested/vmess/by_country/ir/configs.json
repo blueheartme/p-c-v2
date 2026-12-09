@@ -1,23 +1,40 @@
 {
-  "updated": "2026-12-08T09:20:03.336320",
-  "count": 1,
+  "updated": "2026-12-09T01:35:06.587640",
+  "count": 2,
   "configs": [
     {
       "type": "vmess",
       "address": "188.114.96.2",
       "port": "443",
       "id": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
-      "name": "@meliproxyy",
+      "name": "@filembad",
       "network": "ws",
       "host": "www.windowsmsidownloads.com",
       "sni": "www.windowsmsidownloads.com",
-      "original": "vmess://eyJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwicGF0aCI6Ii90cnV0aCIsInBzIjoidm1lc3MtYXV0by13cy10bHMtQXJ2YW5DbG91ZC1JUvCfh67wn4e3LTE3IiwicG9ydCI6IjQ0MyIsInYiOiIyIiwidGxzIjoidGxzIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJhZGQiOiIxODguMTE0Ljk2LjIiLCJmcCI6ImNocm9tZSJ9",
+      "original": "vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoidm1lc3MtYXV0by13cy0tLS0tdGxzLUFydmFuQ2xvdWQtSVLwn4eu8J+Hty0xNiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==",
       "ip": "188.114.96.2",
       "country": "IR",
       "cdn": "arvancloud",
       "tested": true,
       "working": true,
-      "rebuilt": "vmess://eyJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwicGF0aCI6Ii90cnV0aCIsInBzIjoidm1lc3MtYXV0by13cy10bHMtQXJ2YW5DbG91ZC1JUvCfh67wn4e3LTE3IiwicG9ydCI6IjQ0MyIsInYiOiIyIiwidGxzIjoidGxzIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJhZGQiOiIxODguMTE0Ljk2LjIiLCJmcCI6ImNocm9tZSJ9"
+      "rebuilt": "vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoidm1lc3MtYXV0by13cy0tLS0tdGxzLUFydmFuQ2xvdWQtSVLwn4eu8J+Hty0xNiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+    },
+    {
+      "type": "vmess",
+      "address": "s12.ecotelnetwork.com",
+      "port": "44580",
+      "id": "1b4eea04-b2cd-44c2-b274-fff60b74a6d7",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "host": "",
+      "sni": "",
+      "original": "vmess://eyJhZGQiOiJzMTIuZWNvdGVsbmV0d29yay5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiMWI0ZWVhMDQtYjJjZC00NGMyLWIyNzQtZmZmNjBiNzRhNmQ3IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiI0NDU4MCIsInBzIjoidm1lc3MtYXV0by10Y3AtSVLwn4eu8J+Hty0yOSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "ip": "94.184.18.141",
+      "country": "IR",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "vmess://eyJhZGQiOiJzMTIuZWNvdGVsbmV0d29yay5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiMWI0ZWVhMDQtYjJjZC00NGMyLWIyNzQtZmZmNjBiNzRhNmQ3IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiI0NDU4MCIsInBzIjoidm1lc3MtYXV0by10Y3AtSVLwn4eu8J+Hty0yOSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
     }
   ]
 }
