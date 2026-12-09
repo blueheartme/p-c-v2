@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-06T04:36:59.335292",
+  "updated": "2026-12-09T22:59:34.085369",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "45.131.210.30",
-      "port": "8880",
-      "id": "6202b230-417c-4d8e-b624-0f71afa9c75d",
+      "address": "45.131.4.255",
+      "port": "443",
+      "id": "FCEAD694-2E27-4EEB-8836-9D4ACF3E028B",
       "name": "@filembad",
       "network": "ws",
-      "sni": "",
-      "host": "vms.lifetime05.workers.dev",
-      "security": "none",
+      "sni": "ws.liuzedong.ltd",
+      "host": "ws.liuzedong.ltd",
+      "security": "tls",
       "flow": "",
-      "encryption": "",
+      "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@45.131.210.30:8880?security=none&type=ws&path=%2F&host=vms.lifetime05.workers.dev&packetEncoding=xudp#vless-ws-BZ%F0%9F%87%A7%F0%9F%87%BF-1",
-      "ip": "45.131.210.30",
+      "original": "vless://FCEAD694-2E27-4EEB-8836-9D4ACF3E028B@45.131.4.255:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=ws.liuzedong.ltd&type=ws&allowInsecure=0&sni=ws.liuzedong.ltd#vless-ws-tls-BZ%F0%9F%87%A7%F0%9F%87%BF-1",
+      "ip": "45.131.4.255",
       "country": "BZ",
       "cdn": null,
-      "rebuilt": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@45.131.210.30:8880?security=none&type=ws&path=%2F&host=vms.lifetime05.workers.dev&packetEncoding=xudp#vless-ws-BZ%F0%9F%87%A7%F0%9F%87%BF-1"
+      "rebuilt": "vless://FCEAD694-2E27-4EEB-8836-9D4ACF3E028B@45.131.4.255:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=ws.liuzedong.ltd&type=ws&allowInsecure=0&sni=ws.liuzedong.ltd#vless-ws-tls-BZ%F0%9F%87%A7%F0%9F%87%BF-1"
     }
   ]
 }

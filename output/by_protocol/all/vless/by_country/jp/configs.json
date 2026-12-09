@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-09T01:35:06.530807",
+  "updated": "2026-12-09T22:59:34.099163",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "23.175.24.80",
+      "address": "15.168.173.144",
       "port": "443",
-      "id": "1666cdd5-b83f-4dfd-bc46-3af4325e5d87",
-      "name": "@meliproxyy",
+      "id": "e0306a33-9971-4b75-a5e0-a176a5a48a2e",
+      "name": "Japan+AWS",
       "network": "tcp",
-      "sni": "www.apple.com",
+      "sni": "swdist.apple.com",
       "host": "",
       "security": "reality",
-      "flow": "xtls-rprx-vision",
+      "flow": "",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443?security=reality&encryption=none&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=9c29d5bf24cadfba#vless-xtls-rprx-vision-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-30",
-      "ip": "23.175.24.80",
+      "fingerprint": "ios",
+      "original": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-1",
+      "ip": "15.168.173.144",
       "country": "JP",
       "cdn": null,
-      "rebuilt": "vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443?security=reality&encryption=none&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=9c29d5bf24cadfba#vless-xtls-rprx-vision-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-30"
+      "rebuilt": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-1"
     }
   ]
 }
