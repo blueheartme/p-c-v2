@@ -1,54 +1,21 @@
 {
-  "updated": "2026-12-09T22:59:34.077039",
-  "count": 3,
+  "updated": "2026-12-10T12:26:34.821042",
+  "count": 1,
   "configs": [
-    {
-      "type": "vless",
-      "address": "50.7.184.28",
-      "port": "443",
-      "id": "a7810e85-0ce5-41b8-9868-c9435618b85e",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "hb.sdvgamma.top",
-      "host": "",
-      "security": "tls",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://a7810e85-0ce5-41b8-9868-c9435618b85e@50.7.184.28:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=hb.sdvgamma.top#vless-xtls-rprx-vision-tcp-tls-firefox-AT%F0%9F%87%A6%F0%9F%87%B9-1",
-      "ip": "50.7.184.28",
-      "country": "AT",
-      "cdn": null,
-      "rebuilt": "vless://a7810e85-0ce5-41b8-9868-c9435618b85e@50.7.184.28:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=hb.sdvgamma.top#vless-xtls-rprx-vision-tcp-tls-firefox-AT%F0%9F%87%A6%F0%9F%87%B9-1"
-    },
     {
       "type": "vmess",
       "address": "154.47.19.225",
       "port": "1270",
       "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇩🇪@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "name": "@meliproxyy",
       "network": "tcp",
       "host": "xmfhlpy.com",
       "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQVTwn4em8J+HuS0yIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+      "original": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQVTwn4em8J+HuS0xIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
       "ip": "154.47.19.225",
       "country": "AT",
       "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQVTwn4em8J+HuS0yIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
-    },
-    {
-      "type": "ss",
-      "address": "152.53.1.57",
-      "port": "8388",
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
-      "name": "YFZ 502 @Outline_Vpn",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#YFZ%20502%20%40Outline_Vpn",
-      "ip": "152.53.1.57",
-      "country": "AT",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#YFZ%20502%20%40Outline_Vpn"
+      "rebuilt": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy1hdXRvLXRjcC10bHMtQVTwn4em8J+HuS0xIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
     }
   ]
 }

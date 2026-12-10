@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T22:59:34.117498",
-  "count": 1,
+  "updated": "2026-12-10T12:26:34.903035",
+  "count": 2,
   "configs": [
     {
       "type": "trojan",
@@ -10,11 +10,27 @@
       "name": "🔰 @prrofile_purple (تلگرام)",
       "sni": "api.85s.me",
       "host": "api.85s.me",
-      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-104",
+      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-92",
       "ip": "144.31.252.100",
       "country": "DE",
       "cdn": null,
-      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-104"
+      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-92"
+    },
+    {
+      "type": "trojan",
+      "address": "46.203.233.127",
+      "port": "8446",
+      "password": "Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF",
+      "name": "@filembad",
+      "sni": "filesf1c9.static.tv-av.fun",
+      "host": "/?Telegram_Safewebs_Safewebs_Safewebs",
+      "original": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTelegram_Safewebs_Safewebs_Safewebs&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-99",
+      "ip": "46.203.233.127",
+      "country": "DE",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTelegram_Safewebs_Safewebs_Safewebs&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-99"
     }
   ]
 }
