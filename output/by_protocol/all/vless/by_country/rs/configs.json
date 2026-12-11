@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-25T06:27:12.046389",
+  "updated": "2026-12-11T07:53:47.879452",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "45.130.125.126",
+      "address": "150.40.126.36",
       "port": "443",
-      "id": "b69b43d1-091d-4d7c-90b2-7a8bbad9d6a9",
-      "name": "🏳️ Jafar | 🛡️🔥 251ms",
-      "network": "ws",
-      "sni": "BItter-CreDIT-61b8.b76EbA0aBb.wORkerS.dEv",
-      "host": "BItter-CreDIT-61b8.b76EbA0aBb.wORkerS.dEv",
+      "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "name": "🇷🇸 RS 1",
+      "network": "grpc",
+      "sni": "static-7wpa.sagereef.org",
+      "host": "",
       "security": "tls",
       "flow": "",
-      "encryption": "none",
+      "encryption": "",
       "headerType": "",
-      "fingerprint": "",
-      "original": "vless://b69b43d1-091d-4d7c-90b2-7a8bbad9d6a9@45.130.125.126:443?alpn=http%2F1.1&encryption=none&host=BItter-CreDIT-61b8.b76EbA0aBb.wORkerS.dEv&path=%2FeyJqdW5rIjoiY0U2T212Y21yeEhUZHRKYSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0&security=tls&sni=BItter-CreDIT-61b8.b76EbA0aBb.wORkerS.dEv&type=ws#vless-ws-tls-RS%F0%9F%87%B7%F0%9F%87%B8-1",
-      "ip": "45.130.125.126",
+      "fingerprint": "firefox",
+      "original": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-RS%F0%9F%87%B7%F0%9F%87%B8-1",
+      "ip": "150.40.126.36",
       "country": "RS",
       "cdn": null,
-      "rebuilt": "vless://b69b43d1-091d-4d7c-90b2-7a8bbad9d6a9@45.130.125.126:443?alpn=http%2F1.1&encryption=none&host=BItter-CreDIT-61b8.b76EbA0aBb.wORkerS.dEv&path=%2FeyJqdW5rIjoiY0U2T212Y21yeEhUZHRKYSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0&security=tls&sni=BItter-CreDIT-61b8.b76EbA0aBb.wORkerS.dEv&type=ws#vless-ws-tls-RS%F0%9F%87%B7%F0%9F%87%B8-1"
+      "rebuilt": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-RS%F0%9F%87%B7%F0%9F%87%B8-1"
     }
   ]
 }

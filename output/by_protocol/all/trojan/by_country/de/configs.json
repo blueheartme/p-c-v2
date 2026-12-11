@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T12:26:34.903035",
-  "count": 2,
+  "updated": "2026-12-11T07:53:47.896894",
+  "count": 3,
   "configs": [
     {
       "type": "trojan",
@@ -10,27 +10,43 @@
       "name": "🔰 @prrofile_purple (تلگرام)",
       "sni": "api.85s.me",
       "host": "api.85s.me",
-      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-92",
+      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-78",
       "ip": "144.31.252.100",
       "country": "DE",
       "cdn": null,
-      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-92"
+      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-78"
+    },
+    {
+      "type": "trojan",
+      "address": "77.216.141.104",
+      "port": "2083",
+      "password": "86b37665aed94eb0e1673363e9ea4b6b",
+      "name": "6|@ConfingV2RaayNG",
+      "sni": "v2.bitfabric.cam",
+      "host": "",
+      "original": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-103",
+      "ip": "77.216.141.104",
+      "country": "DE",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-103"
     },
     {
       "type": "trojan",
       "address": "46.203.233.127",
       "port": "8446",
       "password": "Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF",
-      "name": "@filembad",
+      "name": "@meliproxyy",
       "sni": "filesf1c9.static.tv-av.fun",
-      "host": "/?Telegram_Safewebs_Safewebs_Safewebs",
-      "original": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTelegram_Safewebs_Safewebs_Safewebs&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-99",
+      "host": "",
+      "original": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-104",
       "ip": "46.203.233.127",
       "country": "DE",
       "cdn": null,
       "tested": true,
       "working": true,
-      "rebuilt": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTelegram_Safewebs_Safewebs_Safewebs&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-99"
+      "rebuilt": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-104"
     }
   ]
 }

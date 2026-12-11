@@ -1,22 +1,38 @@
 {
-  "updated": "2026-12-10T12:26:34.968764",
-  "count": 1,
+  "updated": "2026-12-11T07:53:47.944443",
+  "count": 2,
   "configs": [
+    {
+      "type": "trojan",
+      "address": "77.216.141.104",
+      "port": "2083",
+      "password": "86b37665aed94eb0e1673363e9ea4b6b",
+      "name": "6|@ConfingV2RaayNG",
+      "sni": "v2.bitfabric.cam",
+      "host": "",
+      "original": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-103",
+      "ip": "77.216.141.104",
+      "country": "DE",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-103"
+    },
     {
       "type": "trojan",
       "address": "46.203.233.127",
       "port": "8446",
       "password": "Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF",
-      "name": "@filembad",
+      "name": "@meliproxyy",
       "sni": "filesf1c9.static.tv-av.fun",
-      "host": "/?Telegram_Safewebs_Safewebs_Safewebs",
-      "original": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTelegram_Safewebs_Safewebs_Safewebs&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-99",
+      "host": "",
+      "original": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-104",
       "ip": "46.203.233.127",
       "country": "DE",
       "cdn": null,
       "tested": true,
       "working": true,
-      "rebuilt": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTelegram_Safewebs_Safewebs_Safewebs&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-99"
+      "rebuilt": "trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-104"
     }
   ]
 }

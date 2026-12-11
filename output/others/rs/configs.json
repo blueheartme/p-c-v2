@@ -1,18 +1,26 @@
 {
-  "updated": "2026-11-28T05:49:49.805723",
+  "updated": "2026-12-11T07:53:47.820699",
   "count": 1,
   "configs": [
     {
-      "type": "tg",
-      "address": "185.48.251.111",
+      "type": "vless",
+      "address": "150.40.126.36",
       "port": "443",
-      "secret": "dd3734eba41c93d0154af5016413b6a00e",
-      "name": "",
-      "original": "https://t.me/proxy?server=185.48.251.111&port=443&secret=dd3734eba41c93d0154af5016413b6a00e",
-      "ip": "185.48.251.111",
+      "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "name": "🇷🇸 RS 1",
+      "network": "grpc",
+      "sni": "static-7wpa.sagereef.org",
+      "host": "",
+      "security": "tls",
+      "flow": "",
+      "encryption": "",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-RS%F0%9F%87%B7%F0%9F%87%B8-1",
+      "ip": "150.40.126.36",
       "country": "RS",
       "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=185.48.251.111&port=443&secret=dd3734eba41c93d0154af5016413b6a00e"
+      "rebuilt": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-RS%F0%9F%87%B7%F0%9F%87%B8-1"
     }
   ]
 }
