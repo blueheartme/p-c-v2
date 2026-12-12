@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-11T07:53:47.825801",
-  "count": 1,
+  "updated": "2026-12-12T01:02:27.153401",
+  "count": 2,
   "configs": [
+    {
+      "type": "vless",
+      "address": "91.149.167.147",
+      "port": "8443",
+      "id": "1cb47241-7a0b-4c21-85b6-b4833772487c",
+      "name": "09 | VLESS | 565ms | J71ms | Q70.4 | Xray",
+      "network": "ws",
+      "sni": "iok.yunn.me",
+      "host": "iok.yunn.me",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://1cb47241-7a0b-4c21-85b6-b4833772487c@91.149.167.147:8443?encryption=none&security=tls&sni=iok.yunn.me&fp=chrome&type=ws&host=iok.yunn.me&path=%2Finfo%2Fdocument%2Fproxyip%3DProxyIP.US.CMLiussss.net%3Fed%3D2560#vless-ws-tls-chrome-BY%F0%9F%87%A7%F0%9F%87%BE-1",
+      "ip": "91.149.167.147",
+      "country": "BY",
+      "cdn": null,
+      "rebuilt": "vless://1cb47241-7a0b-4c21-85b6-b4833772487c@91.149.167.147:8443?encryption=none&security=tls&sni=iok.yunn.me&fp=chrome&type=ws&host=iok.yunn.me&path=%2Finfo%2Fdocument%2Fproxyip%3DProxyIP.US.CMLiussss.net%3Fed%3D2560#vless-ws-tls-chrome-BY%F0%9F%87%A7%F0%9F%87%BE-1"
+    },
     {
       "type": "vless",
       "address": "178.172.227.124",
@@ -16,11 +36,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?security=reality&encryption=none&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&sid=8debcf36f1cc69ff#vless-xtls-rprx-vision-tcp-reality-BY%F0%9F%87%A7%F0%9F%87%BE-1",
+      "original": "vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?security=reality&encryption=none&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&sid=8debcf36f1cc69ff#vless-xtls-rprx-vision-tcp-reality-BY%F0%9F%87%A7%F0%9F%87%BE-2",
       "ip": "178.172.227.124",
       "country": "BY",
       "cdn": null,
-      "rebuilt": "vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?security=reality&encryption=none&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&sid=8debcf36f1cc69ff#vless-xtls-rprx-vision-tcp-reality-BY%F0%9F%87%A7%F0%9F%87%BE-1"
+      "rebuilt": "vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?security=reality&encryption=none&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&sid=8debcf36f1cc69ff#vless-xtls-rprx-vision-tcp-reality-BY%F0%9F%87%A7%F0%9F%87%BE-2"
     }
   ]
 }

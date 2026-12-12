@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T07:53:47.872966",
-  "count": 3,
+  "updated": "2026-12-12T01:02:27.179565",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
@@ -24,26 +24,6 @@
     },
     {
       "type": "vless",
-      "address": "45.95.169.35",
-      "port": "443",
-      "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-      "name": "🇭🇷 HR 1",
-      "network": "grpc",
-      "sni": "pages-q2dd.sagereef.org",
-      "host": "",
-      "security": "tls",
-      "flow": "",
-      "encryption": "",
-      "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&sni=pages-q2dd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-HR%F0%9F%87%AD%F0%9F%87%B7-2",
-      "ip": "45.95.169.35",
-      "country": "HR",
-      "cdn": null,
-      "rebuilt": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&sni=pages-q2dd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-HR%F0%9F%87%AD%F0%9F%87%B7-2"
-    },
-    {
-      "type": "vless",
       "address": "45.95.169.31",
       "port": "443",
       "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
@@ -56,11 +36,11 @@
       "encryption": "",
       "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-HR%F0%9F%87%AD%F0%9F%87%B7-3",
+      "original": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-HR%F0%9F%87%AD%F0%9F%87%B7-2",
       "ip": "45.95.169.31",
       "country": "HR",
       "cdn": null,
-      "rebuilt": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-HR%F0%9F%87%AD%F0%9F%87%B7-3"
+      "rebuilt": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=%2f#vless-grpc-tls-firefox-HR%F0%9F%87%AD%F0%9F%87%B7-2"
     }
   ]
 }

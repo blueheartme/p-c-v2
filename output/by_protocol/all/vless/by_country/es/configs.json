@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-11T07:53:47.878032",
-  "count": 3,
+  "updated": "2026-12-12T01:02:27.173081",
+  "count": 4,
   "configs": [
-    {
-      "type": "vless",
-      "address": "demsn.welnax.ir",
-      "port": "2087",
-      "id": "a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b",
-      "name": "YFZ 729 @Outline_Vpn",
-      "network": "xhttp",
-      "sni": "demsn.welnax.ir",
-      "host": "demsn.welnax.ir",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b@demsn.welnax.ir:2087?mode=auto&path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=demsn.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsn.welnax.ir#vless-xhttp-tls-chrome-ES%F0%9F%87%AA%F0%9F%87%B8-1",
-      "ip": "143.246.139.171",
-      "country": "ES",
-      "cdn": null,
-      "rebuilt": "vless://a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b@demsn.welnax.ir:2087?mode=auto&path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=demsn.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsn.welnax.ir#vless-xhttp-tls-chrome-ES%F0%9F%87%AA%F0%9F%87%B8-1"
-    },
     {
       "type": "vless",
       "address": "185.200.244.37",
@@ -36,11 +16,51 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-2",
+      "original": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-1",
       "ip": "185.200.244.37",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-2"
+      "rebuilt": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?mode=auto&path=%2Fapi%2Fv2%2F7d94497a&security=reality&encryption=none&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&host=185.200.244.37&type=xhttp&sni=es1.green-tg.com&sid=0bf13fb706784403#vless-xhttp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-1"
+    },
+    {
+      "type": "vless",
+      "address": "196.196.149.4",
+      "port": "443",
+      "id": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "name": "12 | VLESS | 2352ms | J2396ms | Q45.0 | Xray",
+      "network": "grpc",
+      "sni": "ec5a2bg.es2.hopnode.icu",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?encryption=none&security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&authority=&serviceName=fbff9296e4c2&mode=gun#vless-grpc-reality-firefox-ES%F0%9F%87%AA%F0%9F%87%B8-3",
+      "ip": "196.196.149.4",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?encryption=none&security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&authority=&serviceName=fbff9296e4c2&mode=gun#vless-grpc-reality-firefox-ES%F0%9F%87%AA%F0%9F%87%B8-3"
+    },
+    {
+      "type": "vless",
+      "address": "demsn.welnax.ir",
+      "port": "2087",
+      "id": "a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b",
+      "name": "YFZ 729 @Outline_Vpn",
+      "network": "xhttp",
+      "sni": "demsn.welnax.ir",
+      "host": "demsn.welnax.ir",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b@demsn.welnax.ir:2087?mode=auto&path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=demsn.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsn.welnax.ir#vless-xhttp-tls-chrome-ES%F0%9F%87%AA%F0%9F%87%B8-4",
+      "ip": "143.246.139.171",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vless://a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b@demsn.welnax.ir:2087?mode=auto&path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=demsn.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsn.welnax.ir#vless-xhttp-tls-chrome-ES%F0%9F%87%AA%F0%9F%87%B8-4"
     },
     {
       "type": "vless",
@@ -56,11 +76,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-3",
+      "original": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-5",
       "ip": "194.87.45.118",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-3"
+      "rebuilt": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&encryption=none&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&headerType=none&type=tcp&sni=3146e2t.es15.h1clayd.shop&sid=3989d4c92a195470#vless-tcp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-5"
     }
   ]
 }

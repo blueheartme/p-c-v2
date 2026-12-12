@@ -1,50 +1,26 @@
 {
-  "updated": "2026-12-11T07:53:47.818967",
-  "count": 4,
+  "updated": "2026-12-12T01:02:27.145733",
+  "count": 2,
   "configs": [
     {
-      "type": "tg",
-      "address": "103.190.233.20",
-      "port": "443",
-      "secret": "ee00000000000000000000000000000000636c6f7564666c6172652e636f6d",
-      "name": "",
-      "original": "https://t.me/proxy?server=103.190.233.20&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d",
-      "ip": "103.190.233.20",
-      "country": "HK",
-      "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=103.190.233.20&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d"
-    },
-    {
-      "type": "tg",
-      "address": "45.192.192.209",
-      "port": "8443",
-      "secret": "ee06dabda1ef135b74a2afba5fbec1235c7777772e636c6f7564666c6172652e636f6d",
-      "name": "",
-      "original": "https://t.me/proxy?server=45.192.192.209&port=8443&secret=ee06dabda1ef135b74a2afba5fbec1235c7777772e636c6f7564666c6172652e636f6d",
-      "ip": "45.192.192.209",
-      "country": "HK",
-      "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=45.192.192.209&port=8443&secret=ee06dabda1ef135b74a2afba5fbec1235c7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
       "type": "vless",
-      "address": "8.210.92.38",
-      "port": "443",
-      "id": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
-      "name": "🇭🇰 HK 2",
+      "address": "8.217.1.203",
+      "port": "8443",
+      "id": "8b17beac-b143-447d-aa68-14cbb121a602",
+      "name": "🇭🇰 HK 1",
       "network": "tcp",
-      "sni": "www.ebay.com",
-      "host": "www.ebay.com",
+      "sni": "www.apple.com",
+      "host": "www.apple.com",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "",
       "headerType": "none",
       "fingerprint": "firefox",
-      "original": "vless://4fc9dc3d-0d57-49e7-9bc0-e323165241bf@8.210.92.38:443?flow=xtls-rprx-vision&security=reality&sni=www.ebay.com&fp=firefox&pbk=vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA&sid=d78318845237d9a9&type=tcp&headerType=none&host=www.ebay.com&path=%2f#vless-xtls-rprx-vision-tcp-reality-firefox-HK%F0%9F%87%AD%F0%9F%87%B0-3",
-      "ip": "8.210.92.38",
+      "original": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&sid=0bf55f64&type=tcp&headerType=none&host=www.apple.com&path=%2f#vless-xtls-rprx-vision-tcp-reality-firefox-HK%F0%9F%87%AD%F0%9F%87%B0-1",
+      "ip": "8.217.1.203",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "vless://4fc9dc3d-0d57-49e7-9bc0-e323165241bf@8.210.92.38:443?flow=xtls-rprx-vision&security=reality&sni=www.ebay.com&fp=firefox&pbk=vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA&sid=d78318845237d9a9&type=tcp&headerType=none&host=www.ebay.com&path=%2f#vless-xtls-rprx-vision-tcp-reality-firefox-HK%F0%9F%87%AD%F0%9F%87%B0-3"
+      "rebuilt": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&sid=0bf55f64&type=tcp&headerType=none&host=www.apple.com&path=%2f#vless-xtls-rprx-vision-tcp-reality-firefox-HK%F0%9F%87%AD%F0%9F%87%B0-1"
     },
     {
       "type": "vmess",
@@ -55,11 +31,11 @@
       "network": "ws",
       "host": "",
       "sni": "bywxdhirqkjj8xaz.v.3dns.vip",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtdGxzLUhL8J+HrfCfh7AtNCIsImFkZCI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsInBvcnQiOjQ0MywiaWQiOiIyMzRhODA0MTJiNGQ0NGEzYThkODUyM2NiZmQ1OGRjNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii93cy12bWVzcyIsInRscyI6InRscyIsInNuaSI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsImZwIjpudWxsfQ==",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtdGxzLUhL8J+HrfCfh7AtMiIsImFkZCI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsInBvcnQiOjQ0MywiaWQiOiIyMzRhODA0MTJiNGQ0NGEzYThkODUyM2NiZmQ1OGRjNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii93cy12bWVzcyIsInRscyI6InRscyIsInNuaSI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsImZwIjpudWxsfQ==",
       "ip": "47.86.90.31",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtdGxzLUhL8J+HrfCfh7AtNCIsImFkZCI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsInBvcnQiOjQ0MywiaWQiOiIyMzRhODA0MTJiNGQ0NGEzYThkODUyM2NiZmQ1OGRjNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii93cy12bWVzcyIsInRscyI6InRscyIsInNuaSI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsImZwIjpudWxsfQ=="
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8td3MtdGxzLUhL8J+HrfCfh7AtMiIsImFkZCI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsInBvcnQiOjQ0MywiaWQiOiIyMzRhODA0MTJiNGQ0NGEzYThkODUyM2NiZmQ1OGRjNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii93cy12bWVzcyIsInRscyI6InRscyIsInNuaSI6ImJ5d3hkaGlycWtqajh4YXoudi4zZG5zLnZpcCIsImZwIjpudWxsfQ=="
     }
   ]
 }

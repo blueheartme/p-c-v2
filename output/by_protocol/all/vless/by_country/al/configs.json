@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-19T05:26:23.180042",
+  "updated": "2026-12-12T01:02:27.179298",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "alb.rvpn.online",
+      "address": "130.49.189.27",
       "port": "443",
-      "id": "89JvSXAa4rpktO",
+      "id": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
       "name": "@filembad",
-      "network": "tcp",
-      "sni": "www.heise.de",
+      "network": "grpc",
+      "sni": "dji.com",
       "host": "",
       "security": "reality",
-      "flow": "xtls-rprx-vision",
+      "flow": "",
       "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://89JvSXAa4rpktO@alb.rvpn.online:443?security=reality&encryption=none&pbk=XMvZvBbY8rIlWFNGB6IDzDOf-xBPm4737KN9weKltBc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de&sid=f5bce2ac#vless-xtls-rprx-vision-tcp-reality-chrome-AL%F0%9F%87%A6%F0%9F%87%B1-1",
-      "ip": "157.22.240.50",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%87%A6%F0%9F%87%B1-1",
+      "ip": "130.49.189.27",
       "country": "AL",
       "cdn": null,
-      "rebuilt": "vless://89JvSXAa4rpktO@alb.rvpn.online:443?security=reality&encryption=none&pbk=XMvZvBbY8rIlWFNGB6IDzDOf-xBPm4737KN9weKltBc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de&sid=f5bce2ac#vless-xtls-rprx-vision-tcp-reality-chrome-AL%F0%9F%87%A6%F0%9F%87%B1-1"
+      "rebuilt": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%87%A6%F0%9F%87%B1-1"
     }
   ]
 }

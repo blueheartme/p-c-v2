@@ -1,58 +1,26 @@
 {
-  "updated": "2026-12-09T22:59:34.085025",
-  "count": 4,
+  "updated": "2026-12-12T01:02:27.154648",
+  "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "130.49.189.158",
-      "port": "43558",
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=",
-      "name": "🇦🇱 AL 2",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%202",
-      "ip": "130.49.189.158",
+      "type": "vless",
+      "address": "130.49.189.27",
+      "port": "443",
+      "id": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
+      "name": "@filembad",
+      "network": "grpc",
+      "sni": "dji.com",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "firefox",
+      "original": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%87%A6%F0%9F%87%B1-1",
+      "ip": "130.49.189.27",
       "country": "AL",
       "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%202"
-    },
-    {
-      "type": "ss",
-      "address": "130.49.189.158",
-      "port": "43558",
-      "method": "chacha20-ietf-poly1305",
-      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=",
-      "name": "🇦🇱 AL 5",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKWWV2T3JtdWp1ckpzTlAxYXRhMGtOZmpzeHdGTEFoZ0Q3M21yWlBKUDFJPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%205",
-      "ip": "130.49.189.158",
-      "country": "AL",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKWWV2T3JtdWp1ckpzTlAxYXRhMGtOZmpzeHdGTEFoZ0Q3M21yWlBKUDFJPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%205"
-    },
-    {
-      "type": "ss",
-      "address": "130.49.189.158",
-      "port": "43558",
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=",
-      "name": "🇦🇱 AL 3",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%203",
-      "ip": "130.49.189.158",
-      "country": "AL",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%203"
-    },
-    {
-      "type": "ss",
-      "address": "130.49.189.158",
-      "port": "43558",
-      "method": "chacha20-ietf-poly1305",
-      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=",
-      "name": "🇦🇱 AL 7",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%207",
-      "ip": "130.49.189.158",
-      "country": "AL",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%207"
+      "rebuilt": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%87%A6%F0%9F%87%B1-1"
     }
   ]
 }
