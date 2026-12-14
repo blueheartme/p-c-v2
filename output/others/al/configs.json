@@ -1,26 +1,32 @@
 {
-  "updated": "2026-12-12T01:02:27.154648",
-  "count": 1,
+  "updated": "2026-12-14T06:00:33.815714",
+  "count": 2,
   "configs": [
     {
-      "type": "vless",
-      "address": "130.49.189.27",
-      "port": "443",
-      "id": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
-      "name": "@filembad",
-      "network": "grpc",
-      "sni": "dji.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%87%A6%F0%9F%87%B1-1",
-      "ip": "130.49.189.27",
+      "type": "ss",
+      "address": "130.49.189.158",
+      "port": "43558",
+      "method": "chacha20-ietf-poly1305",
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQdjBwQ1lRcTMxazdFd2gySFlnSHJSalNEekJyQ01sK2hHMHBrQjJaK2hrPQ@130.49.189.158:43558#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+      "ip": "130.49.189.158",
       "country": "AL",
       "cdn": null,
-      "rebuilt": "vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=firefox&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#vless-grpc-reality-firefox-AL%F0%9F%87%A6%F0%9F%87%B1-1"
+      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQdjBwQ1lRcTMxazdFd2gySFlnSHJSalNEekJyQ01sK2hHMHBrQjJaK2hrPQ@130.49.189.158:43558#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
+    },
+    {
+      "type": "ss",
+      "address": "130.49.189.158",
+      "port": "43558",
+      "method": "chacha20-ietf-poly1305",
+      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ@130.49.189.158:43558#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+      "ip": "130.49.189.158",
+      "country": "AL",
+      "cdn": null,
+      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ@130.49.189.158:43558#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29"
     }
   ]
 }
