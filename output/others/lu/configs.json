@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-16T03:23:33.728676",
-  "count": 1,
+  "updated": "2026-12-16T18:35:56.003794",
+  "count": 2,
   "configs": [
+    {
+      "type": "vless",
+      "address": "sos.v4.rnpteam.com",
+      "port": "443",
+      "id": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
+      "name": "اگه میخوای قطع نشی جوین شو : @farsiproxy",
+      "network": "ws",
+      "sni": "force-xn.xelfona.ir",
+      "host": "force-xn.xelfona.ir",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "",
+      "original": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-LU%F0%9F%87%B1%F0%9F%87%BA-1",
+      "ip": "172.255.253.140",
+      "country": "LU",
+      "cdn": null,
+      "rebuilt": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-LU%F0%9F%87%B1%F0%9F%87%BA-1"
+    },
     {
       "type": "tg",
       "address": "valenki.kemerovo.online",
@@ -9,7 +29,7 @@
       "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
       "name": "",
       "original": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "ip": "85.204.246.27",
+      "ip": "185.188.146.97",
       "country": "LU",
       "cdn": null,
       "rebuilt": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
