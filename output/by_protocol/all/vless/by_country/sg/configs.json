@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-15T04:19:43.750057",
-  "count": 2,
+  "updated": "2026-12-16T03:23:33.786705",
+  "count": 3,
   "configs": [
     {
       "type": "vless",
-      "address": "163.128.98.104",
+      "address": "163.128.98.245",
       "port": "443",
-      "id": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
-      "name": "@i10VPN¹⁰",
+      "id": "999ccd5a-7f5d-4cd2-8686-176bb0dc507b",
+      "name": "برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩",
       "network": "tcp",
       "sni": "www.apple.com",
       "host": "",
@@ -15,12 +15,12 @@
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-3",
-      "ip": "163.128.98.104",
+      "fingerprint": "chrome",
+      "original": "vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&encryption=none&pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=f85930b7b7fd1b57#vless-xtls-rprx-vision-tcp-reality-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-1",
+      "ip": "163.128.98.245",
       "country": "SG",
       "cdn": null,
-      "rebuilt": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-3"
+      "rebuilt": "vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&encryption=none&pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=f85930b7b7fd1b57#vless-xtls-rprx-vision-tcp-reality-chrome-SG%F0%9F%87%B8%F0%9F%87%AC-1"
     },
     {
       "type": "vless",
@@ -41,6 +41,26 @@
       "country": "SG",
       "cdn": null,
       "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---i10VPN&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SG%F0%9F%87%B8%F0%9F%87%AC-4"
+    },
+    {
+      "type": "vless",
+      "address": "163.128.98.104",
+      "port": "443",
+      "id": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+      "name": "@i10VPN¹⁰",
+      "network": "tcp",
+      "sni": "www.apple.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-6",
+      "ip": "163.128.98.104",
+      "country": "SG",
+      "cdn": null,
+      "rebuilt": "vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=147ee475565ba91c#vless-xtls-rprx-vision-tcp-reality-SG%F0%9F%87%B8%F0%9F%87%AC-6"
     }
   ]
 }
