@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-17T04:12:01.563142",
-  "count": 3,
+  "updated": "2026-12-17T14:48:11.618004",
+  "count": 4,
   "configs": [
-    {
-      "type": "ss",
-      "address": "108.181.121.170",
-      "port": "443",
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP",
-      "name": "YFZ 771 @Outline_Vpn",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#YFZ%20771%20%40Outline_Vpn",
-      "ip": "108.181.121.170",
-      "country": "ES",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#YFZ%20771%20%40Outline_Vpn"
-    },
     {
       "type": "vless",
       "address": "s47-rel.gamerskadeh.ir",
@@ -29,11 +16,11 @@
       "encryption": "",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-rel.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-january-30506&host=s47-rel.gamerskadeh.ir&sni=s47-rel.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-2",
+      "original": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-rel.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-january-30504&host=s47-rel.gamerskadeh.ir&sni=s47-rel.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-1",
       "ip": "185.253.153.81",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-rel.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-january-30506&host=s47-rel.gamerskadeh.ir&sni=s47-rel.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-2"
+      "rebuilt": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-rel.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-january-30504&host=s47-rel.gamerskadeh.ir&sni=s47-rel.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-1"
     },
     {
       "type": "vless",
@@ -49,11 +36,39 @@
       "encryption": "",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-sp81-np.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-february&host=s47-sp81-np.gamerskadeh.ir&sni=s47-sp81-np.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-3",
+      "original": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-sp81-np.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-february&host=s47-sp81-np.gamerskadeh.ir&sni=s47-sp81-np.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-2",
       "ip": "185.253.153.81",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-sp81-np.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-february&host=s47-sp81-np.gamerskadeh.ir&sni=s47-sp81-np.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-3"
+      "rebuilt": "vless://058cf952-988c-443b-848e-f6308572b67d@s47-sp81-np.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=%2Fhello-february&host=s47-sp81-np.gamerskadeh.ir&sni=s47-sp81-np.gamerskadeh.ir&fp=#vless-ws-tls-ES%F0%9F%87%AA%F0%9F%87%B8-2"
+    },
+    {
+      "type": "vmess",
+      "address": "151.247.78.24",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇪🇸ES_12_@proxy_kafee",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxNTEuMjQ3Ljc4LjI0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1FU/Cfh6rwn4e4LTMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+      "ip": "151.247.78.24",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "vmess://eyJhZGQiOiIxNTEuMjQ3Ljc4LjI0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1FU/Cfh6rwn4e4LTMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+    },
+    {
+      "type": "ss",
+      "address": "108.181.121.170",
+      "port": "443",
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP",
+      "name": "@meliproxyy",
+      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#@meliproxyy",
+      "ip": "108.181.121.170",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#@meliproxyy"
     }
   ]
 }

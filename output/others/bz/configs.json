@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-14T06:00:33.822546",
+  "updated": "2026-12-17T14:48:11.621314",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "45.135.235.255",
-      "port": "443",
-      "id": "d9ce74bb-c0da-4865-80d3-32fedb7e2829",
+      "address": "45.131.4.255",
+      "port": "2083",
+      "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
       "name": "@meliproxyy",
       "network": "ws",
-      "sni": "worker3.mepepek404.workers.dev",
-      "host": "worker3.mepepek404.workers.dev",
+      "sni": "site.check-looks.space",
+      "host": "site.check-looks.space",
       "security": "tls",
       "flow": "",
       "encryption": "none",
       "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://d9ce74bb-c0da-4865-80d3-32fedb7e2829@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.mepepek404.workers.dev&path=%2FNxEvrDKOG7eWhZ20&security=tls&sni=worker3.mepepek404.workers.dev&type=ws#vless-ws-tls-firefox-BZ%F0%9F%87%A7%F0%9F%87%BF-1",
-      "ip": "45.135.235.255",
+      "fingerprint": "chrome",
+      "original": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#vless-ws-tls-chrome-BZ%F0%9F%87%A7%F0%9F%87%BF-1",
+      "ip": "45.131.4.255",
       "country": "BZ",
       "cdn": null,
-      "rebuilt": "vless://d9ce74bb-c0da-4865-80d3-32fedb7e2829@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.mepepek404.workers.dev&path=%2FNxEvrDKOG7eWhZ20&security=tls&sni=worker3.mepepek404.workers.dev&type=ws#vless-ws-tls-firefox-BZ%F0%9F%87%A7%F0%9F%87%BF-1"
+      "rebuilt": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#vless-ws-tls-chrome-BZ%F0%9F%87%A7%F0%9F%87%BF-1"
     }
   ]
 }
