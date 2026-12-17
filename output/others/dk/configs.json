@@ -1,26 +1,21 @@
 {
-  "updated": "2026-12-10T12:26:34.866607",
+  "updated": "2026-12-17T20:13:22.197376",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "9.205.153.93",
-      "port": "443",
-      "id": "4001213f-540e-42b3-8b70-b812a6ae981f",
-      "name": "@meliproxyy",
+      "type": "vmess",
+      "address": "149.88.109.2",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇩🇰 DK 1",
       "network": "tcp",
-      "sni": "www.msftconnecttest.com",
       "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&encryption=none&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.msftconnecttest.com&sid=3e58f1cd0d95a553#vless-xtls-rprx-vision-tcp-reality-chrome-DK%F0%9F%87%A9%F0%9F%87%B0-1",
-      "ip": "9.205.153.93",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ES/Cfh6nwn4ewLTEiLCJhZGQiOiIxNDkuODguMTA5LjIiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0=",
+      "ip": "149.88.109.2",
       "country": "DK",
       "cdn": null,
-      "rebuilt": "vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&encryption=none&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.msftconnecttest.com&sid=3e58f1cd0d95a553#vless-xtls-rprx-vision-tcp-reality-chrome-DK%F0%9F%87%A9%F0%9F%87%B0-1"
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ES/Cfh6nwn4ewLTEiLCJhZGQiOiIxNDkuODguMTA5LjIiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0="
     }
   ]
 }

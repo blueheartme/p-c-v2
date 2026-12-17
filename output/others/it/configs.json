@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-17T14:48:11.608405",
-  "count": 2,
+  "updated": "2026-12-17T20:13:22.183422",
+  "count": 5,
   "configs": [
+    {
+      "type": "ss",
+      "address": "91.201.65.122",
+      "port": "9053",
+      "method": "aes-256-cfb",
+      "password": "SBM7R883jBmnqe6C",
+      "name": "🇮🇹 IT 5",
+      "original": "ss://YWVzLTI1Ni1jZmI6U0JNN1I4ODNqQm1ucWU2Qw==@91.201.65.122:9053#%f0%9f%87%ae%f0%9f%87%b9%20IT%205",
+      "ip": "91.201.65.122",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6U0JNN1I4ODNqQm1ucWU2Qw==@91.201.65.122:9053#%f0%9f%87%ae%f0%9f%87%b9%20IT%205"
+    },
+    {
+      "type": "ss",
+      "address": "91.201.65.122",
+      "port": "9002",
+      "method": "aes-256-cfb",
+      "password": "b8KkNDjEd5QqFyRm",
+      "name": "🇮🇹 IT 8",
+      "original": "ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ==@91.201.65.122:9002#%f0%9f%87%ae%f0%9f%87%b9%20IT%208",
+      "ip": "91.201.65.122",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ==@91.201.65.122:9002#%f0%9f%87%ae%f0%9f%87%b9%20IT%208"
+    },
+    {
+      "type": "ss",
+      "address": "185.164.175.81",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "Channel@ConfingV2RaayNG",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Channel@ConfingV2RaayNG",
+      "ip": "185.164.175.81",
+      "country": "IT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Channel@ConfingV2RaayNG"
+    },
     {
       "type": "ss",
       "address": "57.131.21.102",
@@ -16,17 +55,19 @@
       "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#4|@ConfingV2RaayNG"
     },
     {
-      "type": "ss",
-      "address": "185.164.175.81",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "Channel@ConfingV2RaayNG",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Channel@ConfingV2RaayNG",
-      "ip": "185.164.175.81",
+      "type": "vmess",
+      "address": "149.22.91.238",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇮🇹 IT 2",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1JVPCfh67wn4e5LTUiLCJhZGQiOiIxNDkuMjIuOTEuMjM4IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
+      "ip": "149.22.91.238",
       "country": "IT",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Channel@ConfingV2RaayNG"
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1JVPCfh67wn4e5LTUiLCJhZGQiOiIxNDkuMjIuOTEuMjM4IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
     }
   ]
 }

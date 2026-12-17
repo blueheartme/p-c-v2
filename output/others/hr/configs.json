@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T14:48:11.615556",
-  "count": 1,
+  "updated": "2026-12-17T20:13:22.187679",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
@@ -21,6 +21,21 @@
       "country": "HR",
       "cdn": null,
       "rebuilt": "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&headerType=&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#vless-xtls-rprx-vision-tcp-reality-ios-HR%F0%9F%87%AD%F0%9F%87%B7-1"
+    },
+    {
+      "type": "vmess",
+      "address": "82.47.142.6",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇨🇿 CZ 38",
+      "network": "tcp",
+      "host": null,
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1IUvCfh63wn4e3LTIiLCJhZGQiOiI4Mi40Ny4xNDIuNiIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ==",
+      "ip": "82.47.142.6",
+      "country": "HR",
+      "cdn": null,
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1IUvCfh63wn4e3LTIiLCJhZGQiOiI4Mi40Ny4xNDIuNiIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ=="
     }
   ]
 }
