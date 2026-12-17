@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T18:35:55.981624",
+  "updated": "2026-12-17T04:12:01.559997",
   "count": 4,
   "configs": [
     {
       "type": "tg",
-      "address": "185.19.40.56",
+      "address": "185.19.40.108",
       "port": "4455",
       "secret": "dd104462821249bd7ac519130220c25d09",
       "name": "",
-      "original": "https://t.me/proxy?server=185.19.40.56&port=4455&secret=dd104462821249bd7ac519130220c25d09",
-      "ip": "185.19.40.56",
+      "original": "https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+      "ip": "185.19.40.108",
       "country": "RO",
       "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=185.19.40.56&port=4455&secret=dd104462821249bd7ac519130220c25d09"
+      "rebuilt": "https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09"
     },
     {
       "type": "tg",
@@ -27,28 +27,31 @@
       "rebuilt": "https://t.me/proxy?server=192.109.10.212&port=443&secret=ee6959e566b081cb3882dee11a3148daf37570646174652e6d6963726f736f66742e636f6d"
     },
     {
-      "type": "tg",
-      "address": "185.126.237.124",
-      "port": "4455",
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "name": "",
-      "original": "https://t.me/proxy?server=185.126.237.124&port=4455&secret=dd104462821249bd7ac519130220c25d09",
-      "ip": "185.126.237.124",
+      "type": "vmess",
+      "address": "172.111.130.8",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "host": "",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVJP8J+Ht/Cfh7QtMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "ip": "172.111.130.8",
       "country": "RO",
       "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=185.126.237.124&port=4455&secret=dd104462821249bd7ac519130220c25d09"
+      "rebuilt": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVJP8J+Ht/Cfh7QtMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
     },
     {
       "type": "tg",
-      "address": "185.19.40.108",
+      "address": "jadaid.pspro9.co.uk",
       "port": "4455",
       "secret": "dd104462821249bd7ac519130220c25d09",
       "name": "",
-      "original": "https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09",
-      "ip": "185.19.40.108",
+      "original": "https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+      "ip": "185.126.237.124",
       "country": "RO",
       "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09"
+      "rebuilt": "https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09"
     }
   ]
 }
