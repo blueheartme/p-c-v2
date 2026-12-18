@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-14T06:00:33.865932",
+  "updated": "2026-12-18T14:36:27.552504",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "sos.v4.rnpteam.com",
-      "port": "443",
-      "id": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
+      "address": "81.22.36.16",
+      "port": "52014",
+      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "name": "@meliproxyy",
-      "network": "ws",
-      "sni": "force-xn.xelfona.ir",
-      "host": "force-xn.xelfona.ir",
-      "security": "tls",
-      "flow": "",
+      "network": "tcp",
+      "sni": "cloudflare.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-IT%F0%9F%87%AE%F0%9F%87%B9-2",
-      "ip": "84.17.59.115",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-IT%F0%9F%87%AE%F0%9F%87%B9-8",
+      "ip": "81.22.36.16",
       "country": "IT",
       "cdn": null,
-      "rebuilt": "vless://d4d4e5b8-de0b-4453-a75e-46d7f331ba7d@sos.v4.rnpteam.com:443?pcs=591069fe7b66d9da758fc747b6aad483670dbca870c0c6283c10a2c67ce11f33&security=tls&encryption=none&insecure=0&host=force-xn.xelfona.ir&type=ws&allowInsecure=0&sni=force-xn.xelfona.ir#vless-ws-tls-IT%F0%9F%87%AE%F0%9F%87%B9-2"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-IT%F0%9F%87%AE%F0%9F%87%B9-8"
     }
   ]
 }
