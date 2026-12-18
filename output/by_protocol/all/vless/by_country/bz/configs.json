@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T14:36:27.559024",
+  "updated": "2026-12-18T20:16:36.056345",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "45.131.4.255",
-      "port": "2083",
-      "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+      "address": "45.131.4.152",
+      "port": "443",
+      "id": "50414e45-4c5f-5a45-5553-872babc7e24d",
       "name": "@meliproxyy",
       "network": "ws",
-      "sni": "site.check-looks.space",
-      "host": "site.check-looks.space",
+      "sni": "1jzx8seluqcs.mahdiharchegani.workers.dev",
+      "host": "1jzx8seluqcs.mahdiharchegani.workers.dev",
       "security": "tls",
       "flow": "",
       "encryption": "none",
       "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#vless-ws-tls-chrome-BZ%F0%9F%87%A7%F0%9F%87%BF-1",
-      "ip": "45.131.4.255",
+      "fingerprint": "unsafe",
+      "original": "vless://50414e45-4c5f-5a45-5553-872babc7e24d@45.131.4.152:443?path=%2Fstream%2FPANEL_ZEUS%2F872babc7e24d%2Floc-0&security=tls&encryption=none&insecure=0&host=1jzx8seluqcs.mahdiharchegani.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=1jzx8seluqcs.mahdiharchegani.workers.dev#vless-ws-tls-unsafe-BZ%F0%9F%87%A7%F0%9F%87%BF-1",
+      "ip": "45.131.4.152",
       "country": "BZ",
       "cdn": null,
-      "rebuilt": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#vless-ws-tls-chrome-BZ%F0%9F%87%A7%F0%9F%87%BF-1"
+      "rebuilt": "vless://50414e45-4c5f-5a45-5553-872babc7e24d@45.131.4.152:443?path=%2Fstream%2FPANEL_ZEUS%2F872babc7e24d%2Floc-0&security=tls&encryption=none&insecure=0&host=1jzx8seluqcs.mahdiharchegani.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=1jzx8seluqcs.mahdiharchegani.workers.dev#vless-ws-tls-unsafe-BZ%F0%9F%87%A7%F0%9F%87%BF-1"
     }
   ]
 }

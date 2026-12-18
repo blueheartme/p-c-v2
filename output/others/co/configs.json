@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-14T06:00:33.818755",
+  "updated": "2026-12-18T20:16:35.980844",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "157.137.238.218",
-      "port": "62145",
-      "id": "8fb65472-5957-4f64-ba2d-b5812b2f155a",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "",
-      "host": "",
-      "security": "",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.218:62145?security=&encryption=none&headerType=&type=tcp#vless-tcp-CO%F0%9F%87%A8%F0%9F%87%B4-1",
-      "ip": "157.137.238.218",
+      "type": "ss",
+      "address": "78.105.114.18",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇨🇴 CO 2",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@78.105.114.18:19999#%f0%9f%87%a8%f0%9f%87%b4%20CO%202",
+      "ip": "78.105.114.18",
       "country": "CO",
       "cdn": null,
-      "rebuilt": "vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.218:62145?security=&encryption=none&headerType=&type=tcp#vless-tcp-CO%F0%9F%87%A8%F0%9F%87%B4-1"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@78.105.114.18:19999#%f0%9f%87%a8%f0%9f%87%b4%20CO%202"
     }
   ]
 }
