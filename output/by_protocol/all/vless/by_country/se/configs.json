@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:28:07.716736",
+  "updated": "2026-12-19T13:45:55.436132",
   "count": 4,
   "configs": [
     {
@@ -24,23 +24,23 @@
     },
     {
       "type": "vless",
-      "address": "62.93.166.164",
-      "port": "52014",
-      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "name": "@meliproxyy",
+      "address": "138.124.250.114",
+      "port": "443",
+      "id": "a33f8c9f-d24b-40db-845a-eef7dcd8ac8c",
+      "name": "YFZ 794 @Outline_Vpn",
       "network": "tcp",
-      "sni": "cloudflare.com",
+      "sni": "se01.oasisv.su",
       "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.164:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-4",
-      "ip": "62.93.166.164",
+      "fingerprint": "firefox",
+      "original": "vless://a33f8c9f-d24b-40db-845a-eef7dcd8ac8c@138.124.250.114:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=se01.oasisv.su&sid=e632bdae512b4ccc#vless-xtls-rprx-vision-tcp-reality-firefox-SE%F0%9F%87%B8%F0%9F%87%AA-2",
+      "ip": "138.124.250.114",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.164:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-4"
+      "rebuilt": "vless://a33f8c9f-d24b-40db-845a-eef7dcd8ac8c@138.124.250.114:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=se01.oasisv.su&sid=e632bdae512b4ccc#vless-xtls-rprx-vision-tcp-reality-firefox-SE%F0%9F%87%B8%F0%9F%87%AA-2"
     },
     {
       "type": "vless",
@@ -56,18 +56,18 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-6",
+      "original": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-4",
       "ip": "136.148.213.56",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-6"
+      "rebuilt": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-4"
     },
     {
       "type": "vless",
-      "address": "62.93.166.155",
+      "address": "62.93.166.164",
       "port": "52014",
       "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "name": "اگه میخوای قطع نشی جوین شو : @farsiproxy",
+      "name": "@meliproxyy",
       "network": "tcp",
       "sni": "cloudflare.com",
       "host": "",
@@ -75,12 +75,12 @@
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-SE%F0%9F%87%B8%F0%9F%87%AA-7",
-      "ip": "62.93.166.155",
+      "fingerprint": "",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.164:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-7",
+      "ip": "62.93.166.164",
       "country": "SE",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-SE%F0%9F%87%B8%F0%9F%87%AA-7"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.164:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SE%F0%9F%87%B8%F0%9F%87%AA-7"
     }
   ]
 }
