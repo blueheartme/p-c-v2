@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-16T03:23:33.835181",
+  "updated": "2026-12-19T03:28:07.758737",
   "count": 1,
   "configs": [
     {
       "type": "trojan",
-      "address": "t29.emnode.top",
-      "port": "3232",
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "address": "217.217.222.230",
+      "port": "20003",
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "name": "@filembad",
-      "sni": "t29.emnode.top",
+      "sni": "hk.catxstar.com",
       "host": "",
-      "original": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-108",
-      "ip": "156.226.174.41",
+      "original": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?type=tcp&security=tls&sni=hk.catxstar.com&fp=chrome&alpn=h2%2Chttp%2F1.1#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-46",
+      "ip": "217.217.222.230",
       "country": "DE",
       "cdn": null,
       "tested": true,
       "working": true,
-      "rebuilt": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-108"
+      "rebuilt": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?type=tcp&security=tls&sni=hk.catxstar.com&fp=chrome&alpn=h2%2Chttp%2F1.1#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-46"
     }
   ]
 }
