@@ -1,22 +1,7 @@
 {
-  "updated": "2026-12-19T13:45:55.413141",
-  "count": 3,
+  "updated": "2026-12-19T19:28:56.964656",
+  "count": 1,
   "configs": [
-    {
-      "type": "vmess",
-      "address": "217.79.119.67",
-      "port": "1270",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇸🇰 SK 2",
-      "network": "tcp",
-      "host": null,
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1TS/Cfh7jwn4ewLTEiLCJhZGQiOiIyMTcuNzkuMTE5LjY3IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0=",
-      "ip": "217.79.119.67",
-      "country": "SK",
-      "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1TS/Cfh7jwn4ewLTEiLCJhZGQiOiIyMTcuNzkuMTE5LjY3IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0="
-    },
     {
       "type": "vless",
       "address": "178.83.150.16",
@@ -31,24 +16,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "random",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SK%F0%9F%87%B8%F0%9F%87%B0-2",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SK%F0%9F%87%B8%F0%9F%87%B0-1",
       "ip": "178.83.150.16",
       "country": "SK",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SK%F0%9F%87%B8%F0%9F%87%B0-2"
-    },
-    {
-      "type": "ss",
-      "address": "217.79.119.67",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇸🇰 SK 3",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.79.119.67:19999#%f0%9f%87%b8%f0%9f%87%b0%20SK%203",
-      "ip": "217.79.119.67",
-      "country": "SK",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.79.119.67:19999#%f0%9f%87%b8%f0%9f%87%b0%20SK%203"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-SK%F0%9F%87%B8%F0%9F%87%B0-1"
     }
   ]
 }
