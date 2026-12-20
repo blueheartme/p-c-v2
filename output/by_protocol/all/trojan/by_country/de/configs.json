@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-19T19:28:57.024681",
-  "count": 1,
+  "updated": "2026-12-20T03:08:19.338423",
+  "count": 2,
   "configs": [
+    {
+      "type": "trojan",
+      "address": "t21.emnode.top",
+      "port": "8773",
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "name": "@filembad",
+      "sni": "t21.emnode.top",
+      "host": "",
+      "original": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=t21.emnode.top#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-82",
+      "ip": "156.226.174.41",
+      "country": "DE",
+      "cdn": null,
+      "tested": true,
+      "working": true,
+      "rebuilt": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=t21.emnode.top#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-82"
+    },
     {
       "type": "trojan",
       "address": "144.31.252.100",
@@ -10,11 +26,11 @@
       "name": "🔰 @prrofile_purple (تلگرام)",
       "sni": "api.85s.me",
       "host": "api.85s.me",
-      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-101",
+      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-52",
       "ip": "144.31.252.100",
       "country": "DE",
       "cdn": null,
-      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-101"
+      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-52"
     }
   ]
 }

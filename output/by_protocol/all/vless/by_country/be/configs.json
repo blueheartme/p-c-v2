@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-19T19:28:56.994533",
-  "count": 2,
+  "updated": "2026-12-20T03:08:19.311356",
+  "count": 3,
   "configs": [
+    {
+      "type": "vless",
+      "address": "leviko-be1196.shopingggg.ir",
+      "port": "52014",
+      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "cloudflare.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-be1196.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-BE%F0%9F%87%A7%F0%9F%87%AA-2",
+      "ip": "188.191.111.27",
+      "country": "BE",
+      "cdn": null,
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-be1196.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-BE%F0%9F%87%A7%F0%9F%87%AA-2"
+    },
     {
       "type": "vless",
       "address": "82.152.192.232",
@@ -24,7 +44,7 @@
     },
     {
       "type": "vless",
-      "address": "82.152.192.224",
+      "address": "82.152.192.93",
       "port": "52014",
       "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "name": "@meliproxyy",
@@ -35,12 +55,12 @@
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.224:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-BE%F0%9F%87%A7%F0%9F%87%AA-8",
-      "ip": "82.152.192.224",
+      "fingerprint": "chrome",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.93:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-BE%F0%9F%87%A7%F0%9F%87%AA-10",
+      "ip": "82.152.192.93",
       "country": "BE",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.224:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-firefox-BE%F0%9F%87%A7%F0%9F%87%AA-8"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.93:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-BE%F0%9F%87%A7%F0%9F%87%AA-10"
     }
   ]
 }

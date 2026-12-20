@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-19T19:28:56.995254",
+  "updated": "2026-12-20T03:08:19.302737",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "lfk45ky1.zibayeman.com",
-      "port": "8443",
-      "id": "75689fde-9424-4005-aece-5718bb202b8a",
-      "name": "@filembad",
-      "network": "ws",
-      "sni": "lfk45ky1.zibayeman.com",
-      "host": "lfk45ky1.zibayeman.com",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://75689fde-9424-4005-aece-5718bb202b8a@lfk45ky1.zibayeman.com:8443?path=%2F&security=tls&encryption=none&host=lfk45ky1.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=lfk45ky1.zibayeman.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-16",
-      "ip": "155.138.156.13",
+      "address": "178.93.212.61",
+      "port": "52014",
+      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "name": "🇨🇦 CA 1",
+      "network": "tcp",
+      "sni": "cloudflare.com",
+      "host": "cloudflare.com",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "",
+      "headerType": "none",
+      "fingerprint": "random",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.61:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=cloudflare.com&path=%2f#vless-xtls-rprx-vision-tcp-reality-random-CA%F0%9F%87%A8%F0%9F%87%A6-13",
+      "ip": "178.93.212.61",
       "country": "CA",
       "cdn": null,
-      "rebuilt": "vless://75689fde-9424-4005-aece-5718bb202b8a@lfk45ky1.zibayeman.com:8443?path=%2F&security=tls&encryption=none&host=lfk45ky1.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=lfk45ky1.zibayeman.com#vless-ws-tls-chrome-CA%F0%9F%87%A8%F0%9F%87%A6-16"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.61:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=cloudflare.com&path=%2f#vless-xtls-rprx-vision-tcp-reality-random-CA%F0%9F%87%A8%F0%9F%87%A6-13"
     }
   ]
 }
