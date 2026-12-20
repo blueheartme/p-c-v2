@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-20T03:08:19.248800",
-  "count": 2,
+  "updated": "2026-12-20T13:59:47.648356",
+  "count": 1,
   "configs": [
-    {
-      "type": "vless",
-      "address": "196.198.111.244",
-      "port": "8443",
-      "id": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "name": "06 | VLESS | 1039ms | J300ms | Q69.8 | Xray",
-      "network": "tcp",
-      "sni": "6b128932-v4.cervantes.org.uk",
-      "host": "",
-      "security": "tls",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#vless-xtls-rprx-vision-tcp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-1",
-      "ip": "196.198.111.244",
-      "country": "EE",
-      "cdn": null,
-      "rebuilt": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#vless-xtls-rprx-vision-tcp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-1"
-    },
     {
       "type": "tg",
       "address": "31.77.138.188",
