@@ -1,26 +1,21 @@
 {
-  "updated": "2026-08-21T08:32:16.826468",
+  "updated": "2026-12-20T19:44:09.045080",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "107.151.250.68",
-      "port": "443",
-      "id": "055dce30-0ee3-44c3-b680-be1c95b8d6e7",
+      "type": "vmess",
+      "address": "82.47.13.17",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "name": "🇵🇪 PE 1",
       "network": "tcp",
-      "sni": "www.bing.com",
-      "host": "",
-      "security": "tls",
-      "flow": "xtls-rprx-vision",
-      "encryption": "",
-      "headerType": "",
-      "fingerprint": "firefox",
-      "original": "vless://055dce30-0ee3-44c3-b680-be1c95b8d6e7@107.151.250.68:443?flow=xtls-rprx-vision&security=tls&sni=www.bing.com&fp=firefox&pbk=g5UW6bf2soPSDNx7j0wanW_uLAtvTgQ8_lfztTJaP0k&sid=7025c954ff913b4c&type=tcp&path=%2f#vless-xtls-rprx-vision-tcp-tls-firefox-PE%F0%9F%87%B5%F0%9F%87%AA-1",
-      "ip": "107.151.250.68",
+      "host": null,
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1QRfCfh7Xwn4eqLTEiLCJhZGQiOiI4Mi40Ny4xMy4xNyIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
+      "ip": "82.47.13.17",
       "country": "PE",
       "cdn": null,
-      "rebuilt": "vless://055dce30-0ee3-44c3-b680-be1c95b8d6e7@107.151.250.68:443?flow=xtls-rprx-vision&security=tls&sni=www.bing.com&fp=firefox&pbk=g5UW6bf2soPSDNx7j0wanW_uLAtvTgQ8_lfztTJaP0k&sid=7025c954ff913b4c&type=tcp&path=%2f#vless-xtls-rprx-vision-tcp-tls-firefox-PE%F0%9F%87%B5%F0%9F%87%AA-1"
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1QRfCfh7Xwn4eqLTEiLCJhZGQiOiI4Mi40Ny4xMy4xNyIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
     }
   ]
 }
