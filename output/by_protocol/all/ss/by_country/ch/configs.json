@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-20T19:44:09.200836",
-  "count": 7,
+  "updated": "2026-12-21T03:30:55.107633",
+  "count": 9,
   "configs": [
-    {
-      "type": "ss",
-      "address": "23.166.88.134",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇨🇭 CH 26",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.134:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2026",
-      "ip": "23.166.88.134",
-      "country": "CH",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.134:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2026"
-    },
     {
       "type": "ss",
       "address": "23.166.88.189",
@@ -27,6 +14,32 @@
       "country": "CH",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#YFZ%20704%20%40Outline_Vpn"
+    },
+    {
+      "type": "ss",
+      "address": "23.166.88.89",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇨🇭 CH 3",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.89:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%203",
+      "ip": "23.166.88.89",
+      "country": "CH",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.89:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%203"
+    },
+    {
+      "type": "ss",
+      "address": "208.69.78.133",
+      "port": "443",
+      "method": "chacha20-ietf-poly1305",
+      "password": "ncIkubmoDGslAA",
+      "name": "YFZ 763 @Outline_Vpn",
+      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#YFZ%20763%20%40Outline_Vpn",
+      "ip": "208.69.78.133",
+      "country": "CH",
+      "cdn": null,
+      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#YFZ%20763%20%40Outline_Vpn"
     },
     {
       "type": "ss",
@@ -43,32 +56,6 @@
     },
     {
       "type": "ss",
-      "address": "79.127.184.90",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "@filembad",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.90:19999#%40filembad",
-      "ip": "79.127.184.90",
-      "country": "CH",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.90:19999#%40filembad"
-    },
-    {
-      "type": "ss",
-      "address": "149.50.214.4",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇨🇭 CH 1",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.50.214.4:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%201",
-      "ip": "149.50.214.4",
-      "country": "CH",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.50.214.4:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%201"
-    },
-    {
-      "type": "ss",
       "address": "186.190.215.124",
       "port": "19999",
       "method": "aes-256-gcm",
@@ -82,16 +69,55 @@
     },
     {
       "type": "ss",
-      "address": "23.166.88.89",
+      "address": "23.166.88.92",
       "port": "19999",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇨🇭 CH 3",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.89:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%203",
-      "ip": "23.166.88.89",
+      "name": "🇨🇭 CH 21",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.92:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2021",
+      "ip": "23.166.88.92",
       "country": "CH",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.89:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%203"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.92:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2021"
+    },
+    {
+      "type": "ss",
+      "address": "79.127.184.75",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "YFZ 766 @Outline_Vpn",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#YFZ%20766%20%40Outline_Vpn",
+      "ip": "79.127.184.75",
+      "country": "CH",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#YFZ%20766%20%40Outline_Vpn"
+    },
+    {
+      "type": "ss",
+      "address": "23.166.88.3",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇨🇭 CH 25",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.3:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2025",
+      "ip": "23.166.88.3",
+      "country": "CH",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.3:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2025"
+    },
+    {
+      "type": "ss",
+      "address": "23.166.88.74",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇨🇭 CH 23",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.74:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2023",
+      "ip": "23.166.88.74",
+      "country": "CH",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.74:19999#%f0%9f%87%a8%f0%9f%87%ad%20CH%2023"
     }
   ]
 }
