@@ -1,39 +1,19 @@
 {
-  "updated": "2026-12-21T17:28:13.997096",
-  "count": 5,
+  "updated": "2026-12-22T05:04:58.861978",
+  "count": 4,
   "configs": [
-    {
-      "type": "vless",
-      "address": "84.32.209.118",
-      "port": "443",
-      "id": "a30903dc-1bf0-4be5-8b1b-603a3a56211c",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "network": "tcp",
-      "sni": "api-dns-gw.galioncc.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-1",
-      "ip": "84.32.209.118",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-1"
-    },
     {
       "type": "ss",
       "address": "195.238.126.20",
-      "port": "9012",
+      "port": "9001",
       "method": "aes-256-cfb",
-      "password": "xaupMUvhptwxdDUg",
+      "password": "UkXRsXvR6buDMG2Y",
       "name": "🇱🇹 LT 3",
-      "original": "ss://YWVzLTI1Ni1jZmI6eGF1cE1VdmhwdHd4ZERVZw==@195.238.126.20:9012#%f0%9f%87%b1%f0%9f%87%b9%20LT%203",
+      "original": "ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@195.238.126.20:9001#%f0%9f%87%b1%f0%9f%87%b9%20LT%203",
       "ip": "195.238.126.20",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6eGF1cE1VdmhwdHd4ZERVZw==@195.238.126.20:9012#%f0%9f%87%b1%f0%9f%87%b9%20LT%203"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@195.238.126.20:9001#%f0%9f%87%b1%f0%9f%87%b9%20LT%203"
     },
     {
       "type": "ss",
@@ -41,12 +21,25 @@
       "port": "9011",
       "method": "aes-256-cfb",
       "password": "M3t2ZEQcMGRWBjRa",
-      "name": "🇱🇹 LT 5",
-      "original": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%205",
+      "name": "🇱🇹 LT 9",
+      "original": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%209",
       "ip": "195.238.126.20",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%205"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%209"
+    },
+    {
+      "type": "ss",
+      "address": "195.238.126.20",
+      "port": "9078",
+      "method": "aes-256-cfb",
+      "password": "JCJpbRbQZNw9XFZG",
+      "name": "🇱🇹 LT 7",
+      "original": "ss://YWVzLTI1Ni1jZmI6SkNKcGJSYlFaTnc5WEZaRw==@195.238.126.20:9078#%f0%9f%87%b1%f0%9f%87%b9%20LT%207",
+      "ip": "195.238.126.20",
+      "country": "LT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6SkNKcGJSYlFaTnc5WEZaRw==@195.238.126.20:9078#%f0%9f%87%b1%f0%9f%87%b9%20LT%207"
     },
     {
       "type": "ss",
@@ -54,25 +47,12 @@
       "port": "9045",
       "method": "aes-256-cfb",
       "password": "Lp27rqyJq72bZsqX",
-      "name": "🇱🇹 LT 8",
-      "original": "ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA==@195.238.126.20:9045#%f0%9f%87%b1%f0%9f%87%b9%20LT%208",
-      "ip": "195.238.126.20",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA==@195.238.126.20:9045#%f0%9f%87%b1%f0%9f%87%b9%20LT%208"
-    },
-    {
-      "type": "ss",
-      "address": "195.238.126.20",
-      "port": "9002",
-      "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm",
       "name": "🇱🇹 LT 6",
-      "original": "ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ==@195.238.126.20:9002#%f0%9f%87%b1%f0%9f%87%b9%20LT%206",
+      "original": "ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA==@195.238.126.20:9045#%f0%9f%87%b1%f0%9f%87%b9%20LT%206",
       "ip": "195.238.126.20",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ==@195.238.126.20:9002#%f0%9f%87%b1%f0%9f%87%b9%20LT%206"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA==@195.238.126.20:9045#%f0%9f%87%b1%f0%9f%87%b9%20LT%206"
     }
   ]
 }

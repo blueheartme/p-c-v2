@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-21T17:28:13.984457",
-  "count": 5,
+  "updated": "2026-12-22T05:04:58.842490",
+  "count": 6,
   "configs": [
+    {
+      "type": "vmess",
+      "address": "82.22.99.6",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇩🇪 DE 44",
+      "network": "tcp",
+      "host": null,
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CR/Cfh6fwn4esLTEiLCJhZGQiOiI4Mi4yMi45OS42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
+      "ip": "82.22.99.6",
+      "country": "BG",
+      "cdn": null,
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CR/Cfh6fwn4esLTEiLCJhZGQiOiI4Mi4yMi45OS42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
+    },
+    {
+      "type": "tg",
+      "address": "violetaspen24.kozow.com",
+      "port": "8443",
+      "secret": "dd10f459ef33bc435b640b639bada97438",
+      "name": "",
+      "original": "https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438",
+      "ip": "212.73.134.142",
+      "country": "BG",
+      "cdn": null,
+      "rebuilt": "https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438"
+    },
+    {
+      "type": "ss",
+      "address": "213.183.63.60",
+      "port": "9029",
+      "method": "aes-256-cfb",
+      "password": "dU3DSNS8wYPXzEKw",
+      "name": "🇧🇬 BG 6",
+      "original": "ss://YWVzLTI1Ni1jZmI6ZFUzRFNOUzh3WVBYekVLdw==@213.183.63.60:9029#%f0%9f%87%a7%f0%9f%87%ac%20BG%206",
+      "ip": "213.183.63.60",
+      "country": "BG",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6ZFUzRFNOUzh3WVBYekVLdw==@213.183.63.60:9029#%f0%9f%87%a7%f0%9f%87%ac%20BG%206"
+    },
     {
       "type": "vless",
       "address": "195.123.226.21",
@@ -16,11 +56,11 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#vless-xtls-rprx-vision-tcp-reality-chrome-BG%F0%9F%87%A7%F0%9F%87%AC-1",
+      "original": "vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#vless-xtls-rprx-vision-tcp-reality-chrome-BG%F0%9F%87%A7%F0%9F%87%AC-4",
       "ip": "195.123.226.21",
       "country": "BG",
       "cdn": null,
-      "rebuilt": "vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#vless-xtls-rprx-vision-tcp-reality-chrome-BG%F0%9F%87%A7%F0%9F%87%AC-1"
+      "rebuilt": "vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#vless-xtls-rprx-vision-tcp-reality-chrome-BG%F0%9F%87%A7%F0%9F%87%AC-4"
     },
     {
       "type": "ss",
@@ -28,60 +68,25 @@
       "port": "9030",
       "method": "aes-256-cfb",
       "password": "GeregetR8cvQHzYr",
-      "name": "🇧🇬 BG 7",
-      "original": "ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@213.183.63.60:9030#%f0%9f%87%a7%f0%9f%87%ac%20BG%207",
+      "name": "🇧🇬 BG 5",
+      "original": "ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@213.183.63.60:9030#%f0%9f%87%a7%f0%9f%87%ac%20BG%205",
       "ip": "213.183.63.60",
       "country": "BG",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@213.183.63.60:9030#%f0%9f%87%a7%f0%9f%87%ac%20BG%207"
-    },
-    {
-      "type": "vless",
-      "address": "82.22.99.7",
-      "port": "52014",
-      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "cloudflare.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.22.99.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-BG%F0%9F%87%A7%F0%9F%87%AC-3",
-      "ip": "82.22.99.7",
-      "country": "BG",
-      "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.22.99.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-BG%F0%9F%87%A7%F0%9F%87%AC-3"
-    },
-    {
-      "type": "vmess",
-      "address": "82.22.99.6",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇩🇪 DE 38",
-      "network": "tcp",
-      "host": null,
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CR/Cfh6fwn4esLTQiLCJhZGQiOiI4Mi4yMi45OS42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
-      "ip": "82.22.99.6",
-      "country": "BG",
-      "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1CR/Cfh6fwn4esLTQiLCJhZGQiOiI4Mi4yMi45OS42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@213.183.63.60:9030#%f0%9f%87%a7%f0%9f%87%ac%20BG%205"
     },
     {
       "type": "ss",
       "address": "213.183.63.60",
-      "port": "9029",
+      "port": "9098",
       "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw",
-      "name": "🇧🇬 BG 5",
-      "original": "ss://YWVzLTI1Ni1jZmI6ZFUzRFNOUzh3WVBYekVLdw==@213.183.63.60:9029#%f0%9f%87%a7%f0%9f%87%ac%20BG%205",
+      "password": "aLpQtfEZe445QyHk",
+      "name": "🇧🇬 BG 10",
+      "original": "ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@213.183.63.60:9098#%f0%9f%87%a7%f0%9f%87%ac%20BG%2010",
       "ip": "213.183.63.60",
       "country": "BG",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6ZFUzRFNOUzh3WVBYekVLdw==@213.183.63.60:9029#%f0%9f%87%a7%f0%9f%87%ac%20BG%205"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@213.183.63.60:9098#%f0%9f%87%a7%f0%9f%87%ac%20BG%2010"
     }
   ]
 }
