@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-13T15:50:30.508566",
+  "updated": "2026-12-23T15:25:58.525030",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "ir.mamad.web.tr",
-      "port": "58336",
-      "id": "1bde5f41-f235-482f-8d05-b9e8b21cfe42",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "aws.amazon.com",
+      "address": "99.80.253.204",
+      "port": "443",
+      "id": "8fc5c745-cc94-42f1-b162-9e8c58701ec7",
+      "name": "@meliproxyy",
+      "network": "ws",
+      "sni": "aws59-8a46.ir-learn.com",
       "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "mlkem768x25519plus.native.0rtt.y5nldmocdwq2wjh6kcfkl5zvopxg-y9rl2xj2iz_bwi",
-      "headerType": "none",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://1bde5f41-f235-482f-8d05-b9e8b21cfe42@Ir.mamad.web.tr:58336?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y5nLdmocDwq2WjH6kcFkl5zVoPxg-Y9rL2xJ2iz_BwI&pbk=0-Lz5hw7uv9pfGdw_PX9C-H4euFb5vY6KKylQBhB8Rg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com&sid=19386c76f700ed04#vless-xtls-rprx-vision-mlkem768x25519plus.native.0rtt.y5nldmocdwq2wjh6kcfkl5zvopxg-y9rl2xj2iz_bwi-tcp-reality-chrome-IE%F0%9F%87%AE%F0%9F%87%AA-1",
-      "ip": "52.214.152.159",
+      "original": "vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws59-8a46.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%87%AE%F0%9F%87%AA-4",
+      "ip": "99.80.253.204",
       "country": "IE",
       "cdn": null,
-      "rebuilt": "vless://1bde5f41-f235-482f-8d05-b9e8b21cfe42@Ir.mamad.web.tr:58336?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y5nLdmocDwq2WjH6kcFkl5zVoPxg-Y9rL2xJ2iz_BwI&pbk=0-Lz5hw7uv9pfGdw_PX9C-H4euFb5vY6KKylQBhB8Rg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com&sid=19386c76f700ed04#vless-xtls-rprx-vision-mlkem768x25519plus.native.0rtt.y5nldmocdwq2wjh6kcfkl5zvopxg-y9rl2xj2iz_bwi-tcp-reality-chrome-IE%F0%9F%87%AE%F0%9F%87%AA-1"
+      "rebuilt": "vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws59-8a46.ir-learn.com#vless-ws-tls-chrome-IE%F0%9F%87%AE%F0%9F%87%AA-4"
     }
   ]
 }

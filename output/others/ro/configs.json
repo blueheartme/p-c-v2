@@ -1,33 +1,43 @@
 {
-  "updated": "2026-12-23T04:21:18.361719",
-  "count": 2,
+  "updated": "2026-12-23T15:25:58.368335",
+  "count": 3,
   "configs": [
     {
-      "type": "vmess",
-      "address": "172.111.130.8",
-      "port": "1270",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "YFZ 810 @Outline_Vpn",
-      "network": "tcp",
-      "host": "",
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVJP8J+Ht/Cfh7QtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
-      "ip": "172.111.130.8",
+      "type": "tg",
+      "address": "64.7.198.245",
+      "port": "8080",
+      "secret": "NSBJSJSJSNJS73733673737377373738838272793838299383839398383994029198283727836363773111RueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "name": "",
+      "original": "https://t.me/proxy?server=64.7.198.245&port=8080&secret=NSBJSJSJSNJS73733673737377373738838272793838299383839398383994029198283727836363773111RueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "ip": "64.7.198.245",
       "country": "RO",
       "cdn": null,
-      "rebuilt": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLVJP8J+Ht/Cfh7QtMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+      "rebuilt": "https://t.me/proxy?server=64.7.198.245&port=8080&secret=NSBJSJSJSNJS73733673737377373738838272793838299383839398383994029198283727836363773111RueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "type": "ss",
+      "address": "172.111.130.9",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇷🇴 RO 2",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.9:19999#%f0%9f%87%b7%f0%9f%87%b4%20RO%202",
+      "ip": "172.111.130.9",
+      "country": "RO",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.9:19999#%f0%9f%87%b7%f0%9f%87%b4%20RO%202"
     },
     {
       "type": "tg",
-      "address": "185.19.40.130",
-      "port": "4455",
-      "secret": "dd104462821249bd7ac519130220c25d09",
+      "address": "www.zone51.website",
+      "port": "443",
+      "secret": "ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
       "name": "",
-      "original": "https://t.me/proxy?server=185.19.40.130&port=4455&secret=dd104462821249bd7ac519130220c25d09",
-      "ip": "185.19.40.130",
+      "original": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
+      "ip": "65.38.120.85",
       "country": "RO",
       "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=185.19.40.130&port=4455&secret=dd104462821249bd7ac519130220c25d09"
+      "rebuilt": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
     }
   ]
 }
