@@ -1,41 +1,21 @@
 {
-  "updated": "2026-12-20T19:44:09.061644",
-  "count": 2,
+  "updated": "2026-12-23T04:21:18.364486",
+  "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "82.47.142.16",
-      "port": "52014",
-      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "name": "🇫🇮@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
-      "network": "tcp",
-      "sni": "cloudflare.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-HR%F0%9F%87%AD%F0%9F%87%B7-1",
-      "ip": "82.47.142.16",
-      "country": "HR",
-      "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-HR%F0%9F%87%AD%F0%9F%87%B7-1"
-    },
-    {
       "type": "vmess",
-      "address": "82.47.142.6",
-      "port": "11371",
+      "address": "82.47.142.17",
+      "port": "1270",
       "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇨🇿 CZ 71",
+      "name": "@filembad",
       "network": "tcp",
-      "host": null,
+      "host": "",
       "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1IUvCfh63wn4e3LTIiLCJhZGQiOiI4Mi40Ny4xNDIuNiIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ==",
-      "ip": "82.47.142.6",
+      "original": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUhS8J+HrfCfh7ctMSIsImFkZCI6IjgyLjQ3LjE0Mi4xNyIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSJ9",
+      "ip": "82.47.142.17",
       "country": "HR",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1IUvCfh63wn4e3LTIiLCJhZGQiOiI4Mi40Ny4xNDIuNiIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ=="
+      "rebuilt": "vmess://eyJ2IjoiMiIsInBzIjoidm1lc3MtYXV0by10Y3AtdGxzLUhS8J+HrfCfh7ctMSIsImFkZCI6IjgyLjQ3LjE0Mi4xNyIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSJ9"
     }
   ]
 }

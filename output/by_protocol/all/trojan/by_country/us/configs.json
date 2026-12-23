@@ -1,48 +1,34 @@
 {
-  "updated": "2026-12-22T21:12:43.783302",
-  "count": 10,
+  "updated": "2026-12-23T04:21:18.440847",
+  "count": 7,
   "configs": [
     {
       "type": "trojan",
-      "address": "167.82.64.120",
+      "address": "ipfaast2.kingmna.com",
+      "port": "443",
+      "password": "uAr_Uq9D-o_fL-WLtpNPJA",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "sni": "office.net",
+      "host": "klwzpdygb486.global.ssl.fastly.net",
+      "original": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-123",
+      "ip": "90.98.49.68",
+      "country": "US",
+      "cdn": null,
+      "rebuilt": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-123"
+    },
+    {
+      "type": "trojan",
+      "address": "146.75.57.120",
       "port": "443",
       "password": "MiTiVPN",
       "name": "🔰 @prrofile_purple (تلگرام)",
       "sni": "firefox.com",
       "host": "mitivpn--mitivpn.ac.ir",
-      "original": "trojan://MiTiVPN@167.82.64.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-53",
-      "ip": "167.82.64.120",
+      "original": "trojan://MiTiVPN@146.75.57.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-127",
+      "ip": "146.75.57.120",
       "country": "US",
       "cdn": null,
-      "rebuilt": "trojan://MiTiVPN@167.82.64.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-53"
-    },
-    {
-      "type": "trojan",
-      "address": "ipfaast4.kingmna.com",
-      "port": "443",
-      "password": "uAr_Uq9D-o_fL-WLtpNPJA",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "sni": "office.net",
-      "host": "w6ztt3rt1uzl.global.ssl.fastly.net",
-      "original": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast4.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=w6ztt3rt1uzl.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-107",
-      "ip": "90.98.45.33",
-      "country": "US",
-      "cdn": null,
-      "rebuilt": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast4.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=w6ztt3rt1uzl.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-107"
-    },
-    {
-      "type": "trojan",
-      "address": "www.speedtest.net",
-      "port": "443",
-      "password": "humanity",
-      "name": "@prrofile_purple | 𝗙𝗮𝗦𝗧 💚",
-      "sni": "www.calmlunch.com",
-      "host": "www.calmlunch.com",
-      "original": "trojan://humanity@www.speedtest.net:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-109",
-      "ip": "104.17.148.22",
-      "country": "US",
-      "cdn": null,
-      "rebuilt": "trojan://humanity@www.speedtest.net:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-109"
+      "rebuilt": "trojan://MiTiVPN@146.75.57.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-127"
     },
     {
       "type": "trojan",
@@ -51,40 +37,12 @@
       "password": "Z-jckziI1rW4yrUMorrv0Q",
       "name": "🔰 @prrofile_purple (تلگرام)",
       "sni": "cdn.akamai.steamstatic.com",
-      "host": "looasaaaboijji.global.ssl.fastly.net.",
-      "original": "trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=looasaaaboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-123",
+      "host": "looazzboijji.global.ssl.fastly.net.",
+      "original": "trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=looazzboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-163",
       "ip": "90.98.53.80",
       "country": "US",
       "cdn": null,
-      "rebuilt": "trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=looasaaaboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-123"
-    },
-    {
-      "type": "trojan",
-      "address": "ipfaast3.kingmna.com",
-      "port": "443",
-      "password": "uAr_Uq9D-o_fL-WLtpNPJA",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "sni": "office.net",
-      "host": "bx83frq0ekit.global.ssl.fastly.net",
-      "original": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=bx83frq0ekit.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-132",
-      "ip": "90.98.45.33",
-      "country": "US",
-      "cdn": null,
-      "rebuilt": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=bx83frq0ekit.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-132"
-    },
-    {
-      "type": "trojan",
-      "address": "23.247.137.64",
-      "port": "443",
-      "password": "3c4e10af98c30972",
-      "name": "United State Nato",
-      "sni": "n2.gladns.com",
-      "host": "",
-      "original": "trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&security=tls&fp=chrome&type=grpc&serviceName=db&sni=n2.gladns.com#trojan-grpc-tls-US%F0%9F%87%BA%F0%9F%87%B8-185",
-      "ip": "23.247.137.64",
-      "country": "US",
-      "cdn": null,
-      "rebuilt": "trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&security=tls&fp=chrome&type=grpc&serviceName=db&sni=n2.gladns.com#trojan-grpc-tls-US%F0%9F%87%BA%F0%9F%87%B8-185"
+      "rebuilt": "trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=looazzboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-163"
     },
     {
       "type": "trojan",
@@ -94,25 +52,39 @@
       "name": "6|@ConfingV2RaayNG",
       "sni": "proxy.csctvawtfagent.com",
       "host": "proxy.csctvawtfagent.com",
-      "original": "trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-193",
-      "ip": "104.21.13.111",
+      "original": "trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-172",
+      "ip": "172.67.155.224",
       "country": "US",
       "cdn": null,
-      "rebuilt": "trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-193"
+      "rebuilt": "trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-172"
     },
     {
       "type": "trojan",
-      "address": "90.98.0.5",
+      "address": "141.193.213.172",
       "port": "443",
-      "password": "uAr_Uq9D-o_fL-WLtpNPJA",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "sni": "office.net",
-      "host": "ax1oq5um3jgo.global.ssl.fastly.net",
-      "original": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@90.98.0.5:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=ax1oq5um3jgo.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-227",
-      "ip": "90.98.0.5",
+      "password": "humanity",
+      "name": "@prrofile_purple | 𝗙𝗮𝗦𝗧 💚",
+      "sni": "www.calmlunch.com",
+      "host": "www.calmlunch.com",
+      "original": "trojan://humanity@141.193.213.172:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-173",
+      "ip": "141.193.213.172",
       "country": "US",
       "cdn": null,
-      "rebuilt": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@90.98.0.5:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=ax1oq5um3jgo.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-227"
+      "rebuilt": "trojan://humanity@141.193.213.172:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-173"
+    },
+    {
+      "type": "trojan",
+      "address": "www.speedtest.net",
+      "port": "443",
+      "password": "humanity",
+      "name": "@prrofile_purple | 𝗙𝗮𝗦𝗧 💚",
+      "sni": "www.calmlunch.com",
+      "host": "www.calmlunch.com",
+      "original": "trojan://humanity@www.speedtest.net:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-240",
+      "ip": "104.17.148.22",
+      "country": "US",
+      "cdn": null,
+      "rebuilt": "trojan://humanity@www.speedtest.net:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-240"
     },
     {
       "type": "trojan",
@@ -122,25 +94,11 @@
       "name": "Channel : @proxy_kafee",
       "sni": "office.net",
       "host": "hk4ig6yof0m1.global.ssl.fastly.net",
-      "original": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&path=%2F&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-240",
+      "original": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&path=%2F&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-273",
       "ip": "90.98.18.188",
       "country": "US",
       "cdn": null,
-      "rebuilt": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&path=%2F&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-240"
-    },
-    {
-      "type": "trojan",
-      "address": "104.18.35.86",
-      "port": "443",
-      "password": "humanity",
-      "name": "@prrofile_purple | 𝗙𝗮𝗦𝗧 💚",
-      "sni": "www.volumerOot.coM.",
-      "host": "www.volumerOot.coM.",
-      "original": "trojan://humanity@104.18.35.86:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.volumerOot.coM.&type=ws&allowInsecure=0&sni=www.volumerOot.coM.#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-248",
-      "ip": "104.18.35.86",
-      "country": "US",
-      "cdn": null,
-      "rebuilt": "trojan://humanity@104.18.35.86:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.volumerOot.coM.&type=ws&allowInsecure=0&sni=www.volumerOot.coM.#trojan-ws-tls-US%F0%9F%87%BA%F0%9F%87%B8-248"
+      "rebuilt": "trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&path=%2F&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#trojan-xhttp-tls-US%F0%9F%87%BA%F0%9F%87%B8-273"
     }
   ]
 }
