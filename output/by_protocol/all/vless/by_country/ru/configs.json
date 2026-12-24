@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-24T04:28:38.292718",
-  "count": 4,
+  "updated": "2026-12-24T15:18:40.528915",
+  "count": 1,
   "configs": [
-    {
-      "type": "vless",
-      "address": "g2de.velnix-services.ir",
-      "port": "1080",
-      "id": "250865f0-4a0f-4e2e-8d14-4c39a25d0bef",
-      "name": "@prrofile_purple | 𝗙𝗮𝗦𝗧 💚",
-      "network": "tcp",
-      "sni": "www6.gameservice-iramn3.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://250865f0-4a0f-4e2e-8d14-4c39a25d0bef@g2de.velnix-services.ir:1080?security=reality&encryption=none&pbk=qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI&headerType=none&fp=chrome&type=tcp&sni=www6.gameservice-iramn3.com&sid=307eb35dbf3a5385#vless-tcp-reality-chrome-RU%F0%9F%87%B7%F0%9F%87%BA-2",
-      "ip": "138.124.14.241",
-      "country": "RU",
-      "cdn": null,
-      "rebuilt": "vless://250865f0-4a0f-4e2e-8d14-4c39a25d0bef@g2de.velnix-services.ir:1080?security=reality&encryption=none&pbk=qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI&headerType=none&fp=chrome&type=tcp&sni=www6.gameservice-iramn3.com&sid=307eb35dbf3a5385#vless-tcp-reality-chrome-RU%F0%9F%87%B7%F0%9F%87%BA-2"
-    },
     {
       "type": "vless",
       "address": "2.59.41.70",
@@ -36,51 +16,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "safari",
-      "original": "vless://3b485356-1a88-4a99-bc29-b222036d12ff@2.59.41.70:8443?mode=packet-up&path=%2F&security=reality&encryption=none&pbk=E7xvI-Hqg972UGi-qSdLQ3NF2pziV9QavShQrU7n-gk&host=nl.northleaf-media.org&fp=safari&type=xhttp&sni=nl.northleaf-media.org&sid=65cab6c618591aac#vless-xhttp-reality-safari-RU%F0%9F%87%B7%F0%9F%87%BA-3",
+      "original": "vless://3b485356-1a88-4a99-bc29-b222036d12ff@2.59.41.70:8443?mode=packet-up&path=%2F&security=reality&encryption=none&pbk=E7xvI-Hqg972UGi-qSdLQ3NF2pziV9QavShQrU7n-gk&host=nl.northleaf-media.org&fp=safari&type=xhttp&sni=nl.northleaf-media.org&sid=65cab6c618591aac#vless-xhttp-reality-safari-RU%F0%9F%87%B7%F0%9F%87%BA-2",
       "ip": "2.59.41.70",
       "country": "RU",
       "cdn": null,
-      "rebuilt": "vless://3b485356-1a88-4a99-bc29-b222036d12ff@2.59.41.70:8443?mode=packet-up&path=%2F&security=reality&encryption=none&pbk=E7xvI-Hqg972UGi-qSdLQ3NF2pziV9QavShQrU7n-gk&host=nl.northleaf-media.org&fp=safari&type=xhttp&sni=nl.northleaf-media.org&sid=65cab6c618591aac#vless-xhttp-reality-safari-RU%F0%9F%87%B7%F0%9F%87%BA-3"
-    },
-    {
-      "type": "vless",
-      "address": "cdn.dobrotogether.fun",
-      "port": "443",
-      "id": "00000000-0000-0001-0000-000000000000",
-      "name": "@meliproxyy",
-      "network": "ws",
-      "sni": "cdn.dobrotogether.fun",
-      "host": "cdn.dobrotogether.fun",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#vless-ws-tls-chrome-RU%F0%9F%87%B7%F0%9F%87%BA-5",
-      "ip": "91.215.42.128",
-      "country": "RU",
-      "cdn": null,
-      "rebuilt": "vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#vless-ws-tls-chrome-RU%F0%9F%87%B7%F0%9F%87%BA-5"
-    },
-    {
-      "type": "vless",
-      "address": "45.131.41.209",
-      "port": "443",
-      "id": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-      "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "park-notes.online",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?security=reality&encryption=none&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=park-notes.online&sid=468c24cd9125cb78#vless-xtls-rprx-vision-tcp-reality-chrome-RU%F0%9F%87%B7%F0%9F%87%BA-6",
-      "ip": "45.131.41.209",
-      "country": "RU",
-      "cdn": null,
-      "rebuilt": "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?security=reality&encryption=none&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=park-notes.online&sid=468c24cd9125cb78#vless-xtls-rprx-vision-tcp-reality-chrome-RU%F0%9F%87%B7%F0%9F%87%BA-6"
+      "rebuilt": "vless://3b485356-1a88-4a99-bc29-b222036d12ff@2.59.41.70:8443?mode=packet-up&path=%2F&security=reality&encryption=none&pbk=E7xvI-Hqg972UGi-qSdLQ3NF2pziV9QavShQrU7n-gk&host=nl.northleaf-media.org&fp=safari&type=xhttp&sni=nl.northleaf-media.org&sid=65cab6c618591aac#vless-xhttp-reality-safari-RU%F0%9F%87%B7%F0%9F%87%BA-2"
     }
   ]
 }

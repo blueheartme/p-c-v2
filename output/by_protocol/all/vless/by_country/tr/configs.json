@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-24T04:28:38.295428",
-  "count": 3,
+  "updated": "2026-12-24T15:18:40.528292",
+  "count": 4,
   "configs": [
     {
       "type": "vless",
-      "address": "tr.superjinx.cv",
-      "port": "443",
-      "id": "3fae9db4-993e-405f-b940-1ea46ce9b307",
-      "name": "@meliproxyy",
+      "address": "143.246.136.252",
+      "port": "8999",
+      "id": "57d52736-888b-4139-a3d5-9b6d7c91c030",
+      "name": "Maznet-SOS536",
       "network": "tcp",
-      "sni": "tr.superjinx.cv",
+      "sni": "play.google.com",
       "host": "",
-      "security": "tls",
-      "flow": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1",
-      "ip": "206.1.103.52",
+      "fingerprint": "ios",
+      "original": "vless://57d52736-888b-4139-a3d5-9b6d7c91c030@143.246.136.252:8999?security=reality&encryption=none&pbk=dx7cY0aeosAvz0hzRR9DrAtAiKAuMH44KRBSufYYMmk&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=992a171518f6f60e#vless-xtls-rprx-vision-tcp-reality-ios-TR%F0%9F%87%B9%F0%9F%87%B7-1",
+      "ip": "143.246.136.252",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1"
+      "rebuilt": "vless://57d52736-888b-4139-a3d5-9b6d7c91c030@143.246.136.252:8999?security=reality&encryption=none&pbk=dx7cY0aeosAvz0hzRR9DrAtAiKAuMH44KRBSufYYMmk&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=992a171518f6f60e#vless-xtls-rprx-vision-tcp-reality-ios-TR%F0%9F%87%B9%F0%9F%87%B7-1"
     },
     {
       "type": "vless",
@@ -36,11 +36,31 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-4",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-2",
       "ip": "168.222.66.16",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-4"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-2"
+    },
+    {
+      "type": "vless",
+      "address": "tr.superjinx.cv",
+      "port": "443",
+      "id": "3fae9db4-993e-405f-b940-1ea46ce9b307",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "tr.superjinx.cv",
+      "host": "",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3",
+      "ip": "206.1.103.52",
+      "country": "TR",
+      "cdn": null,
+      "rebuilt": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3"
     },
     {
       "type": "vless",
@@ -56,11 +76,11 @@
       "encryption": "mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk",
       "headerType": "http",
       "fingerprint": "",
-      "original": "vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-5",
+      "original": "vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-4",
       "ip": "107.181.155.13",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-5"
+      "rebuilt": "vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-4"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T04:28:38.150145",
-  "count": 1,
+  "updated": "2026-12-24T15:18:40.492866",
+  "count": 3,
   "configs": [
     {
       "type": "vless",
@@ -21,6 +21,46 @@
       "country": "EE",
       "cdn": null,
       "rebuilt": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#vless-xtls-rprx-vision-tcp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-1"
+    },
+    {
+      "type": "vless",
+      "address": "ee2.relaysurf.icu",
+      "port": "8443",
+      "id": "3a4a4cef-d1b9-4b7e-9f92-038208791fb9",
+      "name": "@meliproxyy",
+      "network": "xhttp",
+      "sni": "ee2.relaysurf.icu",
+      "host": "",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?mode=packet-up&path=%2Fconnect&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ee2.relaysurf.icu#vless-xhttp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-2",
+      "ip": "31.77.30.182",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?mode=packet-up&path=%2Fconnect&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ee2.relaysurf.icu#vless-xhttp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-2"
+    },
+    {
+      "type": "vless",
+      "address": "212.2.36.103",
+      "port": "443",
+      "id": "ba93203b-4f07-4bd1-a170-6f19d93665bf",
+      "name": "@i10VPN⁵",
+      "network": "tcp",
+      "sni": "aa4de5t.se-p1.hopnode.icu",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-3",
+      "ip": "212.2.36.103",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-3"
     }
   ]
 }

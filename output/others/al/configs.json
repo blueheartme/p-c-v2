@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-24T04:28:38.171027",
+  "updated": "2026-12-24T15:18:40.495291",
   "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "130.49.189.158",
-      "port": "43558",
-      "method": "chacha20-ietf-poly1305",
-      "password": "55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4=",
-      "name": "🇦🇱 AL 2",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1NXViK2x5WXVxOEFrcGFYTm41N3RNdXdReVN4bFZqbjhCYjNuUVZYSnE0PQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%202",
-      "ip": "130.49.189.158",
+      "type": "vless",
+      "address": "149.245.214.232",
+      "port": "2083",
+      "id": "173907f5-28ee-40da-a822-947394bc1193",
+      "name": "@filembad",
+      "network": "xhttp",
+      "sni": "mama51.baklajann.ru",
+      "host": "mama51.baklajann.ru",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://173907f5-28ee-40da-a822-947394bc1193@149.245.214.232:2083?security=tls&type=xhttp&path=%2F&host=mama51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22/%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama51.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#vless-xhttp-tls-chrome-AL%F0%9F%87%A6%F0%9F%87%B1-1",
+      "ip": "149.245.214.232",
       "country": "AL",
       "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1NXViK2x5WXVxOEFrcGFYTm41N3RNdXdReVN4bFZqbjhCYjNuUVZYSnE0PQ==@130.49.189.158:43558#%f0%9f%87%a6%f0%9f%87%b1%20AL%202"
+      "rebuilt": "vless://173907f5-28ee-40da-a822-947394bc1193@149.245.214.232:2083?security=tls&type=xhttp&path=%2F&host=mama51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22/%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama51.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#vless-xhttp-tls-chrome-AL%F0%9F%87%A6%F0%9F%87%B1-1"
     }
   ]
 }
