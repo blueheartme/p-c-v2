@@ -1,36 +1,32 @@
 {
-  "updated": "2026-12-24T15:18:40.500679",
+  "updated": "2026-12-24T20:58:44.540257",
   "count": 2,
   "configs": [
     {
-      "type": "vmess",
-      "address": "151.242.20.15",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇭🇰 HK 4",
-      "network": "tcp",
-      "host": null,
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1NWPCfh7Lwn4e9LTEiLCJhZGQiOiIxNTEuMjQyLjIwLjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
-      "ip": "151.242.20.15",
+      "type": "ss",
+      "address": "178.93.231.9",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇲🇽 MX 2",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.231.9:19999#%f0%9f%87%b2%f0%9f%87%bd%20MX%202",
+      "ip": "178.93.231.9",
       "country": "MX",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1NWPCfh7Lwn4e9LTEiLCJhZGQiOiIxNTEuMjQyLjIwLjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.231.9:19999#%f0%9f%87%b2%f0%9f%87%bd%20MX%202"
     },
     {
-      "type": "vmess",
-      "address": "151.242.20.6",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇭🇰 HK 2",
-      "network": "tcp",
-      "host": null,
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1NWPCfh7Lwn4e9LTIiLCJhZGQiOiIxNTEuMjQyLjIwLjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0=",
-      "ip": "151.242.20.6",
+      "type": "ss",
+      "address": "178.93.231.18",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇲🇽 MX 1",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.231.18:19999#%f0%9f%87%b2%f0%9f%87%bd%20MX%201",
+      "ip": "178.93.231.18",
       "country": "MX",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1NWPCfh7Lwn4e9LTIiLCJhZGQiOiIxNTEuMjQyLjIwLjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0="
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.231.18:19999#%f0%9f%87%b2%f0%9f%87%bd%20MX%201"
     }
   ]
 }

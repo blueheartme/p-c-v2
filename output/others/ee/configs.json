@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-24T15:18:40.492866",
-  "count": 3,
+  "updated": "2026-12-24T20:58:44.514132",
+  "count": 2,
   "configs": [
-    {
-      "type": "vless",
-      "address": "196.198.111.244",
-      "port": "8443",
-      "id": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "name": "06 | VLESS | 1039ms | J300ms | Q69.8 | Xray",
-      "network": "tcp",
-      "sni": "6b128932-v4.cervantes.org.uk",
-      "host": "",
-      "security": "tls",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#vless-xtls-rprx-vision-tcp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-1",
-      "ip": "196.198.111.244",
-      "country": "EE",
-      "cdn": null,
-      "rebuilt": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#vless-xtls-rprx-vision-tcp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-1"
-    },
     {
       "type": "vless",
       "address": "ee2.relaysurf.icu",
@@ -36,31 +16,31 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "chrome",
-      "original": "vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?mode=packet-up&path=%2Fconnect&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ee2.relaysurf.icu#vless-xhttp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-2",
+      "original": "vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?mode=packet-up&path=%2Fconnect&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ee2.relaysurf.icu#vless-xhttp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-1",
       "ip": "31.77.30.182",
       "country": "EE",
       "cdn": null,
-      "rebuilt": "vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?mode=packet-up&path=%2Fconnect&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ee2.relaysurf.icu#vless-xhttp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-2"
+      "rebuilt": "vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@ee2.relaysurf.icu:8443?mode=packet-up&path=%2Fconnect&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ee2.relaysurf.icu#vless-xhttp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-1"
     },
     {
       "type": "vless",
-      "address": "212.2.36.103",
-      "port": "443",
-      "id": "ba93203b-4f07-4bd1-a170-6f19d93665bf",
-      "name": "@i10VPN⁵",
-      "network": "tcp",
-      "sni": "aa4de5t.se-p1.hopnode.icu",
+      "address": "89.125.13.161",
+      "port": "8443",
+      "id": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "network": "xhttp",
+      "sni": "ee1.setlocation.top",
       "host": "",
       "security": "reality",
-      "flow": "xtls-rprx-vision",
+      "flow": "",
       "encryption": "none",
-      "headerType": "none",
+      "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-3",
-      "ip": "212.2.36.103",
+      "original": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-2",
+      "ip": "89.125.13.161",
       "country": "EE",
       "cdn": null,
-      "rebuilt": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-3"
+      "rebuilt": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-2"
     }
   ]
 }
