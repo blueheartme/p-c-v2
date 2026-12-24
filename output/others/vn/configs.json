@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-23T15:25:58.369262",
+  "updated": "2026-12-24T04:28:38.163995",
   "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "123.31.38.177",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇻🇳 VN 2",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#%f0%9f%87%bb%f0%9f%87%b3%20VN%202",
-      "ip": "123.31.38.177",
+      "type": "vless",
+      "address": "kir3.crackerbinam.org",
+      "port": "56026",
+      "id": "a1f0cbb8-c74a-4c27-b881-7b14d96aece1",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "www.cloudflare.com",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@Kir3.crackerbinam.org:56026?security=reality&encryption=none&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=99676967e6867063#vless-tcp-reality-chrome-VN%F0%9F%87%BB%F0%9F%87%B3-1",
+      "ip": "103.163.24.22",
       "country": "VN",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#%f0%9f%87%bb%f0%9f%87%b3%20VN%202"
+      "rebuilt": "vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@Kir3.crackerbinam.org:56026?security=reality&encryption=none&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=99676967e6867063#vless-tcp-reality-chrome-VN%F0%9F%87%BB%F0%9F%87%B3-1"
     }
   ]
 }
