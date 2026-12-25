@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-25T04:07:22.351321",
+  "updated": "2026-12-25T15:24:10.666990",
   "count": 2,
   "configs": [
-    {
-      "type": "vless",
-      "address": "tr.superjinx.cv",
-      "port": "443",
-      "id": "3fae9db4-993e-405f-b940-1ea46ce9b307",
-      "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "tr.superjinx.cv",
-      "host": "",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1",
-      "ip": "206.1.103.52",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1"
-    },
     {
       "type": "vless",
       "address": "tr.zweshop.ir",
@@ -36,11 +16,31 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "chrome",
-      "original": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3",
+      "original": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1",
       "ip": "62.133.63.185",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3"
+      "rebuilt": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1"
+    },
+    {
+      "type": "vless",
+      "address": "areal5.greewebservices.ir",
+      "port": "5455",
+      "id": "7c4e57be-ff6f-4ef7-ba17-f839351d9af9",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "network": "tcp",
+      "sni": "amp-api-edge.apps.apple.com",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "edge",
+      "original": "vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@areal5.greewebservices.ir:5455?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=edge&type=tcp&sni=amp-api-edge.apps.apple.com&sid=e3085d4fc679ba12#vless-tcp-reality-edge-TR%F0%9F%87%B9%F0%9F%87%B7-2",
+      "ip": "217.11.164.169",
+      "country": "TR",
+      "cdn": null,
+      "rebuilt": "vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@areal5.greewebservices.ir:5455?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=edge&type=tcp&sni=amp-api-edge.apps.apple.com&sid=e3085d4fc679ba12#vless-tcp-reality-edge-TR%F0%9F%87%B9%F0%9F%87%B7-2"
     }
   ]
 }
