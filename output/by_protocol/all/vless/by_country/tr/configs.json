@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-24T20:58:44.657309",
+  "updated": "2026-12-25T04:07:22.351321",
   "count": 2,
   "configs": [
     {
       "type": "vless",
-      "address": "tr.subscriptionservice.ir",
-      "port": "8443",
-      "id": "1a7f0bc2-ffcd-4782-b340-d8495ebd9544",
+      "address": "tr.superjinx.cv",
+      "port": "443",
+      "id": "3fae9db4-993e-405f-b940-1ea46ce9b307",
       "name": "@meliproxyy",
       "network": "tcp",
-      "sni": "",
-      "host": "play.googleapis.com",
-      "security": "none",
+      "sni": "tr.superjinx.cv",
+      "host": "",
+      "security": "tls",
       "flow": "",
-      "encryption": "mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk",
-      "headerType": "http",
-      "fingerprint": "",
-      "original": "vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-1",
-      "ip": "107.181.155.13",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1",
+      "ip": "206.1.103.52",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://1a7f0bc2-ffcd-4782-b340-d8495ebd9544@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#vless-mlkem768x25519plus.native.0rtt.i-mcigozduxjdnvwa_1h7c1tm-a4lq45e1xfjtcqawk-tcp-http-TR%F0%9F%87%B9%F0%9F%87%B7-1"
+      "rebuilt": "vless://3fae9db4-993e-405f-b940-1ea46ce9b307@tr.superjinx.cv:443?encryption=none&security=tls&type=tcp&headerType=none&sni=tr.superjinx.cv&fp=chrome#vless-tcp-tls-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-1"
     },
     {
       "type": "vless",
-      "address": "143.246.136.252",
-      "port": "8999",
-      "id": "57d52736-888b-4139-a3d5-9b6d7c91c030",
-      "name": "Maznet-SOS536",
+      "address": "tr.zweshop.ir",
+      "port": "443",
+      "id": "7cf8e1e5-6124-4953-bafb-75832b40abc0",
+      "name": "YFZ 850 @Outline_Vpn",
       "network": "tcp",
       "sni": "play.google.com",
       "host": "",
@@ -35,12 +35,12 @@
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "none",
-      "fingerprint": "ios",
-      "original": "vless://57d52736-888b-4139-a3d5-9b6d7c91c030@143.246.136.252:8999?security=reality&encryption=none&pbk=dx7cY0aeosAvz0hzRR9DrAtAiKAuMH44KRBSufYYMmk&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=992a171518f6f60e#vless-xtls-rprx-vision-tcp-reality-ios-TR%F0%9F%87%B9%F0%9F%87%B7-3",
-      "ip": "143.246.136.252",
+      "fingerprint": "chrome",
+      "original": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3",
+      "ip": "62.133.63.185",
       "country": "TR",
       "cdn": null,
-      "rebuilt": "vless://57d52736-888b-4139-a3d5-9b6d7c91c030@143.246.136.252:8999?security=reality&encryption=none&pbk=dx7cY0aeosAvz0hzRR9DrAtAiKAuMH44KRBSufYYMmk&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=992a171518f6f60e#vless-xtls-rprx-vision-tcp-reality-ios-TR%F0%9F%87%B9%F0%9F%87%B7-3"
+      "rebuilt": "vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?security=reality&encryption=none&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=e254ee3a57dfab7d#vless-xtls-rprx-vision-tcp-reality-chrome-TR%F0%9F%87%B9%F0%9F%87%B7-3"
     }
   ]
 }
