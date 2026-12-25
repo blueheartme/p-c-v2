@@ -1,22 +1,20 @@
 {
-  "updated": "2026-12-24T15:18:40.588103",
+  "updated": "2026-12-25T21:01:59.782164",
   "count": 1,
   "configs": [
     {
       "type": "trojan",
-      "address": "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir",
-      "port": "4075",
-      "password": "mI7wiFfe88IJluAcsjrTeA",
+      "address": "144.31.252.100",
+      "port": "8443",
+      "password": "8deb189a-3aed-4865-843b-b72dae954c46",
       "name": "🔰 @prrofile_purple (تلگرام)",
-      "sni": "e2295065d9dfa0c4.valfena.ir",
-      "host": "",
-      "original": "trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=e2295065d9dfa0c4.valfena.ir#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-64",
-      "ip": "77.90.11.152",
+      "sni": "api.85s.me",
+      "host": "api.85s.me",
+      "original": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-40",
+      "ip": "144.31.252.100",
       "country": "DE",
       "cdn": null,
-      "tested": true,
-      "working": true,
-      "rebuilt": "trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=e2295065d9dfa0c4.valfena.ir#trojan-tcp-tls-DE%F0%9F%87%A9%F0%9F%87%AA-64"
+      "rebuilt": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#trojan-ws-tls-DE%F0%9F%87%A9%F0%9F%87%AA-40"
     }
   ]
 }

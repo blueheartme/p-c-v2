@@ -1,17 +1,39 @@
 {
-  "updated": "2026-12-25T15:24:10.689457",
-  "count": 1,
+  "updated": "2026-12-25T21:01:59.842438",
+  "count": 3,
   "configs": [
+    {
+      "type": "hysteria2",
+      "address": "209.50.228.248",
+      "port": "2443",
+      "name": "@filembad",
+      "original": "hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&insecure=0&sni=ma2.freeguard.org#hysteria2-udp-US%F0%9F%87%BA%F0%9F%87%B8-23",
+      "ip": "209.50.228.248",
+      "country": "US",
+      "cdn": null,
+      "rebuilt": "hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&insecure=0&sni=ma2.freeguard.org#hysteria2-udp-US%F0%9F%87%BA%F0%9F%87%B8-23"
+    },
+    {
+      "type": "hysteria2",
+      "address": "179.61.138.145",
+      "port": "36264",
+      "name": "@prrofile_purple | ViP ⚡",
+      "original": "hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram%40vpnjey&insecure=0&sni=de2.jey.cc.cd#hysteria2-udp-DE%F0%9F%87%A9%F0%9F%87%AA-11",
+      "ip": "179.61.138.145",
+      "country": "DE",
+      "cdn": null,
+      "rebuilt": "hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram%40vpnjey&insecure=0&sni=de2.jey.cc.cd#hysteria2-udp-DE%F0%9F%87%A9%F0%9F%87%AA-11"
+    },
     {
       "type": "hysteria2",
       "address": "91.211.27.231",
       "port": "42848",
       "name": "برای اتصال دائمی جوین شو🎐 TelegramID ⌲Express_freevpn 🪩",
-      "original": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#hysteria2-udp-PL%F0%9F%87%B5%F0%9F%87%B1-10",
+      "original": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#hysteria2-udp-PL%F0%9F%87%B5%F0%9F%87%B1-11",
       "ip": "91.211.27.231",
       "country": "PL",
       "cdn": null,
-      "rebuilt": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#hysteria2-udp-PL%F0%9F%87%B5%F0%9F%87%B1-10"
+      "rebuilt": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#hysteria2-udp-PL%F0%9F%87%B5%F0%9F%87%B1-11"
     }
   ]
 }
