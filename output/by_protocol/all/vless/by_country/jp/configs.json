@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-26T14:37:35.024761",
+  "updated": "2026-12-26T19:51:59.365998",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "15.168.173.144",
+      "address": "45.76.100.165",
       "port": "443",
-      "id": "e0306a33-9971-4b75-a5e0-a176a5a48a2e",
-      "name": "Japan+AWS",
-      "network": "tcp",
-      "sni": "swdist.apple.com",
-      "host": "",
+      "id": "53427844-5ef5-4030-abbf-ec359c61e81d",
+      "name": "🇯🇵 JP 5",
+      "network": "ws",
+      "sni": "itunes.apple.com",
+      "host": "itunes.apple.com",
       "security": "reality",
       "flow": "",
       "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "ios",
-      "original": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-1",
-      "ip": "15.168.173.144",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?security=reality&encryption=none&sni=itunes.apple.com&fp=chrome&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&sid=9dde1fdb&type=ws&host=itunes.apple.com&path=%2fws#vless-ws-reality-chrome-JP%F0%9F%87%AF%F0%9F%87%B5-19",
+      "ip": "45.76.100.165",
       "country": "JP",
       "cdn": null,
-      "rebuilt": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-1"
+      "rebuilt": "vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?security=reality&encryption=none&sni=itunes.apple.com&fp=chrome&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&sid=9dde1fdb&type=ws&host=itunes.apple.com&path=%2fws#vless-ws-reality-chrome-JP%F0%9F%87%AF%F0%9F%87%B5-19"
     }
   ]
 }

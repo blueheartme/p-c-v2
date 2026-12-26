@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T14:37:34.990235",
-  "count": 2,
+  "updated": "2026-12-26T19:51:59.284060",
+  "count": 3,
   "configs": [
     {
       "type": "tg",
@@ -15,18 +15,30 @@
       "rebuilt": "https://t.me/proxy?server=45.38.60.220&port=443&secret=eeb575d84edca8549ef461f7a5a42befa67777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "type": "trojan",
-      "address": "219.79.214.159",
-      "port": "443",
-      "password": "BxceQaOe",
-      "name": "Hong Kong Netvigator",
-      "sni": "t.me%2Fripaojiedian",
-      "host": "",
-      "original": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2",
-      "ip": "219.79.214.159",
+      "type": "ss",
+      "address": "151.247.44.18",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇭🇰 HK 5",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.18:19999#%f0%9f%87%ad%f0%9f%87%b0%20HK%205",
+      "ip": "151.247.44.18",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "trojan://BxceQaOe@219.79.214.159:443?security=tls&headerType=none&type=tcp&sni=t.me%252Fripaojiedian#trojan-tcp-tls-HK%F0%9F%87%AD%F0%9F%87%B0-2"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.18:19999#%f0%9f%87%ad%f0%9f%87%b0%20HK%205"
+    },
+    {
+      "type": "ss",
+      "address": "151.247.44.9",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇭🇰 HK 9",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#%f0%9f%87%ad%f0%9f%87%b0%20HK%209",
+      "ip": "151.247.44.9",
+      "country": "HK",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#%f0%9f%87%ad%f0%9f%87%b0%20HK%209"
     }
   ]
 }

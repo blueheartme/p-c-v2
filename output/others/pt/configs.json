@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-26T14:37:34.992742",
-  "count": 1,
+  "updated": "2026-12-26T19:51:59.283210",
+  "count": 3,
   "configs": [
+    {
+      "type": "vless",
+      "address": "188.241.16.211",
+      "port": "443",
+      "id": "9e5ca10a-8a82-4479-80de-c4f6045ff888",
+      "name": "@proxy_kafee جاوید شاه 👑 6",
+      "network": "tcp",
+      "sni": "www.ubuntu.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "",
+      "fingerprint": "",
+      "original": "vless://9e5ca10a-8a82-4479-80de-c4f6045ff888@188.241.16.211:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=LlFiL8hk33yWWUgW_mTrTizRE4VD4TQV8sKuRXiIYB4&security=reality&sid=737ab3e088bc33c4&sni=www.ubuntu.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-PT%F0%9F%87%B5%F0%9F%87%B9-1",
+      "ip": "188.241.16.211",
+      "country": "PT",
+      "cdn": null,
+      "rebuilt": "vless://9e5ca10a-8a82-4479-80de-c4f6045ff888@188.241.16.211:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=LlFiL8hk33yWWUgW_mTrTizRE4VD4TQV8sKuRXiIYB4&security=reality&sid=737ab3e088bc33c4&sni=www.ubuntu.com&type=tcp#vless-xtls-rprx-vision-tcp-reality-PT%F0%9F%87%B5%F0%9F%87%B9-1"
+    },
     {
       "type": "tg",
       "address": "valenki.kemerovo.online",
@@ -9,10 +29,23 @@
       "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
       "name": "",
       "original": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "ip": "85.234.66.246",
+      "ip": "85.234.66.78",
       "country": "PT",
       "cdn": null,
       "rebuilt": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
+    },
+    {
+      "type": "ss",
+      "address": "185.231.233.146",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇵🇹 PT 1",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%f0%9f%87%b5%f0%9f%87%b9%20PT%201",
+      "ip": "185.231.233.146",
+      "country": "PT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%f0%9f%87%b5%f0%9f%87%b9%20PT%201"
     }
   ]
 }

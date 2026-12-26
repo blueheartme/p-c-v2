@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-26T14:37:35.032683",
+  "updated": "2026-12-26T19:51:59.375427",
   "count": 2,
   "configs": [
-    {
-      "type": "vless",
-      "address": "196.245.153.111",
-      "port": "443",
-      "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-      "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "76574ct.nl8.h1clayd.click",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.111:443?security=reality&encryption=none&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&headerType=none&fp=chrome&type=tcp&sni=76574ct.nl8.h1clayd.click&sid=2ca59bdc5121f921#vless-tcp-reality-chrome-SK%F0%9F%87%B8%F0%9F%87%B0-1",
-      "ip": "196.245.153.111",
-      "country": "SK",
-      "cdn": null,
-      "rebuilt": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.111:443?security=reality&encryption=none&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&headerType=none&fp=chrome&type=tcp&sni=76574ct.nl8.h1clayd.click&sid=2ca59bdc5121f921#vless-tcp-reality-chrome-SK%F0%9F%87%B8%F0%9F%87%B0-1"
-    },
     {
       "type": "vless",
       "address": "178.83.150.7",
@@ -36,11 +16,31 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SK%F0%9F%87%B8%F0%9F%87%B0-3",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SK%F0%9F%87%B8%F0%9F%87%B0-1",
       "ip": "178.83.150.7",
       "country": "SK",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SK%F0%9F%87%B8%F0%9F%87%B0-3"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-SK%F0%9F%87%B8%F0%9F%87%B0-1"
+    },
+    {
+      "type": "vless",
+      "address": "196.245.153.111",
+      "port": "443",
+      "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "76574ct.nl8.h1clayd.click",
+      "host": "",
+      "security": "reality",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.111:443?security=reality&encryption=none&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&headerType=none&fp=chrome&type=tcp&sni=76574ct.nl8.h1clayd.click&sid=2ca59bdc5121f921#vless-tcp-reality-chrome-SK%F0%9F%87%B8%F0%9F%87%B0-3",
+      "ip": "196.245.153.111",
+      "country": "SK",
+      "cdn": null,
+      "rebuilt": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.111:443?security=reality&encryption=none&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&headerType=none&fp=chrome&type=tcp&sni=76574ct.nl8.h1clayd.click&sid=2ca59bdc5121f921#vless-tcp-reality-chrome-SK%F0%9F%87%B8%F0%9F%87%B0-3"
     }
   ]
 }
