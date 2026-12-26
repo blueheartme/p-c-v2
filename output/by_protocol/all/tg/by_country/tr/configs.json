@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-26T04:05:20.897453",
-  "count": 4,
+  "updated": "2026-12-26T14:37:35.052441",
+  "count": 3,
   "configs": [
+    {
+      "type": "tg",
+      "address": "206.1.103.249",
+      "port": "443",
+      "secret": "eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d",
+      "name": "",
+      "original": "https://t.me/proxy?server=206.1.103.249&port=443&secret=eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d",
+      "ip": "206.1.103.249",
+      "country": "TR",
+      "cdn": null,
+      "rebuilt": "https://t.me/proxy?server=206.1.103.249&port=443&secret=eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d"
+    },
     {
       "type": "tg",
       "address": "206.1.103.143",
@@ -16,18 +28,6 @@
     },
     {
       "type": "tg",
-      "address": "206.1.103.249",
-      "port": "443",
-      "secret": "eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d",
-      "name": "",
-      "original": "https://t.me/proxy?server=206.1.103.249&port=443&secret=eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d&@MPT_Proxy",
-      "ip": "206.1.103.249",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=206.1.103.249&port=443&secret=eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d&@MPT_Proxy"
-    },
-    {
-      "type": "tg",
       "address": "185.71.219.26",
       "port": "443",
       "secret": "f7b50dc02d104584cdcf873474cf6620",
@@ -37,18 +37,6 @@
       "country": "TR",
       "cdn": null,
       "rebuilt": "https://t.me/proxy?server=185.71.219.26&port=443&secret=f7b50dc02d104584cdcf873474cf6620"
-    },
-    {
-      "type": "tg",
-      "address": "38.17.65.107",
-      "port": "2096",
-      "secret": "79e344818749bd7ac519130220c25d09",
-      "name": "",
-      "original": "https://t.me/proxy?server=38.17.65.107&port=2096&secret=79e344818749bd7ac519130220c25d09",
-      "ip": "38.17.65.107",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=38.17.65.107&port=2096&secret=79e344818749bd7ac519130220c25d09"
     }
   ]
 }

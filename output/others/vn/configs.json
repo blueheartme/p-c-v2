@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-25T15:24:10.534285",
+  "updated": "2026-12-26T14:37:34.988326",
   "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "123.31.38.177",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇻🇳 VN 2",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#%f0%9f%87%bb%f0%9f%87%b3%20VN%202",
-      "ip": "123.31.38.177",
+      "type": "vless",
+      "address": "150.95.109.109",
+      "port": "2086",
+      "id": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
+      "name": "@filembad",
+      "network": "",
+      "sni": "",
+      "host": "",
+      "security": "",
+      "flow": "",
+      "encryption": "",
+      "headerType": "",
+      "fingerprint": "",
+      "original": "vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#vless-tcp-VN%F0%9F%87%BB%F0%9F%87%B3-1",
+      "ip": "150.95.109.109",
       "country": "VN",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#%f0%9f%87%bb%f0%9f%87%b3%20VN%202"
+      "rebuilt": "vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#vless-tcp-VN%F0%9F%87%BB%F0%9F%87%B3-1"
     }
   ]
 }
