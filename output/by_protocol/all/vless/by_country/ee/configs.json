@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T21:01:59.828529",
-  "count": 2,
+  "updated": "2026-12-26T04:05:20.858962",
+  "count": 5,
   "configs": [
     {
       "type": "vless",
@@ -24,6 +24,46 @@
     },
     {
       "type": "vless",
+      "address": "ad3b88t.se5.h1clayd.shop",
+      "port": "443",
+      "id": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "ad3b88t.se5.h1clayd.shop",
+      "host": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@ad3b88t.se5.h1clayd.shop:443?security=reality&encryption=none&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ad3b88t.se5.h1clayd.shop&sid=72970fffa25bc747#vless-xtls-rprx-vision-tcp-reality-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-2",
+      "ip": "79.182.72.230",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@ad3b88t.se5.h1clayd.shop:443?security=reality&encryption=none&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ad3b88t.se5.h1clayd.shop&sid=72970fffa25bc747#vless-xtls-rprx-vision-tcp-reality-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-2"
+    },
+    {
+      "type": "vless",
+      "address": "196.198.111.244",
+      "port": "8443",
+      "id": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "name": "06 | VLESS | 1039ms | J300ms | Q69.8 | Xray",
+      "network": "tcp",
+      "sni": "6b128932-v4.cervantes.org.uk",
+      "host": "",
+      "security": "tls",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#vless-xtls-rprx-vision-tcp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-3",
+      "ip": "196.198.111.244",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#vless-xtls-rprx-vision-tcp-tls-chrome-EE%F0%9F%87%AA%F0%9F%87%AA-3"
+    },
+    {
+      "type": "vless",
       "address": "89.125.13.161",
       "port": "8443",
       "id": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
@@ -36,11 +76,31 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-2",
+      "original": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-4",
       "ip": "89.125.13.161",
       "country": "EE",
       "cdn": null,
-      "rebuilt": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-2"
+      "rebuilt": "vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?mode=auto&path=%2F810011f9c542&security=reality&encryption=none&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&fp=firefox&spx=%2F&type=xhttp&sni=ee1.setlocation.top&sid=14605d12bfd95119#vless-xhttp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-4"
+    },
+    {
+      "type": "vless",
+      "address": "ee.subv.ru",
+      "port": "443",
+      "id": "90157e25-cee1-4217-921e-91f300bc1a24",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "dvizhok.su",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://90157e25-cee1-4217-921e-91f300bc1a24@ee.subv.ru:443?security=reality&encryption=none&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=dvizhok.su&sid=428ef87fd47a3a32#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-5",
+      "ip": "185.215.184.77",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://90157e25-cee1-4217-921e-91f300bc1a24@ee.subv.ru:443?security=reality&encryption=none&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=dvizhok.su&sid=428ef87fd47a3a32#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-5"
     }
   ]
 }

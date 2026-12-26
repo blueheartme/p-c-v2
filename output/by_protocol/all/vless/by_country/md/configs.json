@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-25T21:01:59.825896",
+  "updated": "2026-12-26T04:05:20.877524",
   "count": 1,
   "configs": [
     {
       "type": "vless",
       "address": "45.86.86.145",
-      "port": "7443",
+      "port": "8443",
       "id": "1c34f8b9-7be0-49ed-a14d-c68ead03fd31",
       "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "pilot.shtora-vpn.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
+      "network": "xhttp",
+      "sni": "alvetris.shtoralink.com",
+      "host": "alvetris.shtoralink.com",
+      "security": "tls",
+      "flow": "",
       "encryption": "none",
-      "headerType": "none",
+      "headerType": "",
       "fingerprint": "firefox",
-      "original": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:7443?security=reality&encryption=none&pbk=PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pilot.shtora-vpn.com&sid=49ca80eadf19f50d#vless-xtls-rprx-vision-tcp-reality-firefox-MD%F0%9F%87%B2%F0%9F%87%A9-1",
+      "original": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&host=alvetris.shtoralink.com&mode=packet-up&path=%2Fassets%2Fapi%2Fv1%2Fmetrics&security=tls&sni=alvetris.shtoralink.com&type=xhttp#vless-xhttp-tls-firefox-MD%F0%9F%87%B2%F0%9F%87%A9-1",
       "ip": "45.86.86.145",
       "country": "MD",
       "cdn": null,
-      "rebuilt": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:7443?security=reality&encryption=none&pbk=PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pilot.shtora-vpn.com&sid=49ca80eadf19f50d#vless-xtls-rprx-vision-tcp-reality-firefox-MD%F0%9F%87%B2%F0%9F%87%A9-1"
+      "rebuilt": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&host=alvetris.shtoralink.com&mode=packet-up&path=%2Fassets%2Fapi%2Fv1%2Fmetrics&security=tls&sni=alvetris.shtoralink.com&type=xhttp#vless-xhttp-tls-firefox-MD%F0%9F%87%B2%F0%9F%87%A9-1"
     }
   ]
 }

@@ -1,46 +1,26 @@
 {
-  "updated": "2026-12-24T04:28:38.285639",
-  "count": 2,
+  "updated": "2026-12-26T04:05:20.865027",
+  "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "45.153.245.217",
-      "port": "443",
-      "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "address": "82.41.50.104",
+      "port": "20057",
+      "id": "c597ad5d-e376-4681-9d5e-8210cdd0f59e",
       "name": "@filembad",
-      "network": "ws",
-      "sni": "jp3.yohototo.top",
-      "host": "jp3.yohototo.top",
-      "security": "tls",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "",
-      "fingerprint": "unsafe",
-      "original": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@45.153.245.217:443?encryption=none&security=tls&type=ws&path=%2Ftyxyws&host=jp3.yohototo.top&sni=jp3.yohototo.top&fp=unsafe#vless-ws-tls-unsafe-JP%F0%9F%87%AF%F0%9F%87%B5-7",
-      "ip": "45.153.245.217",
-      "country": "JP",
-      "cdn": null,
-      "rebuilt": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@45.153.245.217:443?encryption=none&security=tls&type=ws&path=%2Ftyxyws&host=jp3.yohototo.top&sni=jp3.yohototo.top&fp=unsafe#vless-ws-tls-unsafe-JP%F0%9F%87%AF%F0%9F%87%B5-7"
-    },
-    {
-      "type": "vless",
-      "address": "15.168.173.144",
-      "port": "443",
-      "id": "e0306a33-9971-4b75-a5e0-a176a5a48a2e",
-      "name": "Japan+AWS",
       "network": "tcp",
-      "sni": "swdist.apple.com",
+      "sni": "aws.amazon.com",
       "host": "",
       "security": "reality",
       "flow": "",
       "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "ios",
-      "original": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-21",
-      "ip": "15.168.173.144",
+      "headerType": "",
+      "fingerprint": "",
+      "original": "vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?encryption=none&fp=&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&security=reality&sid=46e3b75cd192562a&sni=aws.amazon.com&type=tcp#vless-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-7",
+      "ip": "82.41.50.104",
       "country": "JP",
       "cdn": null,
-      "rebuilt": "vless://e0306a33-9971-4b75-a5e0-a176a5a48a2e@15.168.173.144:443?security=reality&allowInsecure=0&encryption=none&type=tcp&sni=swdist.apple.com&sid=232c6f7b520b89&fp=ios&pbk=vP8gpoNVFYROBMtlCswj3S7q6ypRdE9VMGdg5KPKFG0&spx=/WrlEujUojrpP7Bk&headerType=none#vless-tcp-reality-ios-JP%F0%9F%87%AF%F0%9F%87%B5-21"
+      "rebuilt": "vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?encryption=none&fp=&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&security=reality&sid=46e3b75cd192562a&sni=aws.amazon.com&type=tcp#vless-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-7"
     }
   ]
 }
