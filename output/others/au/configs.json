@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-27T03:48:01.992145",
+  "updated": "2026-12-27T20:18:04.276451",
   "count": 1,
   "configs": [
     {
-      "type": "ss",
-      "address": "158.173.18.9",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "type": "vless",
+      "address": "203.57.51.177",
+      "port": "8443",
+      "id": "cc6d1712-d08a-4462-b468-772f3aa772d9",
       "name": "@filembad",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#%40filembad",
-      "ip": "158.173.18.9",
+      "network": "ws",
+      "sni": "",
+      "host": "",
+      "security": "none",
+      "flow": "",
+      "encryption": "",
+      "headerType": "",
+      "fingerprint": "",
+      "original": "vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?security=none&type=ws&path=%2F#vless-ws-AU%F0%9F%87%A6%F0%9F%87%BA-1",
+      "ip": "203.57.51.177",
       "country": "AU",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#%40filembad"
+      "rebuilt": "vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?security=none&type=ws&path=%2F#vless-ws-AU%F0%9F%87%A6%F0%9F%87%BA-1"
     }
   ]
 }
