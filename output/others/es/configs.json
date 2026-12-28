@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T20:18:04.277112",
-  "count": 10,
+  "updated": "2026-12-28T04:12:20.578776",
+  "count": 8,
   "configs": [
     {
       "type": "ss",
@@ -14,19 +14,6 @@
       "country": "ES",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@5.188.181.201:9011#%f0%9f%87%aa%f0%9f%87%b8%20ES%2014"
-    },
-    {
-      "type": "ss",
-      "address": "108.181.121.178",
-      "port": "443",
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv",
-      "name": "🇪🇸 ES 16",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXU3lMNFhUd05zZHY=@108.181.121.178:443#%f0%9f%87%aa%f0%9f%87%b8%20ES%2016",
-      "ip": "108.181.121.178",
-      "country": "ES",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXU3lMNFhUd05zZHY=@108.181.121.178:443#%f0%9f%87%aa%f0%9f%87%b8%20ES%2016"
     },
     {
       "type": "ss",
@@ -44,41 +31,15 @@
     {
       "type": "ss",
       "address": "5.188.181.201",
-      "port": "9005",
+      "port": "9025",
       "method": "aes-256-cfb",
-      "password": "ZET59LF6DvCC8KVt",
-      "name": "🇪🇸 ES 11",
-      "original": "ss://YWVzLTI1Ni1jZmI6WkVUNTlMRjZEdkNDOEtWdA==@5.188.181.201:9005#%f0%9f%87%aa%f0%9f%87%b8%20ES%2011",
+      "password": "XPtzA9sCug3SPR4c",
+      "name": "🇪🇸 ES 12",
+      "original": "ss://YWVzLTI1Ni1jZmI6WFB0ekE5c0N1ZzNTUFI0Yw==@5.188.181.201:9025#%f0%9f%87%aa%f0%9f%87%b8%20ES%2012",
       "ip": "5.188.181.201",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6WkVUNTlMRjZEdkNDOEtWdA==@5.188.181.201:9005#%f0%9f%87%aa%f0%9f%87%b8%20ES%2011"
-    },
-    {
-      "type": "ss",
-      "address": "5.188.181.201",
-      "port": "9031",
-      "method": "aes-256-cfb",
-      "password": "BwcAUZk8hUFAkDGN",
-      "name": "🇪🇸 ES 8",
-      "original": "ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#%f0%9f%87%aa%f0%9f%87%b8%20ES%208",
-      "ip": "5.188.181.201",
-      "country": "ES",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#%f0%9f%87%aa%f0%9f%87%b8%20ES%208"
-    },
-    {
-      "type": "ss",
-      "address": "108.181.121.170",
-      "port": "443",
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP",
-      "name": "🇪🇸 ES 17",
-      "original": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#%f0%9f%87%aa%f0%9f%87%b8%20ES%2017",
-      "ip": "108.181.121.170",
-      "country": "ES",
-      "cdn": null,
-      "rebuilt": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#%f0%9f%87%aa%f0%9f%87%b8%20ES%2017"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6WFB0ekE5c0N1ZzNTUFI0Yw==@5.188.181.201:9025#%f0%9f%87%aa%f0%9f%87%b8%20ES%2012"
     },
     {
       "type": "ss",
@@ -107,32 +68,50 @@
       "rebuilt": "ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#%f0%9f%87%aa%f0%9f%87%b8%20ES%2010"
     },
     {
-      "type": "vmess",
-      "address": "151.247.78.15",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇭🇰 HK 60",
+      "type": "vless",
+      "address": "212.227.41.13",
+      "port": "443",
+      "id": "7f1c5457-4639-4ceb-b916-1f4cffd159f3",
+      "name": "برای اتصال دائمی جوین شو🎐 TelegramID ⌲Express_freevpn 🪩",
       "network": "tcp",
-      "host": null,
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1FU/Cfh6rwn4e4LTkiLCJhZGQiOiIxNTEuMjQ3Ljc4LjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
-      "ip": "151.247.78.15",
+      "sni": "www.ubuntu.com",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://7f1c5457-4639-4ceb-b916-1f4cffd159f3@212.227.41.13:443?security=reality&encryption=none&pbk=M1P_xcgrfDGecGiZQ8yOGP4frXbsifIEC2jsqLP4eSc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=a9e2c0f421a8e8b0#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-6",
+      "ip": "212.227.41.13",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1FU/Cfh6rwn4e4LTkiLCJhZGQiOiIxNTEuMjQ3Ljc4LjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
+      "rebuilt": "vless://7f1c5457-4639-4ceb-b916-1f4cffd159f3@212.227.41.13:443?security=reality&encryption=none&pbk=M1P_xcgrfDGecGiZQ8yOGP4frXbsifIEC2jsqLP4eSc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=a9e2c0f421a8e8b0#vless-xtls-rprx-vision-tcp-reality-ES%F0%9F%87%AA%F0%9F%87%B8-6"
     },
     {
       "type": "ss",
       "address": "5.188.181.201",
-      "port": "9025",
+      "port": "9031",
       "method": "aes-256-cfb",
-      "password": "XPtzA9sCug3SPR4c",
-      "name": "🇪🇸 ES 12",
-      "original": "ss://YWVzLTI1Ni1jZmI6WFB0ekE5c0N1ZzNTUFI0Yw==@5.188.181.201:9025#%f0%9f%87%aa%f0%9f%87%b8%20ES%2012",
+      "password": "BwcAUZk8hUFAkDGN",
+      "name": "🇪🇸 ES 8",
+      "original": "ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#%f0%9f%87%aa%f0%9f%87%b8%20ES%208",
       "ip": "5.188.181.201",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6WFB0ekE5c0N1ZzNTUFI0Yw==@5.188.181.201:9025#%f0%9f%87%aa%f0%9f%87%b8%20ES%2012"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#%f0%9f%87%aa%f0%9f%87%b8%20ES%208"
+    },
+    {
+      "type": "ss",
+      "address": "5.188.181.201",
+      "port": "9014",
+      "method": "aes-256-cfb",
+      "password": "KnJGad3FqTvjqbaX",
+      "name": "🇪🇸 ES 7",
+      "original": "ss://YWVzLTI1Ni1jZmI6S25KR2FkM0ZxVHZqcWJhWA==@5.188.181.201:9014#%f0%9f%87%aa%f0%9f%87%b8%20ES%207",
+      "ip": "5.188.181.201",
+      "country": "ES",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6S25KR2FkM0ZxVHZqcWJhWA==@5.188.181.201:9014#%f0%9f%87%aa%f0%9f%87%b8%20ES%207"
     }
   ]
 }
