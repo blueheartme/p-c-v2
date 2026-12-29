@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:24:01.303112",
+  "updated": "2026-12-29T05:32:09.130929",
   "count": 2,
   "configs": [
     {
@@ -16,31 +16,31 @@
       "encryption": "none",
       "headerType": "none",
       "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-CH%F0%9F%87%A8%F0%9F%87%AD-7",
+      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-CH%F0%9F%87%A8%F0%9F%87%AD-3",
       "ip": "178.83.209.34",
       "country": "CH",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-CH%F0%9F%87%A8%F0%9F%87%AD-7"
+      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-CH%F0%9F%87%A8%F0%9F%87%AD-3"
     },
     {
       "type": "vless",
-      "address": "178.83.209.52",
-      "port": "52014",
-      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "name": "YFZ 854 @Outline_Vpn",
-      "network": "tcp",
-      "sni": "cloudflare.com",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.52:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-CH%F0%9F%87%A8%F0%9F%87%AD-11",
-      "ip": "178.83.209.52",
+      "address": "185.18.250.2",
+      "port": "443",
+      "id": "af3631e1-b5ca-430c-8d1c-bf6ea25041f4",
+      "name": "@filembad",
+      "network": "ws",
+      "sni": "worker3.fotatoc62553.workers.dev",
+      "host": "worker3.fotatoc62553.workers.dev",
+      "security": "tls",
+      "flow": "",
+      "encryption": "",
+      "headerType": "",
+      "fingerprint": "chrome",
+      "original": "vless://af3631e1-b5ca-430c-8d1c-bf6ea25041f4@185.18.250.2:443?fp=chrome&host=worker3.fotatoc62553.workers.dev&path=%2FZSwEHuFy9lC7zgDp&security=tls&sni=worker3.fotatoc62553.workers.dev&type=ws#vless-ws-tls-chrome-CH%F0%9F%87%A8%F0%9F%87%AD-4",
+      "ip": "185.18.250.2",
       "country": "CH",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.52:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-CH%F0%9F%87%A8%F0%9F%87%AD-11"
+      "rebuilt": "vless://af3631e1-b5ca-430c-8d1c-bf6ea25041f4@185.18.250.2:443?fp=chrome&host=worker3.fotatoc62553.workers.dev&path=%2FZSwEHuFy9lC7zgDp&security=tls&sni=worker3.fotatoc62553.workers.dev&type=ws#vless-ws-tls-chrome-CH%F0%9F%87%A8%F0%9F%87%AD-4"
     }
   ]
 }
