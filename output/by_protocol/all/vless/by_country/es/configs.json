@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-30T04:30:24.413521",
+  "updated": "2026-12-30T21:46:02.026886",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "196.196.149.4",
+      "address": "94.249.176.76",
       "port": "443",
-      "id": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "name": "@filembad",
-      "network": "grpc",
-      "sni": "ec5a2bg.es2.hopnode.icu",
+      "id": "109bf263-84ae-4383-a535-9aa3afc41fea",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "app.mediaraya.net",
       "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "",
-      "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?mode=gun&security=reality&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&fp=chrome&type=grpc&serviceName=fbff9296e4c2&sni=ec5a2bg.es2.hopnode.icu&sid=5bdc33e6167b1475#vless-grpc-reality-chrome-ES%F0%9F%87%AA%F0%9F%87%B8-6",
-      "ip": "196.196.149.4",
+      "security": "tls",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://109bf263-84ae-4383-a535-9aa3afc41fea@94.249.176.76:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app.mediaraya.net#vless-xtls-rprx-vision-tcp-tls-firefox-ES%F0%9F%87%AA%F0%9F%87%B8-4",
+      "ip": "94.249.176.76",
       "country": "ES",
       "cdn": null,
-      "rebuilt": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?mode=gun&security=reality&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&fp=chrome&type=grpc&serviceName=fbff9296e4c2&sni=ec5a2bg.es2.hopnode.icu&sid=5bdc33e6167b1475#vless-grpc-reality-chrome-ES%F0%9F%87%AA%F0%9F%87%B8-6"
+      "rebuilt": "vless://109bf263-84ae-4383-a535-9aa3afc41fea@94.249.176.76:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app.mediaraya.net#vless-xtls-rprx-vision-tcp-tls-firefox-ES%F0%9F%87%AA%F0%9F%87%B8-4"
     }
   ]
 }

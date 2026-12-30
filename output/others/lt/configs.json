@@ -1,53 +1,7 @@
 {
-  "updated": "2026-12-30T15:47:22.285525",
-  "count": 6,
+  "updated": "2026-12-30T21:46:01.974017",
+  "count": 5,
   "configs": [
-    {
-      "type": "ss",
-      "address": "195.238.126.20",
-      "port": "9011",
-      "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa",
-      "name": "🇱🇹 LT 6",
-      "original": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%206",
-      "ip": "195.238.126.20",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%206"
-    },
-    {
-      "type": "ss",
-      "address": "195.238.126.20",
-      "port": "9068",
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb",
-      "name": "🇱🇹 LT 2",
-      "original": "ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg==@195.238.126.20:9068#%f0%9f%87%b1%f0%9f%87%b9%20LT%202",
-      "ip": "195.238.126.20",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg==@195.238.126.20:9068#%f0%9f%87%b1%f0%9f%87%b9%20LT%202"
-    },
-    {
-      "type": "vless",
-      "address": "84.32.209.118",
-      "port": "443",
-      "id": "a30903dc-1bf0-4be5-8b1b-603a3a56211c",
-      "name": "🔰 @prrofile_purple (تلگرام)",
-      "network": "tcp",
-      "sni": "api-dns-gw.galioncc.com",
-      "host": "",
-      "security": "reality",
-      "flow": "",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-3",
-      "ip": "84.32.209.118",
-      "country": "LT",
-      "cdn": null,
-      "rebuilt": "vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.209.118:443?security=reality&encryption=none&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&headerType=none&type=tcp&sni=api-dns-gw.galioncc.com&sid=a7d309e4c16b825f#vless-tcp-reality-LT%F0%9F%87%B1%F0%9F%87%B9-3"
-    },
     {
       "type": "ss",
       "address": "195.238.126.20",
@@ -64,15 +18,15 @@
     {
       "type": "ss",
       "address": "195.238.126.20",
-      "port": "9001",
+      "port": "9068",
       "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y",
-      "name": "🇱🇹 LT 5",
-      "original": "ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@195.238.126.20:9001#%f0%9f%87%b1%f0%9f%87%b9%20LT%205",
+      "password": "mwgRg9hRq3b4Qnwb",
+      "name": "🇱🇹 LT 2",
+      "original": "ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg==@195.238.126.20:9068#%f0%9f%87%b1%f0%9f%87%b9%20LT%202",
       "ip": "195.238.126.20",
       "country": "LT",
       "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@195.238.126.20:9001#%f0%9f%87%b1%f0%9f%87%b9%20LT%205"
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg==@195.238.126.20:9068#%f0%9f%87%b1%f0%9f%87%b9%20LT%202"
     },
     {
       "type": "ss",
@@ -86,6 +40,31 @@
       "country": "LT",
       "cdn": null,
       "rebuilt": "ss://YWVzLTI1Ni1jZmI6THAyN3JxeUpxNzJiWnNxWA==@195.238.126.20:9045#%f0%9f%87%b1%f0%9f%87%b9%20LT%203"
+    },
+    {
+      "type": "ss",
+      "address": "195.238.126.20",
+      "port": "9011",
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa",
+      "name": "🇱🇹 LT 6",
+      "original": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%206",
+      "ip": "195.238.126.20",
+      "country": "LT",
+      "cdn": null,
+      "rebuilt": "ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@195.238.126.20:9011#%f0%9f%87%b1%f0%9f%87%b9%20LT%206"
+    },
+    {
+      "type": "tg",
+      "address": "free.user.bizsprocket.com",
+      "port": "443",
+      "secret": "ee862a678d40377cde49c74c1a63e8ede6667265652e757365722e62697a7370726f636b65742e636f6d",
+      "name": "",
+      "original": "https://t.me/proxy?server=free.user.bizsprocket.com&port=443&secret=ee862a678d40377cde49c74c1a63e8ede6667265652e757365722e62697a7370726f636b65742e636f6d",
+      "ip": "84.46.214.64",
+      "country": "LT",
+      "cdn": null,
+      "rebuilt": "https://t.me/proxy?server=free.user.bizsprocket.com&port=443&secret=ee862a678d40377cde49c74c1a63e8ede6667265652e757365722e62697a7370726f636b65742e636f6d"
     }
   ]
 }
