@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-21T17:28:14.044080",
+  "updated": "2026-12-30T04:30:24.414957",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "82.110.60.106",
-      "port": "52014",
-      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "address": "67.159.17.117",
+      "port": "443",
+      "id": "4be71a5d-e218-4eff-9c03-314744957519",
       "name": "@meliproxyy",
       "network": "tcp",
-      "sni": "cloudflare.com",
+      "sni": "at02.importmsk.org",
       "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
       "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.106:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-AT%F0%9F%87%A6%F0%9F%87%B9-2",
-      "ip": "82.110.60.106",
+      "fingerprint": "firefox",
+      "original": "vless://4be71a5d-e218-4eff-9c03-314744957519@67.159.17.117:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s&security=reality&sni=at02.importmsk.org&type=tcp#vless-xtls-rprx-vision-tcp-reality-firefox-AT%F0%9F%87%A6%F0%9F%87%B9-5",
+      "ip": "67.159.17.117",
       "country": "AT",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.106:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-chrome-AT%F0%9F%87%A6%F0%9F%87%B9-2"
+      "rebuilt": "vless://4be71a5d-e218-4eff-9c03-314744957519@67.159.17.117:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s&security=reality&sni=at02.importmsk.org&type=tcp#vless-xtls-rprx-vision-tcp-reality-firefox-AT%F0%9F%87%A6%F0%9F%87%B9-5"
     }
   ]
 }

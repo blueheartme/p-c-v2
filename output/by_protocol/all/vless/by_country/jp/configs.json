@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-28T18:24:01.302403",
+  "updated": "2026-12-30T04:30:24.408724",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "209.248.46.191",
-      "port": "8443",
-      "id": "01031a63-071e-4f08-be37-1cfd2ff60f4c",
-      "name": "@filembad",
+      "address": "88.216.193.165",
+      "port": "443",
+      "id": "a5d47cbf-5cc7-4054-a4af-9db90eb080f1",
+      "name": "@meliproxyy",
       "network": "tcp",
-      "sni": "www.python.org",
+      "sni": "jp.bvps.cloud",
       "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
-      "encryption": "none",
+      "encryption": "",
       "headerType": "",
-      "fingerprint": "chrome",
-      "original": "vless://01031a63-071e-4f08-be37-1cfd2ff60f4c@209.248.46.191:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.python.org&fp=chrome&security=reality&pbk=NM9noyeTi5SKN77e51syM3p7FzovacWP_qUwlKqfKTw&sid=a26069da#vless-xtls-rprx-vision-tcp-reality-chrome-JP%F0%9F%87%AF%F0%9F%87%B5-5",
-      "ip": "209.248.46.191",
+      "fingerprint": "",
+      "original": "vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@88.216.193.165:443?flow=xtls-rprx-vision&pbk=aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc&security=reality&sid=cb8f5700dbc2f15f&sni=jp.bvps.cloud&type=tcp#vless-xtls-rprx-vision-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-8",
+      "ip": "88.216.193.165",
       "country": "JP",
       "cdn": null,
-      "rebuilt": "vless://01031a63-071e-4f08-be37-1cfd2ff60f4c@209.248.46.191:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.python.org&fp=chrome&security=reality&pbk=NM9noyeTi5SKN77e51syM3p7FzovacWP_qUwlKqfKTw&sid=a26069da#vless-xtls-rprx-vision-tcp-reality-chrome-JP%F0%9F%87%AF%F0%9F%87%B5-5"
+      "rebuilt": "vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@88.216.193.165:443?flow=xtls-rprx-vision&pbk=aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc&security=reality&sid=cb8f5700dbc2f15f&sni=jp.bvps.cloud&type=tcp#vless-xtls-rprx-vision-tcp-reality-JP%F0%9F%87%AF%F0%9F%87%B5-8"
     }
   ]
 }

@@ -1,26 +1,34 @@
 {
-  "updated": "2026-12-28T18:24:01.213091",
-  "count": 1,
+  "updated": "2026-12-30T04:30:24.380629",
+  "count": 2,
   "configs": [
     {
-      "type": "vless",
-      "address": "209.92.170.222",
-      "port": "443",
-      "id": "ed7aa612-07d5-42e6-b578-c229aac1585c",
-      "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "www.ubuntu.com",
-      "host": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://ed7aa612-07d5-42e6-b578-c229aac1585c@209.92.170.222:443?security=reality&encryption=none&pbk=IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=5bd51b0f5942e2ed#vless-xtls-rprx-vision-tcp-reality-chrome-MY%F0%9F%87%B2%F0%9F%87%BE-1",
-      "ip": "209.92.170.222",
+      "type": "ss",
+      "address": "151.244.14.18",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇲🇾 MY 4",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.14.18:19999#%f0%9f%87%b2%f0%9f%87%be%20MY%204",
+      "ip": "151.244.14.18",
       "country": "MY",
       "cdn": null,
-      "rebuilt": "vless://ed7aa612-07d5-42e6-b578-c229aac1585c@209.92.170.222:443?security=reality&encryption=none&pbk=IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=5bd51b0f5942e2ed#vless-xtls-rprx-vision-tcp-reality-chrome-MY%F0%9F%87%B2%F0%9F%87%BE-1"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.14.18:19999#%f0%9f%87%b2%f0%9f%87%be%20MY%204"
+    },
+    {
+      "type": "vmess",
+      "address": "151.244.14.8",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇲🇾 MY 2",
+      "network": "tcp",
+      "host": null,
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1NWfCfh7Lwn4e+LTIiLCJhZGQiOiIxNTEuMjQ0LjE0LjgiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ==",
+      "ip": "151.244.14.8",
+      "country": "MY",
+      "cdn": null,
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1NWfCfh7Lwn4e+LTIiLCJhZGQiOiIxNTEuMjQ0LjE0LjgiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ=="
     }
   ]
 }
