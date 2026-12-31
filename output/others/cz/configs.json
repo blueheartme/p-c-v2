@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T04:39:37.911372",
-  "count": 1,
+  "updated": "2026-12-31T15:55:35.148997",
+  "count": 2,
   "configs": [
     {
       "type": "vless",
@@ -21,6 +21,26 @@
       "country": "CZ",
       "cdn": null,
       "rebuilt": "vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?encryption=none&type=tcp&security=tls&headerType=none&sni=arubcheck2.footballfantasyforum.com&alpn=h2%2Chttp%2F1.1&fp=chrome#vless-tcp-tls-chrome-CZ%F0%9F%87%A8%F0%9F%87%BF-1"
+    },
+    {
+      "type": "vless",
+      "address": "arubcheck2.footballfantasyforum.com",
+      "port": "8443",
+      "id": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
+      "name": "برای اتصال دائمی جوین شو👑 TelegramID ⌲Express_freevpn 🪩",
+      "network": "tcp",
+      "sni": "arubcheck2.footballfantasyforum.com",
+      "host": "",
+      "security": "tls",
+      "flow": "",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#vless-tcp-tls-chrome-CZ%F0%9F%87%A8%F0%9F%87%BF-2",
+      "ip": "81.2.237.88",
+      "country": "CZ",
+      "cdn": null,
+      "rebuilt": "vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#vless-tcp-tls-chrome-CZ%F0%9F%87%A8%F0%9F%87%BF-2"
     }
   ]
 }

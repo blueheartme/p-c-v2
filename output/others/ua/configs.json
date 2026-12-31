@@ -1,39 +1,21 @@
 {
-  "updated": "2026-12-31T04:39:37.904196",
-  "count": 2,
+  "updated": "2026-12-31T15:55:35.158142",
+  "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "193.160.140.99",
-      "port": "443",
-      "id": "fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87",
-      "name": "@meliproxyy",
+      "type": "vmess",
+      "address": "178.94.237.6",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇺🇸 US 1082",
       "network": "tcp",
-      "sni": "ozon.ru",
-      "host": "",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "",
-      "original": "vless://fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87@193.160.140.99:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ozon.ru#vless-xtls-rprx-vision-tcp-reality-UA%F0%9F%87%BA%F0%9F%87%A6-1",
-      "ip": "193.160.140.99",
+      "host": null,
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1VQfCfh7rwn4emLTEiLCJhZGQiOiIxNzguOTQuMjM3LjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0=",
+      "ip": "178.94.237.6",
       "country": "UA",
       "cdn": null,
-      "rebuilt": "vless://fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87@193.160.140.99:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ozon.ru#vless-xtls-rprx-vision-tcp-reality-UA%F0%9F%87%BA%F0%9F%87%A6-1"
-    },
-    {
-      "type": "ss",
-      "address": "178.94.237.18",
-      "port": "19999",
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇺🇸 US 1083",
-      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.18:19999#%f0%9f%87%ba%f0%9f%87%b8%20US%201083",
-      "ip": "178.94.237.18",
-      "country": "UA",
-      "cdn": null,
-      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.18:19999#%f0%9f%87%ba%f0%9f%87%b8%20US%201083"
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1VQfCfh7rwn4emLTEiLCJhZGQiOiIxNzguOTQuMjM3LjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbH0="
     }
   ]
 }

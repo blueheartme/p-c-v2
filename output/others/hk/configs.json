@@ -1,33 +1,51 @@
 {
-  "updated": "2026-12-31T04:39:37.907311",
-  "count": 2,
+  "updated": "2026-12-31T15:55:35.155272",
+  "count": 3,
   "configs": [
     {
-      "type": "vmess",
-      "address": "151.247.44.6",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇭🇰 HK 69",
-      "network": "tcp",
-      "host": "",
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1IS/Cfh63wn4ewLTEiLCJhZGQiOiIxNTEuMjQ3LjQ0LjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
-      "ip": "151.247.44.6",
+      "type": "ss",
+      "address": "138.199.62.226",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇭🇰 HK 170",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.62.226:19999#%f0%9f%87%ad%f0%9f%87%b0%20HK%20170",
+      "ip": "138.199.62.226",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1IS/Cfh63wn4ewLTEiLCJhZGQiOiIxNTEuMjQ3LjQ0LjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.62.226:19999#%f0%9f%87%ad%f0%9f%87%b0%20HK%20170"
+    },
+    {
+      "type": "vless",
+      "address": "8.217.1.203",
+      "port": "8443",
+      "id": "8b17beac-b143-447d-aa68-14cbb121a602",
+      "name": "@filembad",
+      "network": "tcp",
+      "sni": "www.apple.com",
+      "host": "www.apple.com",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "chrome",
+      "original": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?security=reality&encryption=none&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0bf55f64#vless-xtls-rprx-vision-tcp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-2",
+      "ip": "8.217.1.203",
+      "country": "HK",
+      "cdn": null,
+      "rebuilt": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?security=reality&encryption=none&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0bf55f64#vless-xtls-rprx-vision-tcp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-2"
     },
     {
       "type": "tg",
-      "address": "185.206.171.58",
-      "port": "8443",
-      "secret": "2adab36179e7a39026adf74034615248",
+      "address": "43.247.134.66",
+      "port": "45175",
+      "secret": "eeb4d624ff6546ca50c790a33784da7efc7777772e636c6f7564666c6172652e636f6d",
       "name": "",
-      "original": "https://t.me/proxy?server=185.206.171.58&port=8443&secret=2adab36179e7a39026adf74034615248",
-      "ip": "185.206.171.58",
+      "original": "https://t.me/proxy?server=43.247.134.66&port=45175&secret=eeb4d624ff6546ca50c790a33784da7efc7777772e636c6f7564666c6172652e636f6d",
+      "ip": "43.247.134.66",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=185.206.171.58&port=8443&secret=2adab36179e7a39026adf74034615248"
+      "rebuilt": "https://t.me/proxy?server=43.247.134.66&port=45175&secret=eeb4d624ff6546ca50c790a33784da7efc7777772e636c6f7564666c6172652e636f6d"
     }
   ]
 }
