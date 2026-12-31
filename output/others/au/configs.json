@@ -1,26 +1,21 @@
 {
-  "updated": "2026-12-27T20:18:04.276451",
+  "updated": "2026-12-31T04:39:37.905754",
   "count": 1,
   "configs": [
     {
-      "type": "vless",
-      "address": "203.57.51.177",
-      "port": "8443",
-      "id": "cc6d1712-d08a-4462-b468-772f3aa772d9",
-      "name": "@filembad",
-      "network": "ws",
-      "sni": "",
-      "host": "",
-      "security": "none",
-      "flow": "",
-      "encryption": "",
-      "headerType": "",
-      "fingerprint": "",
-      "original": "vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?security=none&type=ws&path=%2F#vless-ws-AU%F0%9F%87%A6%F0%9F%87%BA-1",
-      "ip": "203.57.51.177",
+      "type": "vmess",
+      "address": "158.173.18.208",
+      "port": "1270",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇦🇺 AU 1",
+      "network": "tcp",
+      "host": "xmfhlpy.com",
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1BVfCfh6bwn4e6LTEiLCJhZGQiOiIxNTguMTczLjE4LjIwOCIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9",
+      "ip": "158.173.18.208",
       "country": "AU",
       "cdn": null,
-      "rebuilt": "vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?security=none&type=ws&path=%2F#vless-ws-AU%F0%9F%87%A6%F0%9F%87%BA-1"
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1BVfCfh6bwn4e6LTEiLCJhZGQiOiIxNTguMTczLjE4LjIwOCIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9"
     }
   ]
 }

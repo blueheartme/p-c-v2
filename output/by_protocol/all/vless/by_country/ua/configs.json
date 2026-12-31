@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-20T03:08:19.313664",
+  "updated": "2026-12-31T04:39:37.953885",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "178.94.237.7",
-      "port": "52014",
-      "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "address": "193.160.140.99",
+      "port": "443",
+      "id": "fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87",
       "name": "@meliproxyy",
       "network": "tcp",
-      "sni": "cloudflare.com",
-      "host": "cloudflare.com",
+      "sni": "ozon.ru",
+      "host": "",
       "security": "reality",
       "flow": "xtls-rprx-vision",
       "encryption": "none",
-      "headerType": "",
-      "fingerprint": "random",
-      "original": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-UA%F0%9F%87%BA%F0%9F%87%A6-1",
-      "ip": "178.94.237.7",
+      "headerType": "none",
+      "fingerprint": "",
+      "original": "vless://fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87@193.160.140.99:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ozon.ru#vless-xtls-rprx-vision-tcp-reality-UA%F0%9F%87%BA%F0%9F%87%A6-1",
+      "ip": "193.160.140.99",
       "country": "UA",
       "cdn": null,
-      "rebuilt": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#vless-xtls-rprx-vision-tcp-reality-random-UA%F0%9F%87%BA%F0%9F%87%A6-1"
+      "rebuilt": "vless://fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87@193.160.140.99:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ozon.ru#vless-xtls-rprx-vision-tcp-reality-UA%F0%9F%87%BA%F0%9F%87%A6-1"
     }
   ]
 }
