@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-31T15:55:35.180507",
+  "updated": "2026-12-31T21:40:39.822635",
   "count": 1,
   "configs": [
     {
       "type": "vless",
-      "address": "8.217.1.203",
-      "port": "8443",
-      "id": "8b17beac-b143-447d-aa68-14cbb121a602",
-      "name": "@filembad",
-      "network": "tcp",
-      "sni": "www.apple.com",
-      "host": "www.apple.com",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
+      "address": "202.85.53.7",
+      "port": "48826",
+      "id": "c190fa36-269d-4de8-9a34-79125242f061",
+      "name": "@meliproxyy",
+      "network": "ws",
+      "sni": "",
+      "host": "202.85.53.7",
+      "security": "",
+      "flow": "",
       "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "chrome",
-      "original": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?security=reality&encryption=none&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0bf55f64#vless-xtls-rprx-vision-tcp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-2",
-      "ip": "8.217.1.203",
+      "headerType": "",
+      "fingerprint": "",
+      "original": "vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?path=%2F%3Fed&security=&encryption=none&host=202.85.53.7&type=ws#vless-ws-HK%F0%9F%87%AD%F0%9F%87%B0-5",
+      "ip": "202.85.53.7",
       "country": "HK",
       "cdn": null,
-      "rebuilt": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?security=reality&encryption=none&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0bf55f64#vless-xtls-rprx-vision-tcp-reality-chrome-HK%F0%9F%87%AD%F0%9F%87%B0-2"
+      "rebuilt": "vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?path=%2F%3Fed&security=&encryption=none&host=202.85.53.7&type=ws#vless-ws-HK%F0%9F%87%AD%F0%9F%87%B0-5"
     }
   ]
 }
