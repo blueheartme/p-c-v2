@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-01T04:54:33.807556",
-  "count": 3,
+  "updated": "2027-01-01T16:17:13.320264",
+  "count": 2,
   "configs": [
+    {
+      "type": "tg",
+      "address": "185.71.219.26",
+      "port": "443",
+      "secret": "f7b50dc02d104584cdcf873474cf6620",
+      "name": "",
+      "original": "https://t.me/proxy?server=185.71.219.26&port=443&secret=f7b50dc02d104584cdcf873474cf6620",
+      "ip": "185.71.219.26",
+      "country": "TR",
+      "cdn": null,
+      "rebuilt": "https://t.me/proxy?server=185.71.219.26&port=443&secret=f7b50dc02d104584cdcf873474cf6620"
+    },
     {
       "type": "tg",
       "address": "1.dohezari.info",
@@ -13,30 +25,6 @@
       "country": "TR",
       "cdn": null,
       "rebuilt": "https://t.me/proxy?server=1.dohezari.info&port=8880&secret=104462821249bd7ac519130220c25d09"
-    },
-    {
-      "type": "tg",
-      "address": "38.17.67.130",
-      "port": "8447",
-      "secret": "dd66820c8f0c95a73c291bd671520f936d",
-      "name": "",
-      "original": "https://t.me/proxy?server=38.17.67.130&port=8447&secret=dd66820c8f0c95a73c291bd671520f936d",
-      "ip": "38.17.67.130",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=38.17.67.130&port=8447&secret=dd66820c8f0c95a73c291bd671520f936d"
-    },
-    {
-      "type": "tg",
-      "address": "185.71.219.26",
-      "port": "443",
-      "secret": "f7b50dc02d104584cdcf873474cf662",
-      "name": "",
-      "original": "https://t.me/proxy?server=185.71.219.26&port=443&secret=f7b50dc02d104584cdcf873474cf662",
-      "ip": "185.71.219.26",
-      "country": "TR",
-      "cdn": null,
-      "rebuilt": "https://t.me/proxy?server=185.71.219.26&port=443&secret=f7b50dc02d104584cdcf873474cf662"
     }
   ]
 }

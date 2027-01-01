@@ -1,22 +1,7 @@
 {
-  "updated": "2027-01-01T04:54:33.635016",
-  "count": 3,
+  "updated": "2027-01-01T16:17:13.296942",
+  "count": 4,
   "configs": [
-    {
-      "type": "vmess",
-      "address": "172.111.130.15",
-      "port": "11371",
-      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "name": "🇷🇴 RO 2",
-      "network": "tcp",
-      "host": null,
-      "sni": "xmfhlpy.com",
-      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ST/Cfh7fwn4e0LTEiLCJhZGQiOiIxNzIuMTExLjEzMC4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ==",
-      "ip": "172.111.130.15",
-      "country": "RO",
-      "cdn": null,
-      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ST/Cfh7fwn4e0LTEiLCJhZGQiOiIxNzIuMTExLjEzMC4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ=="
-    },
     {
       "type": "ss",
       "address": "172.111.130.9",
@@ -31,24 +16,45 @@
       "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.9:19999#%f0%9f%87%b7%f0%9f%87%b4%20RO%203"
     },
     {
-      "type": "vless",
-      "address": "194.242.46.101",
-      "port": "443",
-      "id": "06285b43-b428-4512-9e49-715154406d4a",
-      "name": "@meliproxyy",
-      "network": "tcp",
-      "sni": "buchacloud.msemse.ru",
-      "host": "/?TELEGRAM---MigMigVPNSHOP",
-      "security": "reality",
-      "flow": "xtls-rprx-vision",
-      "encryption": "none",
-      "headerType": "none",
-      "fingerprint": "firefox",
-      "original": "vless://06285b43-b428-4512-9e49-715154406d4a@194.242.46.101:443?security=reality&encryption=none&pbk=O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE&host=%2F%3FTELEGRAM---MigMigVPNSHOP&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=buchacloud.msemse.ru&sid=15a718e184b318cd#vless-xtls-rprx-vision-tcp-reality-firefox-RO%F0%9F%87%B7%F0%9F%87%B4-3",
-      "ip": "194.242.46.101",
+      "type": "ss",
+      "address": "172.111.130.18",
+      "port": "19999",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "name": "🇷🇴 RO 1",
+      "original": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.18:19999#%f0%9f%87%b7%f0%9f%87%b4%20RO%201",
+      "ip": "172.111.130.18",
       "country": "RO",
       "cdn": null,
-      "rebuilt": "vless://06285b43-b428-4512-9e49-715154406d4a@194.242.46.101:443?security=reality&encryption=none&pbk=O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE&host=%2F%3FTELEGRAM---MigMigVPNSHOP&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=buchacloud.msemse.ru&sid=15a718e184b318cd#vless-xtls-rprx-vision-tcp-reality-firefox-RO%F0%9F%87%B7%F0%9F%87%B4-3"
+      "rebuilt": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.18:19999#%f0%9f%87%b7%f0%9f%87%b4%20RO%201"
+    },
+    {
+      "type": "ss",
+      "address": "185.126.237.96",
+      "port": "49684",
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "p1/Moumr8GkoFTPK3U83iq/RnwV5dWAwSuOTQODP+Oo=",
+      "name": "🇷🇴 RO 4",
+      "original": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206cDEvTW91bXI4R2tvRlRQSzNVODNpcS9SbndWNWRXQXdTdU9UUU9EUCtPbz0=@185.126.237.96:49684#%f0%9f%87%b7%f0%9f%87%b4%20RO%204",
+      "ip": "185.126.237.96",
+      "country": "RO",
+      "cdn": null,
+      "rebuilt": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206cDEvTW91bXI4R2tvRlRQSzNVODNpcS9SbndWNWRXQXdTdU9UUU9EUCtPbz0=@185.126.237.96:49684#%f0%9f%87%b7%f0%9f%87%b4%20RO%204"
+    },
+    {
+      "type": "vmess",
+      "address": "172.111.130.15",
+      "port": "11371",
+      "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "name": "🇷🇴 RO 2",
+      "network": "tcp",
+      "host": null,
+      "sni": "xmfhlpy.com",
+      "original": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ST/Cfh7fwn4e0LTQiLCJhZGQiOiIxNzIuMTExLjEzMC4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ==",
+      "ip": "172.111.130.15",
+      "country": "RO",
+      "cdn": null,
+      "rebuilt": "vmess://eyJ2IjpudWxsLCJwcyI6InZtZXNzLWF1dG8tdGNwLXRscy1ST/Cfh7fwn4e0LTQiLCJhZGQiOiIxNzIuMTExLjEzMC4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ=="
     }
   ]
 }
