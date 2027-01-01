@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-31T21:40:39.724161",
-  "count": 1,
+  "updated": "2027-01-01T04:54:33.640230",
+  "count": 2,
   "configs": [
+    {
+      "type": "vless",
+      "address": "188.255.236.75",
+      "port": "443",
+      "id": "06285b43-b428-4512-9e49-715154406d4a",
+      "name": "@meliproxyy",
+      "network": "tcp",
+      "sni": "escloud.msemse.ru",
+      "host": "",
+      "security": "reality",
+      "flow": "xtls-rprx-vision",
+      "encryption": "none",
+      "headerType": "none",
+      "fingerprint": "firefox",
+      "original": "vless://06285b43-b428-4512-9e49-715154406d4a@188.255.236.75:443?security=reality&encryption=none&pbk=Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=escloud.msemse.ru&sid=1ef6fb49#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-1",
+      "ip": "188.255.236.75",
+      "country": "EE",
+      "cdn": null,
+      "rebuilt": "vless://06285b43-b428-4512-9e49-715154406d4a@188.255.236.75:443?security=reality&encryption=none&pbk=Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=escloud.msemse.ru&sid=1ef6fb49#vless-xtls-rprx-vision-tcp-reality-firefox-EE%F0%9F%87%AA%F0%9F%87%AA-1"
+    },
     {
       "type": "vless",
       "address": "78.40.209.238",
@@ -16,11 +36,11 @@
       "encryption": "none",
       "headerType": "",
       "fingerprint": "",
-      "original": "vless://a1e766a0-bc27-4d08-a462-98ac9e26db31@78.40.209.238:443?mode=auto&security=reality&encryption=none&pbk=pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0&type=xhttp&sni=sempre.moscow&sid=6789f9d3#vless-xhttp-reality-EE%F0%9F%87%AA%F0%9F%87%AA-1",
+      "original": "vless://a1e766a0-bc27-4d08-a462-98ac9e26db31@78.40.209.238:443?mode=auto&security=reality&encryption=none&pbk=pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0&type=xhttp&sni=sempre.moscow&sid=6789f9d3#vless-xhttp-reality-EE%F0%9F%87%AA%F0%9F%87%AA-2",
       "ip": "78.40.209.238",
       "country": "EE",
       "cdn": null,
-      "rebuilt": "vless://a1e766a0-bc27-4d08-a462-98ac9e26db31@78.40.209.238:443?mode=auto&security=reality&encryption=none&pbk=pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0&type=xhttp&sni=sempre.moscow&sid=6789f9d3#vless-xhttp-reality-EE%F0%9F%87%AA%F0%9F%87%AA-1"
+      "rebuilt": "vless://a1e766a0-bc27-4d08-a462-98ac9e26db31@78.40.209.238:443?mode=auto&security=reality&encryption=none&pbk=pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0&type=xhttp&sni=sempre.moscow&sid=6789f9d3#vless-xhttp-reality-EE%F0%9F%87%AA%F0%9F%87%AA-2"
     }
   ]
 }
